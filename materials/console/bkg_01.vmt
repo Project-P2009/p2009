@@ -1,0 +1,5 @@
+"SDK_UnlitGeneric"
+{
+	"$basetexture" "console/bkg_01"
+	"$translucent" 1
+}

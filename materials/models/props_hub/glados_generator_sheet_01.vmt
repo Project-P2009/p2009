@@ -1,0 +1,5 @@
+SDK_VertexLitGeneric
+{
+	$basetexture "models\props_hub/glados_generator_sheet_01"
+	$surfaceprop metal
+}

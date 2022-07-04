@@ -1,0 +1,9219 @@
+SDK_LightmappedGeneric
+{
+	// Original shader: BaseTimesLightmap
+	"$basetexture" "concrete\concretefloor_bts_002a"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"concrete/concretewall075a"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_bts_ceiling001a"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "concrete\concrete_bts_ceiling002a"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	// Original shader: BaseTimesLightmap
+	"$basetexture" "concrete\concrete_bts_floor001a"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	// Original shader: BaseTimesLightmap
+	"$basetexture" "concrete\concrete_bts_floor001b"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "concrete\concrete_bts_floor002a"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+
+        	"$detail" "detail\detail_concrete_02"
+		"$detailscale" "1.5"
+		"$detailblendfactor" .95
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+
+        	"$detail" "detail\detail_concrete_02"
+		"$detailscale" "1.5"
+		"$detailblendfactor" .95
+		"$detailblendmode" 0
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"concrete/concrete_bts_modular_wall001a"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_bts_modular_wall001a"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"concrete/concrete_bts_modular_wall001b"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_bts_modular_wall001b"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"concrete/concrete_bts_modular_wall001c"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_bts_modular_wall001c"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"concrete/concrete_bts_modular_wall001d"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_bts_modular_wall001d"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	// Original shader: BaseTimesLightmap
+	"$basetexture" "Concrete/concretefloor014a"
+	"$surfaceprop" "mud"
+	
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"concrete/concrete_bts_wall001a"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_modular_ceiling001a"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_floor001_height-ssbump"
+		"$ssbump" "1"
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_floor001_height-ssbump"
+		"$ssbump" "1"
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "Concrete/concrete_modular_ceiling001a_normal"
+		"$nodiffusebumplighting" 1
+		"$normalmapalphaenvmapmask" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_ceiling001a"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_modular_floor001a"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_floor001_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_02"
+		"$detailscale" "1.5"
+		"$detailblendfactor" .6
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_floor001_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_02"
+		"$detailscale" "1.5"
+		"$detailblendfactor" .6
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "Concrete/concrete_modular_floor001a_normal"
+		"$nodiffusebumplighting" 1
+		"$normalmapalphaenvmapmask" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_floor001a"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_modular_floor001b"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_floor002_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_02"
+		"$detailscale" "1.5"
+		"$detailblendfactor" .6
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_floor002_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_02"
+		"$detailscale" "1.5"
+		"$detailblendfactor" .6
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "Concrete/concrete_modular_floor001a_normal"
+		"$nodiffusebumplighting" 1
+		"$normalmapalphaenvmapmask" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_floor001b"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_modular_floor001c"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_floor001_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_02"
+		"$detailscale" "1.5"
+		"$detailblendfactor" .6
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_floor001_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_02"
+		"$detailscale" "1.5"
+		"$detailblendfactor" .6
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "Concrete/concrete_modular_floor002_normal"
+		"$nodiffusebumplighting" 1
+		"$normalmapalphaenvmapmask" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_floor001c"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_modular_wall001a"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_wall001a"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_modular_wall001b"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_wall001b"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_modular_wall001c"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_wall001c"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_modular_wall001d"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+	        "$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_wall001d"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_modular_wall001e"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+	
+       		"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_wall001e"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_modular_wall001f"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_wall001f"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_modular_wall001_gradient00"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+       		"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_wall001_gradient00"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_modular_wall001_gradient01"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_wall001_gradient01"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_modular_wall001_gradient02"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_wall001_gradient02"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_modular_wall001_gradient03"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_wall001_gradient03"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_modular_wall001_gradient04"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_wall001_gradient04"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_modular_wall001_gradient05"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_wall001_gradient05"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_modular_wall001_gradient06"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_wall001_gradient06"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/concrete_modular_wall001_gradient07"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_wall001_gradient07"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"concrete/concrete_modular_wall001_gradient08"
+	"$surfaceprop"	"default"
+        "%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_wall001_gradient07"
+		"$basealphaenvmapmask" 1
+	}
+}
+ 
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"concrete/concrete_modular_wall001_gradient11"
+	"$surfaceprop"	"default"
+        "%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .35
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "concrete/concrete_modular_wall001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/concrete_modular_wall001_gradient07"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/observationwall_001a"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "concrete/observationwall_001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "3"
+		"$detailblendfactor" .5
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "concrete/observationwall_001a_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_01"
+		"$detailscale" "3"
+		"$detailblendfactor" .5
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "Concrete/observationwall_001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/observationwall_001a"
+	}
+
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Concrete/observationwall_001b"
+	"$surfaceprop" "concrete"
+	"%keywords" "portal"
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$envmap" "env_cubemap"
+		"$normalmapalphaenvmapmask" 1
+		"$envmapcontrast" 1
+		"$envmapsaturation" 1
+		"$envmaptint" "[ .40 .40 .40 ]"
+
+
+		"$bumpmap" "concrete/observationwall_001b_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_03"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .4
+		"$detailblendmode" 0
+		
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$envmap" "env_cubemap"
+		"$normalmapalphaenvmapmask" 1
+		"$envmapcontrast" 1
+		"$envmapsaturation" 1
+		"$envmaptint" "[ .40 .40 .40 ]"
+
+
+		"$bumpmap" "concrete/observationwall_001b_height-ssbump"
+		"$ssbump" "1"
+
+        	"$detail" "detail\detail_concrete_03"
+		"$detailscale" "4.25"
+		"$detailblendfactor" .4
+		"$detailblendmode" 0
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "Concrete/observationwall_001b_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Concrete/observationwall_001b"
+	}
+
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "console/background1"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+	"$nolod" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "console/background1_widescreen"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+	"$nolod" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "console/background2"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+	"$nolod" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "console/background2_widescreen"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+	"$nolod" "1"
+}
+SDK_LightmappedGeneric
+ {
+  "$baseTexture" "decals/orange_spot"
+  "$selfillum" 1
+  "%keywords" "portal"
+  "$decal" 1
+  "$additive" "1"
+
+  "Proxies" 
+  { 
+   "ToggleTexture"
+   {
+    "toggleTextureVar" "$baseTexture"
+    "toggleTextureFrameNumVar" "$frame"
+    "toggleTextureShouldWrap" "0"
+   } 	
+  } 
+ }
+SDK_VertexLitGeneric
+{
+ "$baseTexture"   "decals/orange_spot001"
+ "$alphatest"   1
+ "$envmap" "env_cubemap"
+ "$envmapmask"    "decals/orange_spot001_envmask"
+ "$selfillum_envmapmask_alpha" "1"
+ "$additive" "1"
+}
+SDK_VertexLitGeneric
+{
+ "$baseTexture"   "decals/orange_spot002"
+ "$alphatest"   1
+ "$envmap" "env_cubemap"
+ "$selfillum_envmapmask_alpha" "1"
+ "$additive" "1"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "decals/overlay_light_gradient"
+	"$decal" 1
+//	"$selfillum" 1
+	"%keywords" "portal"
+//	"$decalscale" .25
+}
+SDK_UnlitGeneric
+{
+	"$basetexture"	"Effects/brightglow_y"
+	"$surfaceprop"	"no_decal"
+	"$additive"	1
+	"$vertexcolor"	1
+	"$vertexalpha"	1
+}
+SDK_UnlitGeneric
+{
+	// Original shader: AddTexture
+	"$basetexture" "effects/cleanser_edge"
+	"$additive" 1
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"ignoreZ" 1
+}
+SDK_UnlitTwoTexture
+{
+	"$basetexture"  "effects/Cleanser_Field/cleanser_field_edge"
+	"$texture2"  "effects/Cleanser_Field/cleanser_noise"
+	"$additive" "1"
+	"$tranlucent" "1"
+
+	"Proxies"
+	{
+
+//		"TextureScroll"
+//		{
+//			"texturescrollvar" "$basetexturetransform"
+//			"texturescrollrate" .13
+//			"texturescrollangle" 90
+//		}
+		
+		"AnimatedTexture"
+		{
+			"animatedtexturevar" "$basetexture"
+			"animatedtextureframenumvar" "$frame"
+			"animatedtextureframerate" 12 
+		}
+
+
+		"TextureScroll"
+		{
+			"texturescrollvar" "$texture2transform"
+			"texturescrollrate" .13
+			"texturescrollangle" 0
+		}
+
+
+}
+
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "effects/comball/comball"
+	"$additive" 1
+	"$translucent" 1
+	"$vertexcolor" 1
+	"$surfaceprop" "energyball"
+	"Proxies"
+		{
+			"AnimatedOffsetTexture"
+			{
+				"animatedtexturevar" "$basetexture"
+				"animatedtextureframenumvar" "$frame"
+				"animatedtextureframerate" 25.00
+			}
+		}
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "effects/comball/comball"
+	"$additive" 1
+	"$translucent" 1
+	"$vertexcolor" 1
+	"$surfaceprop" "energyball"
+	"$color" "[0.3 0.7 0.3]"
+	"Proxies"
+		{
+			"AnimatedOffsetTexture"
+			{
+				"animatedtexturevar" "$basetexture"
+				"animatedtextureframenumvar" "$frame"
+				"animatedtextureframerate" 25.00
+			}
+		}
+}
+SDK_UnlitGeneric
+{
+	"$basetexture"	"Effects/electric1"
+	"$surfaceprop"	"no_decal"
+	"$additive"	1
+//	"$model"		1
+	"$vertexalpha"	"1"
+	"$vertexcolor"	"1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "effects/ember_swirling001"
+	"$additive" 1
+	"$vertexalpha" 1
+	"$vertexcolor" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "effects/fleck_ash1"
+	"$translucent" 1
+	"$vertexalpha" 1
+	"$vertexcolor" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "effects/fleck_ash2"
+	"$translucent" 1
+	"$vertexalpha" 1
+	"$vertexcolor" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "effects/fleck_ash3"
+	"$translucent" 1
+	"$vertexalpha" 1
+	"$vertexcolor" 1
+}
+SDK_UnlitTwoTexture
+{
+	"$basetexture" "Effects/light_rail_beam1"
+	"$texture2" "Effects/light_rail_beam2"
+	"$translucent" "1"
+	"$additive" 1
+	"$nodecal" 1
+
+	"Proxies"
+	{
+
+
+		"TextureScroll"
+		{
+			"texturescrollvar" "$basetexturetransform"
+			"texturescrollrate" .02
+			"texturescrollangle" 90
+		}
+		"TextureScroll"
+		{
+			"texturescrollvar" "$texture2transform"
+			"texturescrollrate" .04
+			"texturescrollangle" 20
+		}
+	}
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "effects/combinemuzzle1_dark"
+	"$additive" "1"
+	"$vertexalpha" "1"
+	"$vertexcolor" 1
+	"$translucent" "1"
+}
+SDK_UnlitGeneric
+{
+	// Original shader: AddTexture
+	"$basetexture" "effects/portal_1_particle"
+	"$additive" 1
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "effects/portal_2_particle"
+	"$additive" "1"
+	"$vertexalpha" "1"
+	"$vertexcolor" 1
+	"$translucent" "1"
+}
+SDK_UnlitGeneric
+{
+	"$baseTexture" "effects/portal_cleanser"
+	"$additive" 1
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+}
+SDK_Refract
+{
+ 	SDK_Refract_DX60
+	{
+		"$fallbackmaterial" "effects/portal_create_warp_dudv_dx60"
+	}
+
+ 	"$model" 1
+ 	"$refractamount" ".16"
+ 	"$bluramount" "0"
+//	"$scale" "[1 1]"
+ 	"$dudvmap" "effects/portal_create_warp_dudv"
+	"$nofog" "1"
+ 	"$normalmap" "effects/portal_create_warp_normal"
+	"$bumpframe" "0"
+	"$translucent" "1"
+	"$ignorez" "1"
+	"$forcerefract" 1
+}
+SDK_UnlitGeneric
+{
+ 	"$model" 1
+	"$basetexture" "effects/portal_create_warp_dx70"
+	"$additive" "1"
+	"$ignorez" "1"
+	"Proxies"
+	{
+		"AnimatedTexture"
+		{
+			"animatedtexturevar" "$basetexture"
+			"animatedtextureframenumvar" "$frame"
+			"animatedtextureframerate" 25
+		}
+	}
+}
+SDK_UnlitTwoTexture
+//"Modulate"
+{
+	"$baseTexture"  "effects/redlaser1"
+	"$Texture2" "effects/redlaser1_smoke"
+	"$nocull" "1"	
+	"$nodecal" "1"
+	"$additive" "1"
+//	"$translucent" "1"
+	"$no_fullbright" 1
+	"$model" "1"
+	"$nofog" "1"
+//	"$MOD2X" "1"
+
+
+	"Proxies"
+	{
+		"TextureScroll"
+		{
+			"texturescrollvar" "$texture2transform"
+			"texturescrollrate" 1
+			"texturescrollangle" 0
+		}
+
+		"Sine"
+		{
+			"sineperiod"	.06
+			"sinemin"	".3"
+			"sinemax"	".5"
+			"resultVar"	"$alpha"
+		}
+
+	}
+
+
+
+}
+SDK_UnlitGeneric
+{
+	"$basetexture"	"Effects/softglow"
+	"$surfaceprop"	"no_decal"
+	"$additive"	1
+	"$vertexcolor"	1
+	"$vertexalpha"	1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture"	"Effects/softglow_translucent"
+	"$surfaceprop"	"no_decal"
+	"$translucent"	1
+	"$vertexcolor"	1
+	"$vertexalpha"	1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture"	"Effects/whatisthis"
+	"$surfaceprop"	"no_decal"
+	"$translucent"	1
+	"$vertexcolor"	1
+	"$vertexalpha"	1
+}
+//this is used in conjunction with mat_showcamerarendertargets to see the entire portal texture and debug
+SDK_UnlitGeneric
+{	
+	"$basetexture" "_rt_Portal1"
+}
+//this is used in conjunction with mat_showcamerarendertargets to see the entire portal texture and debug
+SDK_UnlitGeneric
+{
+	"$basetexture" "_rt_Portal2"
+}
+//this is used in conjunction with mat_showcamerarendertargets to see the entire portal texture and debug
+SDK_UnlitGeneric
+{	
+	"$basetexture" "_rt_WaterReflection"
+}
+//this is used in conjunction with mat_showcamerarendertargets to see the entire portal texture and debug
+SDK_UnlitGeneric
+{	
+	"$basetexture" "_rt_PortalWaterReflection_Depth1"
+}
+//this is used in conjunction with mat_showcamerarendertargets to see the entire portal texture and debug
+SDK_UnlitGeneric
+{	
+	"$basetexture" "_rt_PortalWaterReflection_Depth2"
+}
+//this is used in conjunction with mat_showcamerarendertargets to see the entire portal texture and debug
+SDK_UnlitGeneric
+{	
+	"$basetexture" "_rt_WaterRefraction"
+}
+//this is used in conjunction with mat_showcamerarendertargets to see the entire portal texture and debug
+SDK_UnlitGeneric
+{	
+	"$basetexture" "_rt_PortalWaterRefraction_Depth1"
+}
+//this is used in conjunction with mat_showcamerarendertargets to see the entire portal texture and debug
+SDK_UnlitGeneric
+{	
+	"$basetexture" "_rt_PortalWaterRefraction_Depth2"
+}
+SDK_UnlitGeneric
+{
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$translucent" 1
+	"%noToolTexture" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "gamepadui/chapter1"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "gamepadui/chapter10"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "gamepadui/chapter11"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "gamepadui/chapter2"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "gamepadui/chapter3"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "gamepadui/chapter4"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "gamepadui/chapter5"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "gamepadui/chapter6"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "gamepadui/chapter7"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "gamepadui/chapter8"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "gamepadui/chapter9"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "gamepadui/game_logo"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$translucent" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "gamepadui/portal_logo"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$translucent" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "gamepadui/save_game"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Glass/glasswindow_frosted"
+	"$surfaceprop" "glass"
+	"%keywords" "portal"
+
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[.20 .30 .35]"
+
+	"$additive" "1"
+	"$translucent" 1
+	"$nocull" "1"
+
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$basetexture" "Glass/glasswindow_frosted_dx8"
+		"$envmaptint" "[.02 .00 .00]"
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Glass/glasswindow_frosted_002"
+	"$surfaceprop" "glass"
+	"%keywords" "portal"
+
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[.20 .30 .35]"
+
+	"$additive" "1"
+	"$translucent" 1
+	"$nocull" "1"
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$basetexture" "Glass/glasswindow_frosted_dx8"
+		"$envmaptint" "[.02 .00 .00]"
+
+	}
+
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Glass/glasswindow_frosted_002b"
+	"$envmap" "env_cubemap"
+	"$surfaceprop" "glass"
+	"%keywords" "portal"
+	"$envmaptint" "[.60 .90 1.05]"
+	"$translucent" 1
+	"$nocull" "1"
+	"srgb?$alpha" "0.5"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Glass/glasswindow_frosted_003"
+	"$surfaceprop" "glass"
+	"%keywords" "portal"
+
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[.20 .30 .35]"
+
+	"$additive" "1"
+	"$translucent" 1
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$basetexture" "Glass/glasswindow_frosted_003_dx8"
+		"$envmaptint" "[.02 .00 .00]"
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Glass/glasswindow_frosted_003b"
+	"$envmap" "env_cubemap"
+	"$surfaceprop" "glass"
+	"%keywords" "portal"
+	"$envmaptint" "[.60 .90 1.05]"
+	"$translucent" 1
+	"$nocull" "1"
+	"srgb?$alpha" "0.5"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Glass/glasswindow_frosted_004"
+	"$envmap" "env_cubemap"
+	"$surfaceprop" "glass"
+	"%keywords" "portal"
+	"$envmaptint" "[.20 .30 .35]"
+	"$additive" "1"
+	"$translucent" 1
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Glass/glasswindow_frosted_break001a"
+	"$envmap" "env_cubemap"
+	"$surfaceprop" "glass"
+
+	//"$envmapmask" "glass/glasswindow_frosted_break001a_mask"
+	"$additive" "1"
+	"$translucent" 1
+	"$multipass" 1
+	"$nocull" 1
+	"$envmaptint" "[.20 .30 .35]"
+
+	"$crackmaterial" "glass/glasswindow_frosted_break001b"
+
+	"%keywords" "portal"
+
+}
+SDK_ShatteredGlass
+{
+	"$basetexture" "Glass/glasswindow_frosted_break001b"
+	"$detail" "Glass/glasswindow_frosted_break001b"
+	"$envmap" "env_cubemap"
+	"$surfaceprop" "glass"
+
+	"$envmapmask" "glass/glasswindow_frosted_break001b_mask"
+	"$translucent" 1
+	"$basetexturetransform" "scale .7 .7"
+	"$detailscale" 0.7
+	"$unlitfactor" 0.0
+
+	"%keywords" "portal"
+
+	SDK_ShatteredGlass_DX8
+	{
+		"$unlitfactor" 0.3
+
+		// This is roughly equal to the average value of envmapmask of the unbroken texture
+		"$envmaptint" "{201 201 201}"
+	}
+
+	// On the low end, envmaptint + lightmap tint both use the average alpha value 
+	SDK_ShatteredGlass_DX7
+	{
+		// This is roughly equal to the average value of alpha channel of the unbroken basetexture
+		"$lightmaptint" "{128 128 128}"
+
+		// This is roughly equal to the average value of envmapmask of the unbroken texture
+		// times the average value of the alpha value of the unbroken base texture
+		"$envmaptint" "{100 100 100}"
+	}
+
+	"$nocull" 1
+	"Proxies"
+	{
+		"BreakableSurface"
+		{
+		}
+	}
+}
+SDK_Refract
+{
+ 	"$model" 1
+	"$refractamount" ".025"
+ 	"$bluramount" "1"
+	"$REFRACTTINT" "{183 204 218}"
+	"$scale" "[1 1]"
+	"$dudvmap" "glass/glass_normal"
+	"$normalmap" "glass/glass_normal"
+	"$surfaceprop" "glass"
+
+	"$envmap" "env_cubemap"
+	"$envmapcontrast" "1"
+	"$envmapsaturation" "[1 1 1]"
+	"$envmaptint" "[.71 .79 .85]"
+
+	"<dx90"
+	{
+		"$fallbackmaterial" "glass/refract01_dx8"
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Glass/refract01_dx8"
+	"$surfaceprop" "glass"
+	"%keywords" "portal"
+
+	//"$envmap" "env_cubemap"
+	//"$envmaptint" "[.02 .00 .00]"
+
+	//"$additive" "1"
+	"$translucent" 1
+	"$nocull" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "Lights/light_orange001"
+	"$selfillum" 1
+	"$surfaceprop" "glass"
+	"$reflectivity" "[0 0 0]"
+	"$nodecal" "1"
+}
+
+SDK_LightmappedGeneric
+{
+	// Original shader: BaseTimesLightmapSelfIllum
+	"$basetexture" "lights/light_recessedcool001"
+	"$selfillum" 1
+	"$surfaceprop" "glass" 
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	// Original shader: BaseTimesLightmapSelfIllum
+	"$basetexture" "lights/light_recessedcool002"
+	"$selfillum" 1
+	"$surfaceprop" "glass"
+	"%keywords" "portal"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "Lights/White002"
+	"$selfillum" 1
+	"$surfaceprop" "glass"
+	"$reflectivity" "[0 0 0]"
+	"$nodecal" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "Lights/White002"
+	"$selfillum" 1
+	"$surfaceprop" "glass"
+	"$reflectivity" "[0 0 0]"
+	"$nodecal" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "Lights/White002"
+	"$selfillum" 1
+	"$surfaceprop" "glass"
+	"$reflectivity" "[0 0 0]"
+	"$nodecal" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "Lights/White002"
+	"$selfillum" 1
+	"$surfaceprop" "glass"
+	"$reflectivity" "[0 0 0]"
+	"$nodecal" "1"
+}
+SDK_LightmappedGeneric
+{
+	// Original shader: BaseTimesLightmap
+	"$basetexture" "Metal/metalwall060a"
+	"$surfaceprop" "metal"
+	"%keywords" "airexchange,combine"
+	"%noportal" 1
+}
+SDK_LightmappedGeneric
+{
+	// Original shader: BaseTimesLightmap
+	"$basetexture" "Metal/metalbeam_bts_001a"
+	"$surfaceprop" "metal"
+	"%noportal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"metal/metaldoor_white01"
+	"$surfaceprop" "metal"
+	"$envmap"  "env_cubemap"
+	"$basealphaenvmapmask" 1
+	"$envmaptint" "[ .04 .04 .04 ]"
+	"%keywords" "portal"
+	"%noportal" 1
+
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Props/metalduct004a"
+	"$surfaceprop" "metalvent"
+	"%noportal" 1
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Metal/metalfloor_bts_001a"
+	"%keywords" "portal"
+	//"$bumpmap" "Metal/metalfloor_bts_001a_normal"
+	"$surfaceprop" "metal"
+	"%noportal" 1
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Metal/metalfloor_bts_001b"
+	"$surfaceprop" "metal"
+	"%keywords" "portal"
+	"$envmaptint" "[ .56 .56 .56 ]"
+	"$envmap" "env_cubemap"
+	"$basealphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"%noportal" 1
+	"$reflectivity" "[.35 .30 .27 ]" //this is a artificial radiosity boost
+	
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Metal/metalgrate011a"
+	"%compilepassbullets" 1
+	"$surfaceprop" "metalgrate"
+	"%keywords" "c17industrial,kraken"
+
+	"$AlphaTest" "1"
+	"$AlphaTestReference" "0.3"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Metal/metalgrate018"
+	"%compilepassbullets" 1
+	"$surfaceprop" "metalgrate"
+	"%keywords" "portal"
+
+	"$AlphaTest" "1"
+	"$AlphaTestReference" "0.3"
+	"$AllowAlphaToCoverage" "1"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Metal/metalgrate018b"
+	"%compilepassbullets" 1
+	"$surfaceprop" "metalgrate"
+	"%keywords" "portal"
+	"$translucent" 1
+//	"$alphatest" 1
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Metal/metalgrate_bts_001a"
+	"%compilepassbullets" 1
+	"$surfaceprop" "metalgrate"
+	"%keywords" "portal"
+	"$translucent" 1
+}
+SDK_LightmappedGeneric
+{
+
+	"$basetexture" "Metal/metalwall048b"
+	"$surfaceprop" "metal"
+	"%keywords" "portal"
+	"%noportal" 1
+
+	"$envmap" "env_cubemap"
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" "[ 0.6 0.5 0.5 ]"
+
+	"$reflectivity" "[ .35 .30 .27 ]" //this is a artificial radiosity boost
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "metal/metalwall048b_height-ssbump"
+		"$ssbump" "1"
+		"$normalmapalphaenvmapmask" 1
+		"$envmaptint" "[ 0.6 0.5 0.5 ]"
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "metal/metalwall048b_height-ssbump"
+		"$ssbump" "1"
+		"$normalmapalphaenvmapmask" 1
+		"$envmaptint" "[ 0.6 0.5 0.5 ]"
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "Metal/metalwall048b_normal"
+		"$nodiffusebumplighting" 1
+		"$normalmapalphaenvmapmask" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Metal/metalwall048b_dx8"
+		"$basealphaenvmapmask" 1
+		"$envmaptint" "[ 0.2 0.15 0.15 ]"
+	}
+	
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	// same as o48b, with no bump or spec
+	"$basetexture" "Metal/metalwall048b"
+	"$surfaceprop" "metal"
+	"%keywords" "combine, portal"
+	"%noportal" 1
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "metal/metalwall048b_gradient"
+	"$selfillum" 1
+	"$surfaceprop" "glass" 
+	"%keywords" "portal"
+	"%noportal" 1
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Metal/metalwall048b_lrg"
+	"$surfaceprop" "metal"
+	"%noportal" 1
+	"%keywords" "portal"
+
+	"$envmap" "env_cubemap"
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" "[ 0.6 0.5 0.5 ]"
+
+	"$reflectivity" "[ .35 .30 .27 ]" //this is a artificial radiosity boost
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "metal/metalwall048b_lrg_height-ssbump"
+		"$ssbump" "1"
+		"$normalmapalphaenvmapmask" 1
+		"$envmaptint" "[ 0.6 0.5 0.5 ]"
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "metal/metalwall048b_lrg_height-ssbump"
+		"$ssbump" "1"
+		"$normalmapalphaenvmapmask" 1
+		"$envmaptint" "[ 0.6 0.5 0.5 ]"
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$basetexture" "Metal/metalwall048b_lrg"
+		"$bumpmap" "Metal/metalwall048b_lrg_normal"
+		"$nodiffusebumplighting" 1
+		"$normalmapalphaenvmapmask" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Metal/metalwall048b_lrg_dx8"
+		"$basealphaenvmapmask" 1
+		"$envmaptint" "[ 0.2 0.15 0.15 ]"
+	}
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Metal/metalwall048b_med"
+	"$surfaceprop" "metal"
+	"%keywords" "portal"
+	"%noportal" 1
+
+	"$envmap" "env_cubemap"
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" "[ 0.6 0.5 0.5 ]"
+
+	"$reflectivity" "[ .35 .30 .27 ]" //this is a artificial radiosity boost
+
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "metal/metalwall048b_med_height-ssbump"
+		"$ssbump" "1"
+		"$normalmapalphaenvmapmask" 1
+		"$envmaptint" "[ 0.6 0.5 0.5 ]"
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "metal/metalwall048b_med_height-ssbump"
+		"$ssbump" "1"
+		"$normalmapalphaenvmapmask" 1
+		"$envmaptint" "[ 0.6 0.5 0.5 ]"
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "Metal/metalwall048b_med_normal"
+		"$nodiffusebumplighting" 1
+		"$normalmapalphaenvmapmask" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Metal/metalwall048b_med_dx8"
+		"$basealphaenvmapmask" 1
+		"$envmaptint" "[ 0.2 0.15 0.15 ]"
+	}
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+
+	"$basetexture" "Metal/metalwall048c"
+	"$surfaceprop" "metal"
+	"%keywords" "portal"
+	"%noportal" 1
+
+	"$envmap" "env_cubemap"
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" "[ 0.75 0.5 0.5 ]"
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "metal/metalwall048b_height-ssbump"
+		"$ssbump" "1"
+		"$normalmapalphaenvmapmask" 1
+		"$envmaptint" "[ 0.75 0.5 0.5 ]"
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "metal/metalwall048b_height-ssbump"
+		"$ssbump" "1"
+		"$normalmapalphaenvmapmask" 1
+		"$envmaptint" "[ 1.0 .75 0.75 ]"
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "Metal/metalwall048b_normal"
+		"$nodiffusebumplighting" 1
+		"$normalmapalphaenvmapmask" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Metal/metalwall048c"
+		"$basealphaenvmapmask" 1
+	}
+	
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "metal/metalwall048c_gradient"
+	"$selfillum" 1
+	"$surfaceprop" "glass" 
+	"%keywords" "portal"
+	"%noportal" 1
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Metal/metalwall048e"
+	"$surfaceprop" "metal"
+	"%keywords" "combine, portal"
+	//"$bumpmap" "Metal/metalwall048b_normal"
+	"$bumpmap" "metal/metalwall048b_height-ssbump"
+	"$ssbump" "1"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" "[ 0.75 .50 0.50 ]"
+	"%noportal" 1
+	"$reflectivity" "[ .35 .30 .27 ]" //this is a artificial radiosity boost
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Metal/metalwall_bts_001b"
+	"%keywords" "portal"
+	"$bumpmap" "Metal/metalwall_bts_001a_normal"
+	"$surfaceprop" "metal"
+	"$envmaptint" "[ .5 .5 .75 ]"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"%noportal" 1
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Metal/metalwall_bts_002a"
+	"$surfaceprop" "metal"
+	"%keywords" "portal"
+	"%noportal" 1
+
+	"$envmap" "env_cubemap"
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" "[ 0.4 0.2 0.2 ]"
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "metal/metalwall_bts_002a_height-ssbump"
+		"$ssbump" "1"
+		"$normalmapalphaenvmapmask" 1
+		"$envmaptint" "[ 0.4 0.2 0.2 ]"
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "metal/metalwall_bts_002a_height-ssbump"
+		"$ssbump" "1"
+		"$normalmapalphaenvmapmask" 1
+		"$envmaptint" "[ 0.4 0.2 0.2 ]"
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "Metal/metalwall_bts_002a_normal"
+		"$nodiffusebumplighting" 1
+		"$normalmapalphaenvmapmask" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Metal/metalwall_bts_002a"
+		"$basealphaenvmapmask" 1
+	}
+	
+}
+
+SDK_LightmappedGeneric
+{
+	"$basetexture" "metal/metalwall_bts_002c"
+	"$selfillum" 1
+	"$surfaceprop" "metal" 
+	"%keywords" "portal"
+	"%noportal" 1
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"metal/metalwall_bts_002d"
+	"$surfaceprop"	"default"
+        "%keywords" "portal"
+	"%noportal" 1
+
+} 
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Metal/metalwall_bts_003a"
+	"%keywords" "portal"
+	"$surfaceprop" "metal"
+	"$envmaptint" "[ .10 .05 .05 ]"
+	"$envmap" "env_cubemap"
+
+	//"$envmapcontrast" 1
+	//"$envmapsaturation" 1
+	"%noportal" 1
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "Metal/metalwall_bts_003a_normal"
+		//"$nodiffusebumplighting" 1
+		"$normalmapalphaenvmapmask" 1
+		"$envmaptint" "[ .10 .05 .05 ]"
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "Metal/metalwall_bts_003a_normal"
+		//"$nodiffusebumplighting" 1
+		"$normalmapalphaenvmapmask" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Metal/metalwall_bts_003a"
+		"$basealphaenvmapmask" 1
+	}
+
+	"LightmappedGeneric_hdr_dx9"
+	{
+		// put HDR override stuff here
+		"$envmaptint" "[ .10 .05 .05 ]"
+		"$bumpmap" "Metal/metalwall_bts_003a_normal"
+		"$normalmapalphaenvmapmask" 1
+	}
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Metal/metalwall_bts_004a"
+	"%keywords" "portal"
+	"$surfaceprop" "metal"
+	"$envmaptint" "[ .25 .25 .25 ]"
+	"$envmap" "env_cubemap"
+	"%noportal" 1
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Metal/metalwall_bts_005a"
+	"%keywords" "portal"
+	"$surfaceprop" "metal"
+	"%noportal" 1
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Metal/metalwall_bts_006a"
+	"$bumpmap" "Metal/metalwall_bts_006a_normal"
+	"%keywords" "portal"
+	"$surfaceprop" "metal"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" "[ 0.4 0.4 0.4 ]"
+	"%noportal" 1
+	"$reflectivity" "[ .35 .30 .27 ]" //this is a artificial radiosity boost
+}
+
+SDK_LightmappedGeneric
+{
+	"$basetexture" "metal/metalwall_bts_006a_gradient"
+	"$selfillum" 1
+	"$surfaceprop" "metal" 
+	"%keywords" "portal"
+	"%noportal" 1
+	"$reflectivity" "[ .35 .30 .27 ]" //this is a artificial radiosity boost
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"metal/metalwall_bts_006b"
+	"$bumpmap" "Metal/metalwall_bts_006a_normal"
+	"%keywords" "portal"
+	"$surfaceprop" "metal"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" "[ 0.4 0.4 0.4 ]"
+	"%noportal" 1
+	"$reflectivity" "[ .35 .30 .27 ]" //this is a artificial radiosity boost
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "metal/metalwall_bts_006b_gradient"
+	"$selfillum" 1
+	"$surfaceprop" "metal" 
+	"%keywords" "portal"
+	"%noportal" 1
+	"$reflectivity" "[ .35 .30 .27 ]" //this is a artificial radiosity boost
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"metal/metalwall_bts_006c_gradient"
+	"$bumpmap" "Metal/metalwall_bts_006a_normal"
+	"%keywords" "portal"
+	"$surfaceprop" "metal"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" "[ 0.4 0.4 0.4 ]"
+	"%noportal" 1
+	"$reflectivity" "[ .35 .30 .27 ]" //this is a artificial radiosity boost
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"metal/metalwall_bts_006d_gradient"
+	"$bumpmap" "Metal/metalwall_bts_006a_normal"
+	"%keywords" "portal"
+	"$surfaceprop" "metal"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" "[ 0.4 0.4 0.4 ]"
+	"%noportal" 1
+	"$reflectivity" "[ .35 .30 .27 ]" //this is a artificial radiosity boost
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"metal/metalwall_bts_006e_cable"
+        "$surfaceprop" "metal"
+        "%keywords" "portal"
+        "%noportal" 1
+
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "metal/metal_lift001"
+	"$basealphaenvmapmask" 1
+	"$envmap" "env_cubemap"
+	"$surfaceprop" "metal"
+	"%keywords" "portal"
+	"%noportal" 1
+	"$envmaptint" "[ .9 .9 .9 ]"
+//	"$envmapcontrast" 0.5
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "metal/metal_lift001e"
+	"$basealphaenvmapmask" 1
+	"$envmap" "env_cubemap"
+	"$surfaceprop" "metal"
+	"%keywords" "portal"
+	"%noportal" 1
+	"$envmaptint" "[ .9 .9 .9 ]"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "metal/metal_lift001_gradient"
+	"$selfillum" 1
+	"$envmap" "env_cubemap"
+	"$surfaceprop" "metal"
+	"%keywords" "portal"
+	"%noportal" 1
+	"$envmaptint" "[ .9 .9 .9 ]"
+//	"$envmapcontrast" 0.5
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "metal/metal_modular_floor001"
+	"$surfaceprop" "metal"
+	"%keywords" "portal"
+	"%noportal" 1
+
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" "[0.6 0.5 0.5]"
+	"$bumpmap" "metal/metal_modular_floor001_height-ssbump"
+	"$ssbump" "1"
+
+	"$reflectivity" "[ .35 .30 .27 ]" //this is a artificial radiosity boost
+
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "metal/metal_modular_floor002"
+	"$surfaceprop" "metal"
+	"%keywords" "portal"
+	"%noportal" 1
+
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" "[0.6 0.5 0.5]"
+	"$bumpmap" "metal/metal_modular_floor001_height-ssbump"
+	"$ssbump" "1"
+
+	"$reflectivity" "[ .35 .30 .27 ]" //this is a artificial radiosity boost
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_chair"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_clipboard"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_clipboard_a"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_clipboard_b"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_clipboard_c"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_clipboard_d"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_shelf"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_stool"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_table"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_turret"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/cage_light"
+	"envmap" "env_cubemap"
+        "$selfillum" 1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/clear_tubes"
+
+	"$bumpmap" "models\props_bts/clear_tubes_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props_bts/clear_tubes_exponent"
+	"$phongboost" "1"	
+	"$lightwarptexture" "models\props_bts/clear_tubes_lightwarp"
+	"$phongfresnelranges"	"[0.5 1 2.5]"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" 1
+
+  //"$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/clear_tubes_broken_glass"
+
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[.20 .30 .35]"
+	"$additive" "1"
+	"$translucent" 1
+	"$nocull" "1"
+
+	//"$bumpmap" "models\props_bts/clear_tubes_glass_normal"
+	//"$phong" "1"
+	//"$phongexponenttexture" "models\props_bts/clear_tubes_glass_exponent"
+	//"$phongboost" "20"	
+	//"$lightwarptexture" "models\props_bts/clear_tubes_glass_lightwarp"
+	//"$phongfresnelranges"	"[1 2 5]"
+
+
+//  	"$normalmapalphaenvmapmask" 1
+	"$alphaenvmapmask" 1
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/clear_tubes_glass"
+
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[.20 .30 .35]"
+	"$additive" "1"
+	"$translucent" 1
+	"$nocull" "1"
+
+
+	//"$bumpmap" "models\props_bts/clear_tubes_glass_normal"
+
+	//"$phong" "0"
+	//"$phongexponenttexture" "models\props_bts/clear_tubes_glass_exponent"
+	//"$phongboost" "1"	
+	//"$lightwarptexture" "models\props_bts/clear_tubes_glass_lightwarp"
+	//"$phongfresnelranges"	"[0.5 1 2.5]"
+
+
+//  	"$normalmapalphaenvmapmask" 1
+	"$alphaenvmapmask" 1
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models\props_bts\computer"
+	"$envmap" "env_cubemap"
+	"$envmapmask" "models\props_bts\computer_ref"
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models\props_bts\computer"
+	"$envmap" "env_cubemap"
+	"$envmapmask" "models\props_bts\computer_case_ref"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/emergency_phone"
+	"envmap" "env_cubemap"
+  	"$model"	1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models\props_bts\exit_ceiling"
+	"$selfillum" "1"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/Fan01"
+
+
+	"$bumpmap" "models\props_bts\Fan01_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props_bts\Fan01_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "10"	
+	"$lightwarptexture" "models\props_bts\Fan01_lightwarp"
+	"$phongfresnelranges"	"[5 1 2]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" 1
+
+  "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models\props_bts\fire_extinguisher"
+	"$envmap" "env_cubemap"
+	"$envmapmask" "models\props_bts\fire_extinguisher_ref"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/Glados_Aperturedoor"
+	"envmap" "env_cubemap"
+		"%noportal" 1
+	
+        //"$selfillum" 1
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_ball"
+	"envmap" "env_cubemap"
+        "$selfillum" 1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_ball_01"
+	"envmap" "env_cubemap"
+        "$selfillum" 1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_ball_02"
+	"envmap" "env_cubemap"
+        "$selfillum" 1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_ball_03"
+	"envmap" "env_cubemap"
+        "$selfillum" 1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_ball_04"
+	"envmap" "env_cubemap"
+        "$selfillum" 1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_body"
+	"envmap" "env_cubemap"
+        "$selfillum" 1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/Glados_bunker"
+	"envmap" "env_cubemap"
+		"%noportal" 1
+	
+        //"$selfillum" 1
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/Glados_bunker_glass"
+	"$translucent" "1"
+	"$additive" "1"
+	"envmap" "env_cubemap"
+	"%noportal" 1
+
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_disc"
+	"envmap" "env_cubemap"
+        //"$selfillum" 1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/Glados_floorlight"
+	"envmap" "env_cubemap"
+		"%noportal" 1
+	
+        //"$selfillum" 1
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/Glados_floorlight_glass"
+	"$translucent" "1"
+	"$additive" "1"
+	"envmap" "env_cubemap"
+	"%noportal" 1
+
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_generator"
+	"envmap" "env_cubemap"
+        //"$selfillum" 1
+	"%noportal" 1
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_generator_sheet_01"
+	"envmap" "env_cubemap"
+        //"$selfillum" 1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_generator_sheet_02"
+	"envmap" "env_cubemap"
+        //"$selfillum" 1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_generator_sheet_03"
+	"envmap" "env_cubemap"
+        //"$selfillum" 1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_generator_sheet_04"
+	"envmap" "env_cubemap"
+        //"$selfillum" 1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models/props_bts/glados_screenborder"
+	"envmap" "env_cubemap"
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/horizontal_piston"
+	"envmap" "env_cubemap"
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models/props_bts/lab_floorlight"
+	"envmap" "env_cubemap"
+  	"$model"	1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/Lab_floorlight_glass"
+	"$translucent" "1"
+	"$additive" "1"
+	"envmap" "env_cubemap"
+	"%noportal" 1
+
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/lab_phone"
+	"envmap" "env_cubemap"
+  	"$model"	1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts\ladder_01"
+//	"$envmap" "env_cubemap"
+//	"$basealphaenvmapmask" 1
+//	"$envmaptint" "[ .5 .5 .5]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture" "models/gladdysDestruction/machineCmap"
+	"envmap" "env_cubemap"
+	"$envmaptint" "[.35 .35 .35]"
+//        "$selfillum" 1
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/metal_block"
+	"envmap" "env_cubemap"
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/mini_piston"
+	"envmap" "env_cubemap"
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture" "Concrete/observationwall_001a"
+	"envmap" "env_cubemap"
+        "$selfillum" 1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models\props_bts\plant01"
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models\props_bts\plant02"
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models\props_bts\projector"
+	"$envmap" "env_cubemap"
+	"$envmapmask" "models\props_bts\projector_ref"
+	"$selfillum" "1"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/gladdysDestruction/rocket_engine"
+//	"$bumpmap" "Models/props_silo/rocket_engine_normal" //normalmap (make sure to include the specular mask in the alpha channel 
+//	"$phong" "1" //this turns on the phong effect
+//	"$phongalbedotint" "1"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[.35 .35 .35]"
+//	"$normalmapalphaenvmapmask" 1
+//	"$phongexponenttexture" "Models/props_silo/rocket_engine_exponent"
+//	"$phongexponent" "10" //change this number to make the specular highlight bigger or smaller (larger numbers give you a smaller highlight)
+//	"$phongboost" ".4" //use this to increase/decrease the highlight intensity 
+//	"$phongfresnelranges" "[2 7 75]" 
+
+}
+
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/Rocket_Sentry"
+	"envmap" "env_cubemap"
+        "$selfillum" 1
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models\props_bts\screen"
+	"$envmap" "env_cubemap"
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models\props_bts\trash_can"
+	"$envmap" "env_cubemap"
+	"$envmapmask" "models\props_bts\trash_can_ref"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/vertical_piston"
+	"envmap" "env_cubemap"
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\player/chell_body"
+	"$bumpmap" "models\player/chell_body_normal"
+	"$halflambert" "1"
+	"$nodecal" "1"
+	"$model" "1"
+	
+	"$phong" "1"
+	"$phongexponenttexture" "models\player/chell_body_exponent"
+//	"$phongexponent" "25"
+	"$phongboost" "6 "	
+	"$lightwarptexture" "models\player/chell_body_lightwarp"
+	"$phongfresnelranges"	"[0.04 0.4 1]"
+
+
+}
+
+
+
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\player/chell_face"
+	"$bumpmap" "models\player/chell_face_normal"
+	"$halflambert" "1"
+	"$nodecal" "1"
+	"$model" "1"
+	
+	"$ambientocclusiontexture" "models/alyx/chell_occlusion"
+//	"$phongexponent" "25"
+	"$phongexponenttexture" "models\player/chell_face_exponent"
+	"$phongboost" "4"	
+	"$lightwarptexture" "models\player/chell_face_lightwarp"
+	"$phongfresnelranges"	"[0 0.5 1]"
+
+
+}
+
+
+
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\player/chell_hair"
+
+
+	"$bumpmap" "models\player/chell_hair_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\player/chell_hair_exponent"
+	
+	"$phongboost" "10"	
+//	"$lightwarptexture" "models\player/chell_hair_lightwarp"
+	"$phongfresnelranges"	"[0 0.5 1]"
+
+
+	"$translucent" 1
+	"$halflambert" 1
+	"$nodecal" "1"
+	"$nocull" 1 
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\player/chell_hairclip"
+
+
+	"$bumpmap" "models\player/chell_hairclip_normal"
+	"$phong" "1"
+	
+	"$phongboost" "10"	
+	"$phongfresnelranges"	"[0 0.5 1]"
+
+
+	"$translucent" 1
+	"$halflambert" 1
+	"$nodecal" "1"
+	"$nocull" 1 
+
+}
+SDK_EyeRefract
+{
+	"$Iris"               "/models/player/eyeball_l"			  // Iris color in RGB with cornea noise in A
+	"$AmbientOcclTexture" "/models/player/eyeball_l_ambient"				  // Ambient occlusion in RGB, A unused
+	"$Envmap"             "Engine/eye-reflection-cubemap-"    // Reflection environment map
+	"$CorneaTexture"      "Engine/eye-cornea"                 // Special texture that has 2D cornea normal in RG and other data in BA
+
+	"$EyeballRadius" "0.6"				// Default 0.5
+	"$AmbientOcclColor" "[0.13 0.13 0.13]"	// Default 0.33, 0.33, 0.33
+	"$Dilation" "0.75"					// Default 0.5
+	"$ParallaxStrength" "0.25"          // Default 0.25
+	"$CorneaBumpStrength" "1.0"			// Default 1.0
+
+	"$halflambert" "1"
+	"$nodecal" "1"
+
+	// These effects are only available in ps.2.0b and later
+	"$RaytraceSphere" "0"				// Default 1 - Enables raytracing in the pixel shader to make the eyeball look round
+	"$SphereTexkillCombo" "0"			// Default 1 - Enables killing pixels that don't ray-intersect the sphere
+
+	// DX8 ps.1.1 fallbacks, original HL2 eyes
+	"Eyes_dx8"
+	{
+		"$basetexture" "/models/player/eyeball_l_dx8"
+		"$iris" "/models/player/pupil_l"
+	}
+}
+SDK_EyeRefract
+{
+	"$Iris"               "/models/player/eyeball_r"			  // Iris color in RGB with cornea noise in A
+	"$AmbientOcclTexture" "/models/player/eyeball_r_ambient"				  // Ambient occlusion in RGB, A unused
+	"$Envmap"             "Engine/eye-reflection-cubemap-"    // Reflection environment map
+	"$CorneaTexture"      "Engine/eye-cornea"                 // Special texture that has 2D cornea normal in RG and other data in BA
+
+	"$EyeballRadius" "0.6"				// Default 0.5
+	"$AmbientOcclColor" "[0.13 0.13 0.13]"	// Default 0.33, 0.33, 0.33
+	"$Dilation" "0.75"					// Default 0.5
+	"$ParallaxStrength" "0.25"          // Default 0.25
+	"$CorneaBumpStrength" "1.0"			// Default 1.0
+
+	"$halflambert" "1"
+	"$nodecal" "1"
+
+	// These effects are only available in ps.2.0b and later
+	"$RaytraceSphere" "0"				// Default 1 - Enables raytracing in the pixel shader to make the eyeball look round
+	"$SphereTexkillCombo" "0"			// Default 1 - Enables killing pixels that don't ray-intersect the sphere
+
+	// DX8 ps.1.1 fallbacks, original HL2 eyes
+	"Eyes_dx8"
+	{
+		"$basetexture" "/models/player/eyeball_r_dx8"
+		"$iris" "/models/player/pupil_r"
+	}
+}
+SDK_UnlitGeneric
+{
+	// Original shader: AddTexture
+	"$basetexture" "models/player/glint"
+	"$additive" 1
+	"$model" 1
+}
+SDK_Teeth
+{
+	"$basetexture" "models/player/lower_teeth"
+	"$model" 1
+	"$clientshader" "MouthShader"
+	"$halflambert" 1
+}
+SDK_Teeth
+{
+	"$basetexture" "models/player/mouth"
+	"$model" 1
+	"$clientshader" "MouthShader"
+	"$halflambert" 1
+}
+SDK_Teeth
+{
+	"$basetexture" "models/player/upper_teeth"
+	"$model" 1
+	"$clientshader" "MouthShader"
+	"$halflambert" 1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set01/128_fuse_set01"
+	"$surfaceprop"	"metal"
+	"$selfillum" 1
+
+"Proxies"
+{
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".8"
+"sinemax" "1"
+"resultVar" "$selfillumtint[0]"
+}
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".2"
+"sinemax" "1"
+"resultVar" "$selfillumtint[1]"
+}
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".2"
+"sinemax" "1"
+"resultVar" "$selfillumtint[2]"
+}
+}
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set01/128_fuse_set01_b"
+	"$surfaceprop"	"metal"
+	"$selfillum" 1
+
+"Proxies"
+{
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".8"
+"sinemax" "1"
+"resultVar" "$selfillumtint[0]"
+}
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".2"
+"sinemax" "1"
+"resultVar" "$selfillumtint[1]"
+}
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".2"
+"sinemax" "1"
+"resultVar" "$selfillumtint[2]"
+}
+}
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set02/128_fuse_set02"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set02/128_fuse_set02_b"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set03/128_fuse_set03"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set03/128_fuse_set03_b"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set04/128_fuse_set04"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set04/128_fuse_set04_b"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set05/128_fuse_set05"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set05/128_fuse_set05_b"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set06/128_fuse_set06"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set06/128_fuse_set06_b"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set07/128_fuse_set07"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set07/128_fuse_set07_b"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set08/128_fuse_set08"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set08/128_fuse_set08_b"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set09/128_fuse_set09"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set09/128_fuse_set09_b"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set10/128_fuse_set10"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/128_fuse_set10/128_fuse_set10_b"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/autoportal_frame/autoportal_frame"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props/autoportal_frame/autoportal_frame_n"
+	"$selfillum"	1
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"10"
+	"$phongexponenttexture"	"models/props/autoportal_frame/autoportal_frame_exp"
+	"$phongfresnelranges"	"[5 1 2]"
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Ball_Catcher_sheet"
+
+
+	"$bumpmap" "models\props\Ball_Catcher_sheet_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\Ball_Catcher_sheet_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "10"	
+	"$lightwarptexture" "models\props\Ball_Catcher_sheet_lightwarp"
+	"$phongfresnelranges"	"[5 1 2]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" "1"
+    "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Bed01"
+
+
+	"$bumpmap" "models\props\Bed01_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\Bed01_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "4"	
+	//"$lightwarptexture" "models\props\Bed01_lightwarp"
+	"$phongfresnelranges"	"[1 1.5 2]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//      "$normalmapalphaenvmapmask" "1"
+        "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Bed01_glass"
+
+	"$envmap" "env_cubemap"
+  	"$alphaenvmapmask" "1"
+	"$envmaptint" "[.20 .30 .35]"
+
+	"$additive" 1
+	"$surfaceprop" "glass"
+	"$translucent" 1
+	"$nocull" "1"
+
+//	"$bumpmap" "models\props\Bed01_glass_normal"
+//	"$phong" "1"
+//	"$phongexponenttexture" "models\props\Bed01_glass_exponent"
+//	"$phongexponent" "25"
+	
+//	"$phongboost" "10"	
+//	"$lightwarptexture" "models\props\Bed01_glass_lightwarp"
+//	"$phongfresnelranges"	"[5 1 2]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/box_dropper"
+        "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/box_dropper_tube"
+
+	"$additive" 1
+	"$envmap" "env_cubemap"
+  	"$alphaenvmapmask" "1"
+	"$bumpmap" "models\props\box_dropper_tube_normal"
+
+	"$envmaptint" "[.20 .30 .35]"
+	"$translucent" 1
+	"$nocull" "1"
+
+//	"$phong" "1"
+	"$phongexponenttexture" "models\props\box_dropper_tube_exponent"
+	"$phongexponent" "1"	
+	"$phongboost" "1"	
+//	"$lightwarptexture" "models\props\box_dropper_tube_lightwarp"
+	"$phongfresnelranges"	"[1 2 5]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/bts_bed/bts_bed"
+	"$surfaceprop"	"cardboard"
+	"$bumpmap"	"models/props/bts_bed/bts_bed_n"
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Button"
+
+
+	"$bumpmap" "models\props\button_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\button_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "1"	
+	//"$lightwarptexture" "models\props\button_lightwarp"
+	"$phongfresnelranges"	"[1 1.5 2]"
+//	"$halflambert" "1"
+
+// 	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" "1"
+  "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/cake/cake"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props/cake/cake_n"
+
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"5"
+	"$phongexponenttexture"	"models/props/cake/cake_exp"
+	"$phongfresnelranges"	"[1 1.5 2]"
+
+	"LightmappedGeneric_HDR_DX9"
+	{
+		"$envmap"	"env_cubemap"
+	}
+
+	"LightmappedGeneric_DX9"
+	{
+		"$envmap"	"env_cubemap"
+	}
+	
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/claw/claw"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/clock"
+
+	"$bumpmap" "models\props\clock_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\clock_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "3"	
+	"$lightwarptexture" "models\props\clock_lightwarp"
+	"$phongfresnelranges"	"[5 1 2]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" 1
+
+    "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Combine_Ball_Launcher"
+
+
+	"$bumpmap" "models\props\Combine_Ball_Launcher_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\Combine_Ball_Launcher_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "10"	
+	"$lightwarptexture" "models\props\Combine_Ball_Launcher_lightwarp"
+	"$phongfresnelranges"	"[5 1 2]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" "1"
+
+    "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Door_01"
+
+
+	"$bumpmap" "models\props\Door_01_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\Door_01_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "1"	
+	//"$lightwarptexture" "models\props\Door_01_lightwarp"
+	"$phongfresnelranges"	"[2 0.5 1]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" 1
+	
+    "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Door_02"
+
+
+	"$bumpmap" "models\props\Door_02_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\Door_02_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "1"	
+	"$lightwarptexture" "models\props\Door_02_lightwarp"
+	"$phongfresnelranges"	"[2 0.5 1]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" "1"
+
+    "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Door_02_a"
+
+
+	"$bumpmap" "models\props\Door_02_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\Door_02_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "1"	
+	"$lightwarptexture" "models\props\Door_02_lightwarp"
+	"$phongfresnelranges"	"[2 0.5 1]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" "1"
+
+    "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Door_02_b"
+
+
+	"$bumpmap" "models\props\Door_02_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\Door_02_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "1"	
+	"$lightwarptexture" "models\props\Door_02_lightwarp"
+	"$phongfresnelranges"	"[2 0.5 1]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" "1"
+
+    "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/elevatorshaft_wall/elevatorshaft_wall"
+	"$surfaceprop"	"metal"
+	"%noportal" 1
+	//"$envmap"	"env_cubemap"
+	//"$envmapmask"	"models/props/elevatorshaft_wall/elevatorshaft_wall_env"
+	"$basemapalphaphongmask" "1"
+	"$phong" 1
+	"$phongboost"	"4"
+	"$phongexponenttexture"	"models/props/elevatorshaft_wall/elevatorshaft_wall_exp"
+	"$phongfresnelranges"	"[5 1.5 2]"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/elevator_caps/elevator_caps"
+	"$surfaceprop"	"metal"
+	//"$envmap"	"env_cubemap"
+	//"$envmapmask"	"models/props/elevatorshaft_wall/elevatorshaft_wall_env"
+	"$basemapalphaphongmask" "1"
+	"$phong" 1
+	"$phongboost"	"4"
+	"$phongexponenttexture"	"models/props/elevator_caps/elevator_caps_exp"
+	"$phongfresnelranges"	"[5 1.5 2]"
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Elevator_glass"
+
+	
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/food_can/food_can"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props/food_can/food_can_n"
+	"$normalmapalphaenvmapmask"	1
+	"$envmap"	"env_cubemap"
+	"$envmaptint" .6 .6 .6
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/glados_ceiling_light/glados_ceiling_light"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props/glados_ceiling_light/glados_ceiling_light_n"
+	"$selfillum"	1
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"4"
+	"$phongexponenttexture"	"models/props/glados_ceiling_light/glados_ceiling_light_exp"
+	"$phongfresnelranges"	"[5 1.5 2]"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/glados_pillar/glados_pillar"
+	"$surfaceprop"	"metal"
+	"$selfillum" 1
+	"$bumpmap"	"models/props/glados_pillar/glados_pillar_n"	
+
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"4"
+	"$phongexponenttexture"	"models/props/glados_pillar/glados_pillar_exp"
+	"$phongfresnelranges"	"[3 1.5 2]"
+"Proxies"
+{
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".8"
+"sinemax" "1"
+"resultVar" "$selfillumtint[0]"
+}
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".2"
+"sinemax" "1"
+"resultVar" "$selfillumtint[1]"
+}
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".2"
+"sinemax" "1"
+"resultVar" "$selfillumtint[2]"
+}
+}
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Glados_stairs"
+	"envmap" "env_cubemap"
+		"%noportal" 1
+        //"$selfillum" 1
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props/glados_stairs_normal"
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"1"
+	"$phongexponenttexture"	"models/props/glados_stairs_exponent"
+	"$phongfresnelranges"	"[1 1.5 1]"
+
+
+}
+
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Glados_stairs_glass"
+	"$translucent" "1"
+	"$additive" "1"
+	"envmap" "env_cubemap"
+	"%noportal" 1
+	"$surfaceprop"	"glass"
+	"$bumpmap"	"models/props/glados_stairs_normal"
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"2"
+	"$phongexponenttexture"	"models/props/glados_stairs_exponent"
+	"$phongfresnelranges"	"[1 1.5 2]"
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	// Original shader: BaseTexture
+	"$basetexture" "models/props/hospital_ivstand01"
+//	"$basealphaenvmapmask" 1
+	"$surfaceprop" "wood"
+//	"$envmap" "env_cubemap"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/kb_mouse/kb_mouse"
+	"$surfaceprop"	"plastic"
+	"$bumpmap"	"models/props/kb_mouse/kb_mouse_n"
+	"$selfillum"	1
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"2"
+	"$phongexponenttexture"	"models/props/kb_mouse/kb_mouse_exp"
+	"$phongfresnelranges"	"[1 1.5 2]"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/lab_chair/lab_chair"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props/lab_chair/lab_chair_n"
+
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"20"
+	"$phongexponenttexture"	"models/props/lab_chair/lab_chair_exp"
+	"$phongfresnelranges"	"[0.5 1 1.5]"
+
+	
+	"LightmappedGeneric_HDR_DX9"
+	{
+		"$envmap"	"env_cubemap"
+	}
+
+	"LightmappedGeneric_DX9"
+	{
+		"$envmap"	"env_cubemap"
+	}
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/lab_desk01/lab_desk01"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/lab_desk02/lab_desk02"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/lab_desk03/lab_desk03"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/lab_desk04/lab_desk04"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/lab_desk05/lab_desk05"
+	"$surfaceprop"	"metal"
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/lab_monitor/lab_monitor"
+	"$surfaceprop"	"plastic"
+	"$bumpmap"	"models/props/lab_monitor/lab_monitor_n"
+	"$selfillum"	1
+	
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"1"
+	"$phongexponenttexture"	"models/props/lab_monitor/lab_monitor_exp"
+	"$phongfresnelranges"	"[1 1.5 2]"
+}
+SDK_UnlitTwoTexture
+{
+	"$basetexture"	"models/props/lab_monitor/lab_monitor_logo"
+	"$surfaceprop"	"metal"
+"%tooltexture" "dev/dev_scanline"
+"$texture2" "dev/dev_scanline"
+"$model" "1"
+
+"$one" 1
+"$zero" 0
+"$temp" 0
+"$texoffset" "[0 0]"
+"$texscale" .25
+"$tex2offset" "[0 0]"
+"$tex2scale" 0 
+"$a_b_halfwidth" 0.1
+"$a_b_noise" 0 
+"$a_s_halfwidth" 0.025
+"$a_s_noise" 0 
+"$a_t_halfwidth" 0.00
+"$a_threshold" 0.7 
+"$alpha_bias" 0.2 
+//
+"$j_b_halfwidth" 2
+"$j_b_noise" 0 
+"$j_s_halfwidth" 0.05
+"$j_s_noise" 0 
+"$j_t_halfwidth" 0.25
+"$j_threshold" 3 
+"$j_basescale" 2 
+//
+"$xo_b_halfwidth" 0.035
+"$xo_b_noise" 0 
+"$xo_s_halfwidth" 0.001
+"$xo_s_noise" 0 
+"$xo_t_halfwidth" 0.0
+"$xo_threshold" 0.1
+
+
+"Proxies"
+{ 
+"Sine"
+{
+"resultVar" "$color[0]"
+"sineperiod" 1
+"sinemin" .9
+"sinemax" .9
+}
+"Sine"
+{
+"resultVar" "$color[1]"
+"sineperiod" .01
+"sinemin" .9
+"sinemax" 1
+} 
+// alpha noise 
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$a_b_halfwidth"
+"resultVar" "$a_b_noise"
+}
+"Abs"
+{
+"srcVar1" "$a_b_noise"
+"resultVar" "$a_b_noise"
+}
+"Subtract"
+{
+"srcvar1" "$one"
+"srcvar2" "$a_b_noise"
+"resultvar" "$a_b_noise"
+}
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$a_s_halfwidth"
+"resultVar" "$a_s_noise"
+}
+"Abs"
+{
+"srcVar1" "$a_s_noise"
+"resultVar" "$a_s_noise"
+}
+"Subtract"
+{
+"srcvar1" "$one"
+"srcvar2" "$a_s_noise"
+"resultvar" "$a_s_noise"
+}
+"GaussianNoise"
+{
+"mean" "$a_threshold"
+"halfwidth" "$a_t_halfwidth"
+"resultVar" "$a_threshold"
+}
+"LessOrEqual"
+{
+"srcVar1" "$a_b_noise"
+"srcVar2" "$a_threshold"
+"lessEqualVar" "$a_b_noise"
+"greaterVar" "$a_s_noise"
+"resultVar" "$temp"
+} 
+// interlace noise 
+
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$j_b_halfwidth"
+"resultVar" "$j_b_noise"
+}
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$j_s_halfwidth"
+"resultVar" "$j_s_noise"
+}
+"GaussianNoise"
+{
+"mean" "$j_threshold"
+"halfwidth" "$j_t_halfwidth"
+"resultVar" "$j_threshold"
+}
+"Abs"
+{
+"srcVar1" "$j_b_noise"
+"resultVar" "$temp"
+}
+"LessOrEqual"
+{
+"srcVar1" "$temp"
+"srcVar2" "$j_threshold"
+"lessEqualVar" "$j_s_noise"
+"greaterVar" "$j_b_noise"
+"resultVar" "$temp"
+}
+"Add"
+{
+"srcvar1" "$temp"
+"srcvar2" "$j_basescale"
+"resultvar" "$tex2scale"
+} 
+
+
+
+// interlacing 
+
+"LinearRamp"
+{
+"resultVar" "$tex2offset[1]"
+//"rate" -.91
+"rate" -.55
+} 
+"TextureTransform"
+{
+// "scaleVar" "$tex2scale"
+"translateVar" "$tex2offset"
+"resultVar" "$texture2transform"
+}
+
+// text 
+//"LinearRamp"
+//{
+//"resultVar" "$texoffset[1]"
+////"rate" -.91
+//"rate" .10
+//} 
+//"TextureTransform"
+//{
+//"translateVar" "$texoffset"
+//"resultVar" "$basetexturetransform"
+//} 
+
+//}
+
+}
+
+}
+SDK_UnlitTwoTexture
+{
+	"$basetexture"	"models/props/lab_monitor/lab_monitor_off"
+	"$surfaceprop"	"metal"
+"%tooltexture" "dev/dev_scanline"
+"$texture2" "dev/dev_scanline"
+"$model" "1"
+
+"$one" 1
+"$zero" 0
+"$temp" 0
+"$texoffset" "[0 0]"
+"$texscale" .25
+"$tex2offset" "[0 0]"
+"$tex2scale" 0 
+"$a_b_halfwidth" 0.1
+"$a_b_noise" 0 
+"$a_s_halfwidth" 0.025
+"$a_s_noise" 0 
+"$a_t_halfwidth" 0.00
+"$a_threshold" 0.7 
+"$alpha_bias" 0.2 
+//
+"$j_b_halfwidth" 2
+"$j_b_noise" 0 
+"$j_s_halfwidth" 0.05
+"$j_s_noise" 0 
+"$j_t_halfwidth" 0.25
+"$j_threshold" 3 
+"$j_basescale" 2 
+//
+"$xo_b_halfwidth" 0.035
+"$xo_b_noise" 0 
+"$xo_s_halfwidth" 0.001
+"$xo_s_noise" 0 
+"$xo_t_halfwidth" 0.0
+"$xo_threshold" 0.1
+
+
+"Proxies"
+{ 
+"Sine"
+{
+"resultVar" "$color[0]"
+"sineperiod" 1
+"sinemin" .9
+"sinemax" .9
+}
+"Sine"
+{
+"resultVar" "$color[1]"
+"sineperiod" .01
+"sinemin" .9
+"sinemax" 1
+} 
+// alpha noise 
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$a_b_halfwidth"
+"resultVar" "$a_b_noise"
+}
+"Abs"
+{
+"srcVar1" "$a_b_noise"
+"resultVar" "$a_b_noise"
+}
+"Subtract"
+{
+"srcvar1" "$one"
+"srcvar2" "$a_b_noise"
+"resultvar" "$a_b_noise"
+}
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$a_s_halfwidth"
+"resultVar" "$a_s_noise"
+}
+"Abs"
+{
+"srcVar1" "$a_s_noise"
+"resultVar" "$a_s_noise"
+}
+"Subtract"
+{
+"srcvar1" "$one"
+"srcvar2" "$a_s_noise"
+"resultvar" "$a_s_noise"
+}
+"GaussianNoise"
+{
+"mean" "$a_threshold"
+"halfwidth" "$a_t_halfwidth"
+"resultVar" "$a_threshold"
+}
+"LessOrEqual"
+{
+"srcVar1" "$a_b_noise"
+"srcVar2" "$a_threshold"
+"lessEqualVar" "$a_b_noise"
+"greaterVar" "$a_s_noise"
+"resultVar" "$temp"
+} 
+// interlace noise 
+
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$j_b_halfwidth"
+"resultVar" "$j_b_noise"
+}
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$j_s_halfwidth"
+"resultVar" "$j_s_noise"
+}
+"GaussianNoise"
+{
+"mean" "$j_threshold"
+"halfwidth" "$j_t_halfwidth"
+"resultVar" "$j_threshold"
+}
+"Abs"
+{
+"srcVar1" "$j_b_noise"
+"resultVar" "$temp"
+}
+"LessOrEqual"
+{
+"srcVar1" "$temp"
+"srcVar2" "$j_threshold"
+"lessEqualVar" "$j_s_noise"
+"greaterVar" "$j_b_noise"
+"resultVar" "$temp"
+}
+"Add"
+{
+"srcvar1" "$temp"
+"srcvar2" "$j_basescale"
+"resultvar" "$tex2scale"
+} 
+
+
+
+// interlacing 
+
+"LinearRamp"
+{
+"resultVar" "$tex2offset[1]"
+//"rate" -.91
+"rate" -.55
+} 
+"TextureTransform"
+{
+// "scaleVar" "$tex2scale"
+"translateVar" "$tex2offset"
+"resultVar" "$texture2transform"
+}
+
+// text 
+//"LinearRamp"
+//{
+//"resultVar" "$texoffset[1]"
+////"rate" -.91
+//"rate" .10
+//} 
+//"TextureTransform"
+//{
+//"translateVar" "$texoffset"
+//"resultVar" "$basetexturetransform"
+//} 
+
+}
+
+}
+SDK_UnlitTwoTexture
+{
+	"$basetexture"	"models/props/lab_monitor/lab_monitor_screen_text"
+	"$surfaceprop"	"metal"
+"%tooltexture" "dev/dev_scanline"
+"$texture2" "dev/dev_scanline"
+"$model" "1"
+
+"$one" 1
+"$zero" 0
+"$temp" 0
+"$texoffset" "[0 0]"
+"$texscale" .25
+"$tex2offset" "[0 0]"
+"$tex2scale" 0 
+"$a_b_halfwidth" 0.1
+"$a_b_noise" 0 
+"$a_s_halfwidth" 0.025
+"$a_s_noise" 0 
+"$a_t_halfwidth" 0.00
+"$a_threshold" 0.7 
+"$alpha_bias" 0.2 
+//
+"$j_b_halfwidth" 2
+"$j_b_noise" 0 
+"$j_s_halfwidth" 0.05
+"$j_s_noise" 0 
+"$j_t_halfwidth" 0.25
+"$j_threshold" 3 
+"$j_basescale" 2 
+//
+"$xo_b_halfwidth" 0.035
+"$xo_b_noise" 0 
+"$xo_s_halfwidth" 0.001
+"$xo_s_noise" 0 
+"$xo_t_halfwidth" 0.0
+"$xo_threshold" 0.1
+
+
+"Proxies"
+{ 
+"Sine"
+{
+"resultVar" "$color[0]"
+"sineperiod" 1
+"sinemin" .9
+"sinemax" .9
+}
+"Sine"
+{
+"resultVar" "$color[1]"
+"sineperiod" .01
+"sinemin" .9
+"sinemax" 1
+} 
+// alpha noise 
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$a_b_halfwidth"
+"resultVar" "$a_b_noise"
+}
+"Abs"
+{
+"srcVar1" "$a_b_noise"
+"resultVar" "$a_b_noise"
+}
+"Subtract"
+{
+"srcvar1" "$one"
+"srcvar2" "$a_b_noise"
+"resultvar" "$a_b_noise"
+}
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$a_s_halfwidth"
+"resultVar" "$a_s_noise"
+}
+"Abs"
+{
+"srcVar1" "$a_s_noise"
+"resultVar" "$a_s_noise"
+}
+"Subtract"
+{
+"srcvar1" "$one"
+"srcvar2" "$a_s_noise"
+"resultvar" "$a_s_noise"
+}
+"GaussianNoise"
+{
+"mean" "$a_threshold"
+"halfwidth" "$a_t_halfwidth"
+"resultVar" "$a_threshold"
+}
+"LessOrEqual"
+{
+"srcVar1" "$a_b_noise"
+"srcVar2" "$a_threshold"
+"lessEqualVar" "$a_b_noise"
+"greaterVar" "$a_s_noise"
+"resultVar" "$temp"
+} 
+// interlace noise 
+
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$j_b_halfwidth"
+"resultVar" "$j_b_noise"
+}
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$j_s_halfwidth"
+"resultVar" "$j_s_noise"
+}
+"GaussianNoise"
+{
+"mean" "$j_threshold"
+"halfwidth" "$j_t_halfwidth"
+"resultVar" "$j_threshold"
+}
+"Abs"
+{
+"srcVar1" "$j_b_noise"
+"resultVar" "$temp"
+}
+"LessOrEqual"
+{
+"srcVar1" "$temp"
+"srcVar2" "$j_threshold"
+"lessEqualVar" "$j_s_noise"
+"greaterVar" "$j_b_noise"
+"resultVar" "$temp"
+}
+"Add"
+{
+"srcvar1" "$temp"
+"srcvar2" "$j_basescale"
+"resultvar" "$tex2scale"
+} 
+
+
+
+// interlacing 
+
+"LinearRamp"
+{
+"resultVar" "$tex2offset[1]"
+//"rate" -.91
+"rate" -.55
+} 
+"TextureTransform"
+{
+// "scaleVar" "$tex2scale"
+"translateVar" "$tex2offset"
+"resultVar" "$texture2transform"
+}
+
+// text 
+"LinearRamp"
+{
+"resultVar" "$texoffset[1]"
+//"rate" -.91
+"rate" .10
+} 
+"TextureTransform"
+{
+"translateVar" "$texoffset"
+"resultVar" "$basetexturetransform"
+} 
+
+}
+
+}
+SDK_UnlitTwoTexture
+{
+	"$basetexture"	"models/props/lab_monitor/lab_monitor_screen_text"
+	"$surfaceprop"	"metal"
+"%tooltexture" "dev/dev_scanline"
+"$texture2" "dev/dev_scanline"
+"$model" "1"
+
+"$one" 1
+"$zero" 0
+"$temp" 0
+"$texoffset" "[0 0]"
+"$texscale" .25
+"$tex2offset" "[0 0]"
+"$tex2scale" 0 
+"$a_b_halfwidth" 0.1
+"$a_b_noise" 0 
+"$a_s_halfwidth" 0.025
+"$a_s_noise" 0 
+"$a_t_halfwidth" 0.00
+"$a_threshold" 0.7 
+"$alpha_bias" 0.2 
+//
+"$j_b_halfwidth" 2
+"$j_b_noise" 0 
+"$j_s_halfwidth" 0.05
+"$j_s_noise" 0 
+"$j_t_halfwidth" 0.25
+"$j_threshold" 3 
+"$j_basescale" 2 
+//
+"$xo_b_halfwidth" 0.035
+"$xo_b_noise" 0 
+"$xo_s_halfwidth" 0.001
+"$xo_s_noise" 0 
+"$xo_t_halfwidth" 0.0
+"$xo_threshold" 0.1
+
+
+"Proxies"
+{ 
+"Sine"
+{
+"resultVar" "$color[0]"
+"sineperiod" 1
+"sinemin" .9
+"sinemax" .9
+}
+"Sine"
+{
+"resultVar" "$color[1]"
+"sineperiod" .01
+"sinemin" .9
+"sinemax" 1
+} 
+// alpha noise 
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$a_b_halfwidth"
+"resultVar" "$a_b_noise"
+}
+"Abs"
+{
+"srcVar1" "$a_b_noise"
+"resultVar" "$a_b_noise"
+}
+"Subtract"
+{
+"srcvar1" "$one"
+"srcvar2" "$a_b_noise"
+"resultvar" "$a_b_noise"
+}
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$a_s_halfwidth"
+"resultVar" "$a_s_noise"
+}
+"Abs"
+{
+"srcVar1" "$a_s_noise"
+"resultVar" "$a_s_noise"
+}
+"Subtract"
+{
+"srcvar1" "$one"
+"srcvar2" "$a_s_noise"
+"resultvar" "$a_s_noise"
+}
+"GaussianNoise"
+{
+"mean" "$a_threshold"
+"halfwidth" "$a_t_halfwidth"
+"resultVar" "$a_threshold"
+}
+"LessOrEqual"
+{
+"srcVar1" "$a_b_noise"
+"srcVar2" "$a_threshold"
+"lessEqualVar" "$a_b_noise"
+"greaterVar" "$a_s_noise"
+"resultVar" "$temp"
+} 
+// interlace noise 
+
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$j_b_halfwidth"
+"resultVar" "$j_b_noise"
+}
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$j_s_halfwidth"
+"resultVar" "$j_s_noise"
+}
+"GaussianNoise"
+{
+"mean" "$j_threshold"
+"halfwidth" "$j_t_halfwidth"
+"resultVar" "$j_threshold"
+}
+"Abs"
+{
+"srcVar1" "$j_b_noise"
+"resultVar" "$temp"
+}
+"LessOrEqual"
+{
+"srcVar1" "$temp"
+"srcVar2" "$j_threshold"
+"lessEqualVar" "$j_s_noise"
+"greaterVar" "$j_b_noise"
+"resultVar" "$temp"
+}
+"Add"
+{
+"srcvar1" "$temp"
+"srcvar2" "$j_basescale"
+"resultvar" "$tex2scale"
+} 
+
+
+
+// interlacing 
+
+"LinearRamp"
+{
+"resultVar" "$tex2offset[1]"
+//"rate" -.91
+"rate" -.55
+} 
+"TextureTransform"
+{
+// "scaleVar" "$tex2scale"
+"translateVar" "$tex2offset"
+"resultVar" "$texture2transform"
+}
+
+// text 
+"LinearRamp"
+{
+"resultVar" "$texoffset[1]"
+//"rate" -.91
+"rate" .20
+} 
+"TextureTransform"
+{
+"translateVar" "$texoffset"
+"resultVar" "$basetexturetransform"
+} 
+
+}
+
+}
+SDK_UnlitTwoTexture
+{
+	"$basetexture"	"models/props/lab_monitor/lab_monitor_screen_text"
+	"$surfaceprop"	"metal"
+"%tooltexture" "dev/dev_scanline"
+"$texture2" "dev/dev_scanline"
+"$model" "1"
+
+"$one" 1
+"$zero" 0
+"$temp" 0
+"$texoffset" "[0 0]"
+"$texscale" .25
+"$tex2offset" "[0 0]"
+"$tex2scale" 0 
+"$a_b_halfwidth" 0.1
+"$a_b_noise" 0 
+"$a_s_halfwidth" 0.025
+"$a_s_noise" 0 
+"$a_t_halfwidth" 0.00
+"$a_threshold" 0.7 
+"$alpha_bias" 0.2 
+//
+"$j_b_halfwidth" 2
+"$j_b_noise" 0 
+"$j_s_halfwidth" 0.05
+"$j_s_noise" 0 
+"$j_t_halfwidth" 0.25
+"$j_threshold" 3 
+"$j_basescale" 2 
+//
+"$xo_b_halfwidth" 0.035
+"$xo_b_noise" 0 
+"$xo_s_halfwidth" 0.001
+"$xo_s_noise" 0 
+"$xo_t_halfwidth" 0.0
+"$xo_threshold" 0.1
+
+
+"Proxies"
+{ 
+"Sine"
+{
+"resultVar" "$color[0]"
+"sineperiod" 1
+"sinemin" .9
+"sinemax" .9
+}
+"Sine"
+{
+"resultVar" "$color[1]"
+"sineperiod" .01
+"sinemin" .9
+"sinemax" 1
+} 
+// alpha noise 
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$a_b_halfwidth"
+"resultVar" "$a_b_noise"
+}
+"Abs"
+{
+"srcVar1" "$a_b_noise"
+"resultVar" "$a_b_noise"
+}
+"Subtract"
+{
+"srcvar1" "$one"
+"srcvar2" "$a_b_noise"
+"resultvar" "$a_b_noise"
+}
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$a_s_halfwidth"
+"resultVar" "$a_s_noise"
+}
+"Abs"
+{
+"srcVar1" "$a_s_noise"
+"resultVar" "$a_s_noise"
+}
+"Subtract"
+{
+"srcvar1" "$one"
+"srcvar2" "$a_s_noise"
+"resultvar" "$a_s_noise"
+}
+"GaussianNoise"
+{
+"mean" "$a_threshold"
+"halfwidth" "$a_t_halfwidth"
+"resultVar" "$a_threshold"
+}
+"LessOrEqual"
+{
+"srcVar1" "$a_b_noise"
+"srcVar2" "$a_threshold"
+"lessEqualVar" "$a_b_noise"
+"greaterVar" "$a_s_noise"
+"resultVar" "$temp"
+} 
+// interlace noise 
+
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$j_b_halfwidth"
+"resultVar" "$j_b_noise"
+}
+"GaussianNoise"
+{
+"mean" "$zero"
+"halfwidth" "$j_s_halfwidth"
+"resultVar" "$j_s_noise"
+}
+"GaussianNoise"
+{
+"mean" "$j_threshold"
+"halfwidth" "$j_t_halfwidth"
+"resultVar" "$j_threshold"
+}
+"Abs"
+{
+"srcVar1" "$j_b_noise"
+"resultVar" "$temp"
+}
+"LessOrEqual"
+{
+"srcVar1" "$temp"
+"srcVar2" "$j_threshold"
+"lessEqualVar" "$j_s_noise"
+"greaterVar" "$j_b_noise"
+"resultVar" "$temp"
+}
+"Add"
+{
+"srcvar1" "$temp"
+"srcvar2" "$j_basescale"
+"resultvar" "$tex2scale"
+} 
+
+
+
+// interlacing 
+
+"LinearRamp"
+{
+"resultVar" "$tex2offset[1]"
+//"rate" -.91
+"rate" -.55
+} 
+"TextureTransform"
+{
+// "scaleVar" "$tex2scale"
+"translateVar" "$tex2offset"
+"resultVar" "$texture2transform"
+}
+
+// text 
+"LinearRamp"
+{
+"resultVar" "$texoffset[1]"
+//"rate" -.91
+"rate" .3
+} 
+"TextureTransform"
+{
+"translateVar" "$texoffset"
+"resultVar" "$basetexturetransform"
+} 
+
+}
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/lab_shelf/lab_shelf"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/lab_shelf_small/lab_shelf_small"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/lift_platform"
+
+	"$bumpmap" "models\props\lift_platform_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\lift_platform_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "10"	
+	"$lightwarptexture" "models\props\lift_platform_lightwarp"
+	"$phongfresnelranges"	"[5 1 2]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" "1"
+
+    "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Light_Rail_Corner"
+
+
+	"$bumpmap" "models\props\Light_Rail_Corner_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\Light_Rail_Corner_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "10"	
+	"$lightwarptexture" "models\props\Light_Rail_Corner_lightwarp"
+	"$phongfresnelranges"	"[5 1 2]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" "1"
+
+    "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Light_Rail_Endcap"
+
+
+	"$bumpmap" "models\props\Light_Rail_Endcap_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\Light_Rail_Endcap_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "1"	
+	"$lightwarptexture" "models\props\Light_Rail_Endcap_lightwarp"
+	"$phongfresnelranges"	"[2 0.5 0.5]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" "1"
+	
+    "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/light_rail_endcap_glass"
+	"$additive" 1
+	
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Light_Rail_Platform"
+
+
+	"$bumpmap" "models\props\Light_Rail_Platform_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\Light_Rail_Platform_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "1"	
+	"$lightwarptexture" "models\props\Light_Rail_Platform_lightwarp"
+	"$phongfresnelranges"	"[2 0.5 0.5]"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" "1"
+	
+    "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Light_Rail_wall_emitter"
+
+
+//	"$bumpmap" "models\props\Light_Rail_wall_emitter"
+//	"$phong" "1"
+//	"$phongexponenttexture" "models\props\Light_Rail_Endcap_exponent"
+//	"$phongexponent" "25"
+	
+//	"$phongboost" "10"	
+//	"$lightwarptexture" "models\props\Light_Rail_Endcap_lightwarp"
+//	"$phongfresnelranges"	"[5 1 2]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" "1"
+	
+//    "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Metal_box"
+
+
+	"$bumpmap" "models\props\Metal_box_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\Metal_box_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "3"	
+	//"$lightwarptexture" "models\props\Metal_box_lightwarp"
+	"$phongfresnelranges"	"[5 1 2]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" 1
+
+  "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props\metal_box_skin001"
+
+
+	"$bumpmap" "models\props\Metal_box_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\Metal_box_exponent"
+
+	
+	"$phongboost" "10"	
+	"$lightwarptexture" "models\props\Metal_box_lightwarp"
+	"$phongfresnelranges"	"[5 1 2]"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" 1
+
+  	"$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/milk_carton/milk_carton"
+	"$surfaceprop"	"papercup"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/pc_case02/pc_case02"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props/pc_case02/pc_case02_n"
+	"$selfillum"	1
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"6"
+	"$phongexponenttexture"	"models/props/pc_case02/pc_case02_exp"
+	"$phongfresnelranges"	"[1 1.5 2]"
+"Proxies"
+{
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".8"
+"sinemax" "1"
+"resultVar" "$selfillumtint[0]"
+}
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".2"
+"sinemax" "1"
+"resultVar" "$selfillumtint[1]"
+}
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".2"
+"sinemax" "1"
+"resultVar" "$selfillumtint[2]"
+}
+}
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/pc_case02/pc_case02_b"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props/pc_case02/pc_case02_n"
+	
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"6"
+	"$phongexponenttexture"	"models/props/pc_case02/pc_case02_exp"
+	"$phongfresnelranges"	"[1 1.5 2]"
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/pc_case_open/pc_case_open"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props/pc_case_open/pc_case_open_n"
+	"$envmaptint" "[1 .7 .4]"
+
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"2"
+	"$phongexponenttexture"	"models/props/pc_case_open/pc_case_open_exp"
+	"$phongfresnelranges"	"[1 1.5 2]"
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/pedestal"
+	"$bumpmap" "models\props\pedestal_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\pedestal_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "2"	
+	//"$lightwarptexture" "models\props\button_lightwarp"
+	"$phongfresnelranges"	"[1 1.5 2]"
+        "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/pedestal_glass"
+	"$translucent" "1"
+	"$additive" "1"
+	"envmap" "env_cubemap"
+	"%noportal" 1
+
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/portal_cleanser"
+
+
+	"$bumpmap" "models\props\portal_cleanser_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\portal_cleanser_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "2"	
+	//"$lightwarptexture" "models\props\portal_cleanser_lightwarp"
+	"$phongfresnelranges"	"[1 1.5 1]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" 1
+        "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/radio"
+	"$bumpmap" "models\props\radio_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\radio_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "3"	
+	//"$lightwarptexture" "models\props\button_lightwarp"
+	"$phongfresnelranges"	"[1 1.5 2]"
+//	"$halflambert" "1"
+
+// 	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" "1"
+  "$selfillum" 1
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/rot_door/rot_door"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/Round_elevator_sheet_1"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props/Round_elevator_sheet_1_normal"
+	"$normalmapalphaenvmapmask" 1
+	//"$envmap"	"env_cubemap"
+	//"$envmaptint"	"[9 9 9]"
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"3"
+	"$phongexponenttexture"	"models/props/Round_elevator_sheet_1_exponent"
+	"$phongfresnelranges"	"[2 1.5 2]"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/Round_elevator_sheet_2"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props/Round_elevator_sheet_2_normal"
+	"$selfillum"	1
+	//"$normalmapalphaenvmapmask" 1
+	"$envmap"	"env_cubemap"
+	//"$envmaptint"	"[9 9 9]"
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"3"
+	"$phongexponenttexture"	"models/props/Round_elevator_sheet_2_exponent"
+	"$phongfresnelranges"	"[2 1.5 2]"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/Round_elevator_sheet_3"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props/Round_elevator_sheet_3_normal"
+	"$selfillum"	1
+	"$normalmapalphaenvmapmask" 1	
+	//"$envmap"	"env_cubemap"
+	//"$envmaptint"	"[9 9 9]"
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"3"
+	"$phongexponenttexture"	"models/props/Round_elevator_sheet_3_exponent"
+	"$phongfresnelranges"	"[2 1.5 2]"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/saucepan/saucepan"
+	"$surfaceprop"	"metal"
+	"$envmap"	"env_cubemap"
+	"$basealphaenvmapmask" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Security_Camera"
+	"$bumpmap" "models\props\Security_Camera_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\Security_Camera_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "2"	
+	//"$lightwarptexture" "models\props\button_lightwarp"
+	"$phongfresnelranges"	"[1 1.5 2]"
+        "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/server_wall/server_wall"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props/server_wall/server_wall_n"
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"1"
+	"$phongexponenttexture"	"models/props/server_wall/server_wall_exp"
+	"$phongfresnelranges"	"[1 .8 .5]"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/shelf128/shelf128"
+	"$surfaceprop"	"metal"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/sign_frame01/sign_frame01"
+	"$surfaceprop"	"metal"
+	"$basemapalphaphongmask" "1"
+	"$phong" 1
+	"$phongboost"	"2"
+	"$phongexponenttexture"	"models/props/sign_frame01/sign_frame01_exp"
+	"$phongfresnelranges"	"[2 1.5 2]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/sign_frame02/sign_frame02"
+	"$surfaceprop"	"metal"
+	"$basemapalphaphongmask" "1"
+	"$phong" 1
+	"$phongboost"	"2"
+	"$phongexponenttexture"	"models/props/sign_frame02/sign_frame02_exp"
+	"$phongfresnelranges"	"[2 1.5 2]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/speaker_system01/speaker_system01"
+	"$surfaceprop"	"default"
+	"$selfillum"	1
+
+"Proxies"
+{
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".8"
+"sinemax" "1"
+"resultVar" "$selfillumtint[0]"
+}
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".2"
+"sinemax" "1"
+"resultVar" "$selfillumtint[1]"
+}
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".2"
+"sinemax" "1"
+"resultVar" "$selfillumtint[2]"
+}
+}
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/speaker_system01/speaker_system01_b"
+	"$surfaceprop"	"default"
+	"$selfillum"	1
+
+"Proxies"
+{
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".8"
+"sinemax" "1"
+"resultVar" "$selfillumtint[0]"
+}
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".2"
+"sinemax" "1"
+"resultVar" "$selfillumtint[1]"
+}
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".2"
+"sinemax" "1"
+"resultVar" "$selfillumtint[2]"
+}
+}
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/sphere"
+	"$envmap" "env_cubemap"
+//	"$basealphaenvmapmask" 1
+	"$surfaceprop" "Metal_Box"
+	"$selfillum" 1
+	"$envmaptint" "[ 0.2 0.2 0.4]"
+	"$selfillumtint" "[0 0 0]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/sphere_lit"
+	"$envmap" "env_cubemap"
+//	"$basealphaenvmapmask" 1
+	"$surfaceprop" "Metal_Box"
+	"$selfillum" 1
+	"$envmaptint" "[ 0.2 0.2 0.4]"
+
+
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/sphere_lit"
+	"$envmap" "env_cubemap"
+//	"$basealphaenvmapmask" 1
+	"$surfaceprop" "Metal_Box"
+	"$selfillum" 1
+	"$envmaptint" "[ 0.2 0.2 0.4]"
+	"$selfillumtint" "[.1 .1 .1]"
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/sphere_lit"
+	"$envmap" "env_cubemap"
+//	"$basealphaenvmapmask" 1
+	"$surfaceprop" "Metal_Box"
+	"$selfillum" 1
+	"$envmaptint" "[ 0.2 0.2 0.4]"
+	"$selfillumtint" "[.2 .2 .2]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/sphere_lit"
+	"$envmap" "env_cubemap"
+//	"$basealphaenvmapmask" 1
+	"$surfaceprop" "Metal_Box"
+	"$selfillum" 1
+	"$envmaptint" "[ 0.2 0.2 0.4]"
+	"$selfillumtint" "[.3 .3 .3]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/sphere_lit"
+	"$envmap" "env_cubemap"
+//	"$basealphaenvmapmask" 1
+	"$surfaceprop" "Metal_Box"
+	"$selfillum" 1
+	"$envmaptint" "[ 0.2 0.2 0.4]"
+	"$selfillumtint" "[.4 .4 .4]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/sphere_lit"
+	"$envmap" "env_cubemap"
+//	"$basealphaenvmapmask" 1
+	"$surfaceprop" "Metal_Box"
+	"$selfillum" 1
+	"$envmaptint" "[ 0.2 0.2 0.4]"
+	"$selfillumtint" "[.5 .5 .5]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/sphere_lit"
+	"$envmap" "env_cubemap"
+//	"$basealphaenvmapmask" 1
+	"$surfaceprop" "Metal_Box"
+	"$selfillum" 1
+	"$envmaptint" "[ 0.2 0.2 0.4]"
+	"$selfillumtint" "[.6 .6 .6]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/sphere_lit"
+	"$envmap" "env_cubemap"
+//	"$basealphaenvmapmask" 1
+	"$surfaceprop" "Metal_Box"
+	"$selfillum" 1
+	"$envmaptint" "[ 0.2 0.2 0.4]"
+	"$selfillumtint" "[.7 .7 .7]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/sphere_lit"
+	"$envmap" "env_cubemap"
+//	"$basealphaenvmapmask" 1
+	"$surfaceprop" "Metal_Box"
+	"$selfillum" 1
+	"$envmaptint" "[ 0.2 0.2 0.4]"
+	"$selfillumtint" "[.8 .8 .8]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/sphere_lit"
+	"$envmap" "env_cubemap"
+//	"$basealphaenvmapmask" 1
+	"$surfaceprop" "Metal_Box"
+	"$selfillum" 1
+	"$envmaptint" "[ 0.2 0.2 0.4]"
+	"$selfillumtint" "[.9 .9 .9]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/sphere_lit"
+	"$envmap" "env_cubemap"
+//	"$basealphaenvmapmask" 1
+	"$surfaceprop" "Metal_Box"
+	"$selfillum" 1
+	"$envmaptint" "[ 0.2 0.2 0.4]"
+	"$selfillumtint" "[1 1 1]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/sphere_shelf"
+	"$surfaceprop" "Metal_Box"
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/switch001"
+
+
+	"$bumpmap" "models\props\switch001_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\switch001_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "10"	
+	"$lightwarptexture" "models\props\switch001_lightwarp"
+	"$phongfresnelranges"	"[5 1 2]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" 1
+	
+    "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/table"
+	"$bumpmap" "models\props\table_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\table_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "4"	
+	//"$lightwarptexture" "models\props\button_lightwarp"
+	"$phongfresnelranges"	"[1 1.5 2]"
+//	"$halflambert" "1"
+
+// 	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" "1"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/toilet"
+	"$bumpmap" "models\props\toilet_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\toilet_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "4"	
+	//"$lightwarptexture" "models\props\Bed01_lightwarp"
+	"$phongfresnelranges"	"[1 1.5 2]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//      "$normalmapalphaenvmapmask" "1"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Turret_01"
+
+	"$bumpmap" "models\props\turret_01_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\turret_01_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "10"	
+	//"$lightwarptexture" "models\props\turret_01_lightwarp"
+	"$phongfresnelranges"	"[5 1 2]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//    "$normalmapalphaenvmapmask" 1
+
+    "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props/Turret_01_inactive"
+
+	"$bumpmap" "models\props\turret_01_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props\turret_01_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "10"	
+	"$lightwarptexture" "models\props\turret_01_lightwarp"
+	"$phongfresnelranges"	"[5 1 2]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//    "$normalmapalphaenvmapmask" 1
+
+    //"$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/vert_door/vert_door"
+	"$surfaceprop"	"metal"
+
+	"$selfillum"	1
+
+
+
+"Proxies"
+{
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".8"
+"sinemax" "1"
+"resultVar" "$selfillumtint[0]"
+}
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".2"
+"sinemax" "1"
+"resultVar" "$selfillumtint[1]"
+}
+"Sine"
+{
+"sineperiod" "2.5"
+"sinemin" ".2"
+"sinemax" "1"
+"resultVar" "$selfillumtint[2]"
+}
+}
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/wall_pipes_bend01/wall_pipes_bend01"
+	"$surfaceprop"	"metal"
+	"$envmap"	"env_cubemap"
+	"$basealphaenvmapmask" 1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/wall_pipes_bend02/wall_pipes_bend02"
+	"$surfaceprop"	"metal"
+	"$envmap"	"env_cubemap"
+	"$basealphaenvmapmask" 1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/wall_pipes_bend03/wall_pipes_bend03"
+	"$surfaceprop"	"metal"
+	"$envmap"	"env_cubemap"
+	"$basealphaenvmapmask" 1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/wall_pipes_corner/wall_pipes_corner"
+	"$surfaceprop"	"metal"
+	"$envmap"	"env_cubemap"
+	"$basealphaenvmapmask" 1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/wall_pipes_horiz/wall_pipes_horiz"
+	"$surfaceprop"	"metal"
+	"$envmap"	"env_cubemap"
+	"$basealphaenvmapmask" 1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/wall_pipes_terminate01/wall_pipes_terminate01"
+	"$surfaceprop"	"metal"
+	"$envmap"	"env_cubemap"
+	"$basealphaenvmapmask" 1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/wall_pipes_tjunc01/wall_pipes_tjunc01"
+	"$surfaceprop"	"metal"
+	"$envmap"	"env_cubemap"
+	"$basealphaenvmapmask" 1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/wall_pipes_wave/wall_pipes_wave"
+	"$surfaceprop"	"metal"
+	"$envmap"	"env_cubemap"
+	"$basealphaenvmapmask" 1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props/water_bottle/water_bottle"
+	"$surfaceprop"	"plastic"
+	"$bumpmap"	"models/props/water_bottle/water_bottle_n"
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"1"
+	"$phongexponenttexture"	"models/props/water_bottle/water_bottle_exp"
+	"$phongfresnelranges"	"[1 1.5 2]"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"Models/props_animsigns/awe_blank"
+	"$surfaceprop"    "metal"
+
+	"$alphatest" "1"
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"Models/props_animsigns/awe_total"
+	"$surfaceprop" "metal"
+
+	"$translucent" "1"
+	"$alpha" "1"
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"Models/props_animsigns/awe_total_grey"
+	"$surfaceprop" "metal"
+	
+	"$translucent" "1"
+	"$alpha" "1"
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"Models/props_animsigns/newsignage_back00"
+
+
+	"$surfaceprop" "metal"
+//	"$selfillum" "1"
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"Models/props_animsigns/newsignage_back01"
+
+
+	"$surfaceprop" "metal"
+	"$selfillum" "1"
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"Models/props_animsigns/newsignage_back02"
+
+
+	"$surfaceprop" "metal"
+	"$selfillum" "1"
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_chair"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_clipboard"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_clipboard_a"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_clipboard_b"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_clipboard_c"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_clipboard_d"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_stool"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_table"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models/props_bts/bts_turret"
+	"$surfaceprop"	"default"
+	"$model"	1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/cage_light"
+	"envmap" "env_cubemap"
+        "$selfillum" 1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models/props_bts/clear_tubes"
+
+	"$bumpmap" "models/props_bts/clear_tubes"
+	"$phong" "1"
+	"$phongexponenttexture" "models/props_bts/clear_tubes_exponent"
+	"$phongboost" "1"	
+	"$lightwarptexture" "models/props_bts/clear_tubes_lightwarp"
+	"$phongfresnelranges"	"[0.5 1 2.5]"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" 1
+
+  //"$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/clear_tubes_broken_glass"
+
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[.20 .30 .35]"
+	"$additive" "1"
+	"$translucent" 1
+	"$nocull" "1"
+
+	//"$bumpmap" "models\props_bts/clear_tubes_glass_normal"
+	//"$phong" "1"
+	//"$phongexponenttexture" "models\props_bts/clear_tubes_glass_exponent"
+	//"$phongboost" "20"	
+	//"$lightwarptexture" "models\props_bts/clear_tubes_glass_lightwarp"
+	//"$phongfresnelranges"	"[1 2 5]"
+
+
+//  	"$normalmapalphaenvmapmask" 1
+	"$alphaenvmapmask" 1
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/clear_tubes_glass"
+
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[.20 .30 .35]"
+	"$additive" "1"
+	"$translucent" 1
+	"$nocull" "1"
+
+
+	//"$bumpmap" "models\props_bts/clear_tubes_glass_normal"
+
+	//"$phong" "0"
+	//"$phongexponenttexture" "models\props_bts/clear_tubes_glass_exponent"
+	//"$phongboost" "1"	
+	//"$lightwarptexture" "models\props_bts/clear_tubes_glass_lightwarp"
+	//"$phongfresnelranges"	"[0.5 1 2.5]"
+
+
+//  	"$normalmapalphaenvmapmask" 1
+	"$alphaenvmapmask" 1
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/emergency_phone"
+	"envmap" "env_cubemap"
+  	"$model"	1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/Fan01"
+
+
+	"$bumpmap" "models\props_bts\Fan01_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\props_bts\Fan01_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "10"	
+	"$lightwarptexture" "models\props_bts\Fan01_lightwarp"
+	"$phongfresnelranges"	"[5 1 2]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" 1
+
+  "$selfillum" 1
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/Glados_Aperturedoor"
+	"envmap" "env_cubemap"
+	"$surfaceprop"	"metal"
+	//"$bumpmap"	"models/props_bts/Glados_Aperturedoor_normal"
+        "$selfillum" 1
+	//phong properties
+	//"$phong"	"1"
+	//"$phongboost"	"1"
+	//"$phongexponenttexture"	"models/props_bts/Glados_Aperturedoor_exponent"
+	//"$phongfresnelranges"	"[1 1.5 2]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_ball"
+	"envmap" "env_cubemap"
+        "$selfillum" 1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_ball_01"
+	"envmap" "env_cubemap"
+        "$selfillum" 1
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props_bts/glados_ball_normal"
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"2"
+	"$phongexponenttexture"	"models/props_bts/glados_ball_exponent"
+	"$phongfresnelranges"	"[1 1.5 2]"
+
+
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_ball_02"
+	"envmap" "env_cubemap"
+        "$selfillum" 1
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props_bts/glados_ball_normal"
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"2"
+	"$phongexponenttexture"	"models/props_bts/glados_ball_exponent"
+	"$phongfresnelranges"	"[1 1.5 2]"
+
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_ball_03"
+	"envmap" "env_cubemap"
+        "$selfillum" 1
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props_bts/glados_ball_normal"
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"2"
+	"$phongexponenttexture"	"models/props_bts/glados_ball_exponent"
+	"$phongfresnelranges"	"[1 1.5 2]"
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_ball_04"
+	"envmap" "env_cubemap"
+        "$selfillum" 1
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props_bts/glados_ball_normal"
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"2"
+	"$phongexponenttexture"	"models/props_bts/glados_ball_exponent"
+	"$phongfresnelranges"	"[1 1.5 2]"
+
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_body"
+	"envmap" "env_cubemap"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props_bts/glados_body_normal"
+        "$selfillum" 1
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"3"
+	"$phongexponenttexture"	"models/props_bts/glados_body_exponent"
+	"$phongfresnelranges"	"[1 1.5 2]"
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/Glados_bunker"
+	"envmap" "env_cubemap"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props_bts/Glados_bunker_normal"
+        //"$selfillum" 1
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"1"
+	"$phongexponenttexture"	"models/props_bts/Glados_bunker_exponent"
+	"$phongfresnelranges"	"[1 1.5 2]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/Glados_bunker_glass"
+	"$translucent" "1"
+	"$additive" "1"
+	"envmap" "env_cubemap"
+	"%noportal" 1
+
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_disc"
+	"envmap" "env_cubemap"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props_bts/glados_disc_normal"
+        "$selfillum" 1
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"2"
+	"$phongexponenttexture"	"models/props_bts/glados_disc_exponent"
+	"$phongfresnelranges"	"[1 1.5 2]"
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/Glados_floorlight"
+	"envmap" "env_cubemap"
+		"%noportal" 1
+	
+        //"$selfillum" 1
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/Glados_floorlight_glass"
+	"$translucent" "1"
+	"$additive" "1"
+	"envmap" "env_cubemap"
+	"%noportal" 1
+
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_generator"
+	"envmap" "env_cubemap"
+        //"$selfillum" 1
+	"%noportal" 1
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_generator_sheet_01"
+	"envmap" "env_cubemap"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props_bts/glados_generator_sheet_01_normal"
+        "$selfillum" 1
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"1"
+	"$phongexponenttexture"	"models/props_bts/glados_generator_sheet_01_exponent"
+	"$phongfresnelranges"	"[1 1.5 2]"
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_generator_sheet_02"
+	"envmap" "env_cubemap"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props_bts/glados_generator_sheet_02_normal"
+        "$selfillum" 1
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"1"
+	"$phongexponenttexture"	"models/props_bts/glados_generator_sheet_02_exponent"
+	"$phongfresnelranges"	"[1 1.5 2]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_generator_sheet_03"
+	"envmap" "env_cubemap"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props_bts/glados_generator_sheet_03_normal"
+        "$selfillum" 1
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"1"
+	"$phongexponenttexture"	"models/props_bts/glados_generator_sheet_03_exponent"
+	"$phongfresnelranges"	"[1 1.5 2]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_generator_sheet_04"
+	"envmap" "env_cubemap"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props_bts/glados_generator_sheet_04_normal"
+        //"$selfillum" 1
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"1"
+	"$phongexponenttexture"	"models/props_bts/glados_generator_sheet_04_exponent"
+	"$phongfresnelranges"	"[1 1.5 2]"
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_platform"
+	"envmap" "env_cubemap"
+		"%noportal" 1
+	
+        //"$selfillum" 1
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_platform_glass"
+	"$translucent" "1"
+	"$additive" "1"
+	"envmap" "env_cubemap"
+	"%noportal" 1
+
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/glados_screenborder"
+	"envmap" "env_cubemap"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props_bts/glados_screenborder_normal"
+        //"$selfillum" 1
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"1"
+	"$phongexponenttexture"	"models/props_bts/glados_screenborder_exponent"
+	"$phongfresnelranges"	"[1 1.5 2]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/horizontal_piston"
+	"$envmaptint" "[ .9 .9 .9 ]"
+	"$envmap" "env_cubemap"
+	"$basealphaenvmapmask" 1
+//	"$envmapcontrast" 1
+//	"$envmapsaturation" 1
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/lab_floorlight"
+	"envmap" "env_cubemap"
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props_bts/lab_floorlight_normal"
+        "$selfillum" 1
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"1"
+	"$phongexponenttexture"	"models/props_bts/lab_floorlight_exponent"
+	"$phongfresnelranges"	"[1 1.5 2]"
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/Lab_floorlight_glass"
+	"$translucent" "1"
+	"$additive" "1"
+	"envmap" "env_cubemap"
+	"%noportal" 1
+
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/lab_phone"
+	"envmap" "env_cubemap"
+  	"$model"	1
+
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts\ladder_01"
+//	"$envmap" "env_cubemap"
+//	"$basealphaenvmapmask" 1
+//	"$envmaptint" "[ .5 .5 .5]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/metal_block"
+	"envmap" "env_cubemap"
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/mini_piston"
+	"$envmaptint" "[ .9 .9 .9 ]"
+	"$envmap" "env_cubemap"
+	"$basealphaenvmapmask" 1
+//	"$envmapcontrast" 1
+//	"$envmapsaturation" 1
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models\props_bts\projector"
+	"$envmap" "env_cubemap"
+	"$envmapmask" "models\props_bts\projector_ref"
+	"$selfillum" "1"
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/Rocket_Sentry"
+	"envmap" "env_cubemap"
+        "$selfillum" 1
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props_bts/Rocket_Sentry_normal"
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"3"
+	"$phongexponenttexture"	"models/props_bts/Rocket_Sentry_exponent"
+	"$phongfresnelranges"	"[1 1.5 2]"
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models/props_bts/rocket_sentry_b"
+	"envmap" "env_cubemap"
+        "$selfillum" 1
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props_bts/Rocket_Sentry_normal"
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"3"
+	"$phongexponenttexture"	"models/props_bts/Rocket_Sentry_exponent"
+	"$phongfresnelranges"	"[1 1.5 2]"
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models/props_bts/rocket_sentry_c"
+	"envmap" "env_cubemap"
+        "$selfillum" 1
+	"$surfaceprop"	"metal"
+	"$bumpmap"	"models/props_bts/Rocket_Sentry_normal"
+	//phong properties
+	"$phong"	"1"
+	"$phongboost"	"3"
+	"$phongexponenttexture"	"models/props_bts/Rocket_Sentry_exponent"
+	"$phongfresnelranges"	"[1 1.5 2]"
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/Rocket_Sentry_inactive"
+	"envmap" "env_cubemap"
+        //"$selfillum" 1
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\props_bts/vertical_piston"
+	"$envmaptint" "[ .9 .9 .9 ]"
+	"$envmap" "env_cubemap"
+	"$basealphaenvmapmask" 1
+//	"$envmapcontrast" 1
+//	"$envmapsaturation" 1
+
+
+}
+SDK_VertexLitGeneric
+{
+	// Original shader: BaseTexture
+	"$basetexture" "models/props_c17/door01a_skin6"
+	"$surfaceprop" "metal"
+	"$envmap"  "env_cubemap"
+	"$basealphaenvmapmask" 1
+	"$envmaptint" "[ .04 .04 .04 ]"
+}
+SDK_VertexLitGeneric
+{	
+	"$basetexture" "Models/props_canal/generator01"
+	"$surfaceprop" "metal"
+	"$envmap" "env_cubemap"
+	"$basealphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" "[ .5 .5 .5 ]"
+}
+SDK_VertexLitGeneric
+{
+	"$AlphaTest" "1"
+	"$AlphaTestReference" "0.3"
+	"$AllowAlphaToCoverage" "1"
+
+	"$basetexture" "Models/props_wasteland/fence_alpha"
+	"%compilepassbullets" 1
+	"$surfaceprop" "chainlink"
+	"$nodecal" 1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture" "Models/props_wasteland/fence_sheet01"
+	"$surfaceprop" "metal"
+	"$envmap" "env_cubemap"
+	"$basealphaenvmapmask" 1
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"models\weapons\v_models\v_hands\v_hands"
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\weapons\v_models\v_portalgun/v_portalgun"
+//	"$translucent" "1"
+
+	"$bumpmap" "models\weapons\v_models\v_portalgun\v_portalgun_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\weapons\v_models\v_portalgun\v_portalgun_exponent"
+//	"$phongexponent" "25"
+	
+	"$phongboost" "3"	
+	//"$lightwarptexture" "models\weapons\v_models\v_portalgun\v_portalgun_lightwarp"
+	"$phongfresnelranges"	"[5 1 2]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" 1
+
+
+
+
+
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\weapons\v_models\v_portalgun/v_portalgun2"
+}
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\weapons\v_models\v_portalgun/v_portalgun_glass"
+	"$translucent" "1"
+	"$surfaceprop"	"glass"
+	"$additive" "1"
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" 1
+
+	"$bumpmap" "models\weapons\v_models\v_portalgun\v_portalgun_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\weapons\v_models\v_portalgun\v_portalgun_exponent"
+//	"$phongexponent" "1"
+	
+	"$phongboost" "1"	
+	"$lightwarptexture" "models\weapons\v_models\v_portalgun\v_portalgun_lightwarp"
+	"$phongfresnelranges"	"[1 1.5 2]"
+//	"$phongfresnelranges"	"[0 .5 1]"
+//	"$halflambert" "1"
+
+
+
+
+}
+
+
+
+SDK_VertexLitGeneric
+{
+	"$baseTexture" "models\weapons\w_models/portalgun/w_portalgun"
+	"$surfaceprop"	"metal"
+	"$bumpmap" "models\weapons\w_models/portalgun/w_portalgun_normal"
+	"$phong" "1"
+	"$phongexponenttexture" "models\weapons\w_models/portalgun/w_portalgun_exponent"
+//	"$phongexponent" "1"
+	"$phongboost" "1"	
+//	"$lightwarptexture" "models\weapons\w_models/portalgun/w_portalgun_lightwarp"
+	"$phongfresnelranges"	"[1 1.5 2]"
+//	"$halflambert" "1"
+
+//	"$envmap" "env_cubemap"
+//  "$normalmapalphaenvmapmask" "1"
+//    "$selfillum" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture"	"nature/escape_vista_01"
+	"$surfaceprop"	"no_decal"
+	"$translucent"	1
+	"$nofog" 1
+	$ignorez 1
+
+}
+SDK_UnlitGeneric
+{
+	"$basetexture"	"nature/escape_vista_02"
+	"$surfaceprop"	"no_decal"
+	"$translucent"	1
+	"$nofog" 1
+	$ignorez 1
+
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+
+	"$basetexture" "nature/hazard_liquid"
+
+	"$selfillum" 1
+	"$surfaceprop" "slime"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[ .50 .45 .45 ]"
+	"$envmapcontrast" "1"
+
+	"%keywords" "portal"
+	"%compileSlime" 1
+	
+	"$bottommaterial" "nature/hazard_liquid_beneath"
+	
+	"$fogenable" 1
+	"$fogcolor" "{72 70 10}"
+	"$fogstart" 1.00
+	"$fogend" 100.00
+
+	// Use scrolling animated textures on DX9 hardware
+	">=DX90"
+	{
+		"$bumpmap"  "dev/waterA_normal"		// These two slide...
+		"$bumpmap2" "dev/waterB_normal"		// ...against each other
+		"$bumpmask" "dev/flat_normal"		// This holds still and alpha masks to get final normal
+	}
+
+	"<DX90"
+	{
+		"$bumpmap" "Nature/slime_normal"
+	}
+	
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "Nature/hazard_liquid"
+		"$basealphaenvmapmask" 1
+		"$envmaptint" "[ 0.1 0.08 0.08 ]"
+	}
+
+	"Proxies"
+	{
+		 
+		"TextureScroll"
+		{
+			"texturescrollvar" "$bumptransform"
+			"texturescrollrate" .025
+			"texturescrollangle" -35.00
+		}
+		"TextureScroll"
+		{
+			"texturescrollvar" "$basetexturetransform"
+			"texturescrollrate" .010
+			"texturescrollangle" -35.00
+		}
+	}
+}
+
+
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+
+	"$basetexture" "nature/hazard_liquid"
+	"$bumpmap" "Nature/slime_normal"
+	"$abovewater" 0
+
+	"$selfillum" 1
+	"$surfaceprop" "slime"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[ 1.00 .89 .80 ]"
+	"$envmapcontrast" "1"
+
+	"%keywords" "portal"
+	"%compileSlime" 1
+
+	"$fogenable" 1
+	"$fogcolor" "{72 70 10}"
+	"$fogstart" 1.00
+	"$fogend" 100.00
+
+	
+	"Proxies"
+	{
+		"AnimatedTexture"
+		{
+			"animatedtexturevar" "$bumpmap"
+			"animatedtextureframenumvar" "$bumpframe"
+			"animatedtextureframerate" 21.00
+		}
+	}
+}
+
+
+SDK_LightmappedGeneric
+{
+	"$basetexture" "Nature/mudfloor004b"
+	"$surfaceprop" "dirt"
+	"%keywords" "Portal"
+	"$bumpmap" "Nature/mudfloor004b_normal"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	//"$envmaptint" "[ .75 .75 .75]"
+	"$envmap" "env_cubemap"
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	"$basetexture" "objects/flat_panel_tv"
+	"$surfaceprop" "metal"
+	"%keywords" "portal"
+	"$bumpmap" "objects/flat_panel_tv_height-ssbump"
+	"$ssbump" "1"
+	//"$envmap" "env_cubemap"
+	//"$normalmapalphaenvmapmask" 1
+	//"$envmapcontrast" 1
+	//"$envmapsaturation" 1
+	//"$envmaptint" "[ 0.02 0.02 0.02 ]"
+	"%noportal" 1
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/aperture_lrg001"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/aperture_poster001a"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/aperture_poster002a"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/aperture_poster003a"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/cake_picture"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "overlays/garagegroundmarking01f"
+	"$translucent" 1
+	"$decal" 1
+
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"overlays/overlays_scrawlings_007"
+	"$surfaceprop"	"default"
+	"$translucent"	1
+	"$decal"	1
+}
+SDK_VertexLitGeneric
+{
+	"$basetexture"	"overlays/overlays_scrawlings_008"
+	"$surfaceprop"	"default"
+	"$translucent"	1
+	"$decal"	1
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/overlay_handprint"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/overlay_scrawlings001a"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/overlay_scrawlings002a"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/overlay_scrawlings003a"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/overlay_scrawlings004a"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/overlay_scrawlings004b"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/overlay_scrawlings005a"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/overlay_scrawlings005b"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/overlay_scrawlings006a"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/overlay_scrawlings006b"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/overlay_scrawlings006c"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/overlay_scrawlings_arrow01"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/overlay_scrawlings_arrow02"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/overlay_scrawlings_exit01"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/overlay_scrawlings_exit02"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/stain_concrete001"
+	"$decal" 1
+	"$decalscale" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/stain_concrete002"
+	"$decal" 1
+	"$decalscale" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/stain_concrete004"
+	"$decal" 1
+	"$decalscale" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"overlays/stain_concrete005"
+	"$surfaceprop"	"default"
+	"$translucent"	1
+	"$decal"	1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"overlays/stain_concrete006"
+	"$surfaceprop"	"default"
+	"$translucent"	1
+	"$decal"	1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"overlays/stain_concrete007"
+	"$surfaceprop"	"default"
+	"$translucent"	1
+	"$decal"	1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"overlays/stain_concrete008"
+	"$surfaceprop"	"default"
+	"$translucent"	1
+	"$decal"	1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"overlays/stain_concrete009"
+	"$surfaceprop"	"default"
+	"$translucent"	1
+	"$decal"	1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"overlays/stain_concrete010"
+	"$surfaceprop"	"default"
+	"$translucent"	1
+	"$decal"	1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"overlays/stain_concrete011"
+	"$surfaceprop"	"default"
+	"$translucent"	1
+	"$decal"	1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"overlays/stain_concrete012"
+	"$surfaceprop"	"default"
+	"$translucent"	1
+	"$decal"	1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"overlays/stain_oil_01"
+	"$surfaceprop"	"default"
+	"$translucent"	1
+	"$decal"	1
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"overlays/stain_oil_02"
+	"$surfaceprop"	"default"
+	"$translucent"	1
+	"$decal"	1
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"overlays/stain_oil_03"
+	"$surfaceprop"	"default"
+	"$translucent"	1
+	"$decal"	1
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"overlays/stain_oil_04"
+	"$surfaceprop"	"default"
+	"$translucent"	1
+	"$decal"	1
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"overlays/stain_oil_05"
+	"$surfaceprop"	"default"
+	"$translucent"	1
+	"$decal"	1
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"overlays/stain_oil_06"
+	"$surfaceprop"	"default"
+	"$translucent"	1
+	"$decal"	1
+}
+SDK_LightmappedGeneric
+{
+	"$translucent" 1
+	"$basetexture" "overlays/stain_tile001"
+	"$decal" 1
+	"%keywords" "portal"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "particle\particle_glow_02"
+	$vertexcolor 1
+	$vertexalpha 1
+	$translucent 1
+	$Additive 1
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	"$basetexture" "plastic/plasticwall001a"
+	"%keywords" "portal"
+
+	// NOTE: Even though env_cubemap is here, it will turned off for DX6
+	// because $multipass 1 isn't defined
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[ .03 .03 .03 ]"
+	"$envmapcontrast" 0.5
+	"$envmapsaturation" 1
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "plastic/plasticwall001a_normal"
+//		"$normalmapalphaenvmapmask" 1
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "plastic/plasticwall001a_normal"
+//		"$normalmapalphaenvmapmask" 1
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "plastic/plasticwall001a_normal"
+		"$nodiffusebumplighting" 1
+//		"$normalmapalphaenvmapmask" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "plastic/plasticwall001a"
+//		"$basealphaenvmapmask" 1
+	}
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	"$basetexture" "plastic/plasticwall001b"
+	"%keywords" "portal"
+
+	// NOTE: Even though env_cubemap is here, it will turned off for DX6
+	// because $multipass 1 isn't defined
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[ .03 .03 .03 ]"
+	"$envmapcontrast" 0.5
+	"$envmapsaturation" 1
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "plastic/plasticwall001b_normal"
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "plastic/plasticwall001b_normal"
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "plastic/plasticwall001b_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "plastic/plasticwall001b"
+	}
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	"$basetexture" "plastic/plasticwall002a"
+	"%keywords" "portal"
+
+	// NOTE: Even though env_cubemap is here, it will turned off for DX6
+	// because $multipass 1 isn't defined
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[ .03 .03 .03 ]"
+	"$envmapcontrast" 0.5
+	"$envmapsaturation" 1
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "plastic/plasticwall001a_normal"
+//		"$normalmapalphaenvmapmask" 1
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "plastic/plasticwall001a_normal"
+//		"$normalmapalphaenvmapmask" 1
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "plastic/plasticwall001a_normal"
+		"$nodiffusebumplighting" 1
+//		"$normalmapalphaenvmapmask" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "plastic/plasticwall001a"
+//		"$basealphaenvmapmask" 1
+	}
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"plastic/plasticwall003a"
+	//"$basetexture"	"plastic/plasticwall003a_test"
+	//"$bumpmap"	"plastic/plasticwall003a_normal"
+	"$bumpmap" "plastic/plasticwall003a_height-ssbump"
+	"$ssbump" "1"
+	"%keywords" "portal"
+
+	// NOTE: Even though env_cubemap is here, it will turned off for DX6
+	// because $multipass 1 isn't defined
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[ .03 .03 .03 ]"
+	"$envmapcontrast" 0.5
+	"$envmapsaturation" 1
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"plastic/plasticwall004a"
+	"$bumpmap" "plastic/plasticwall004a_height-ssbump"
+	"$ssbump" "1"
+	"%keywords" "portal"
+
+	// NOTE: Even though env_cubemap is here, it will turned off for DX6
+	// because $multipass 1 isn't defined
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[ .03 .03 .03 ]"
+	"$envmapcontrast" 0.5
+	"$envmapsaturation" 1
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	"$basetexture" "plastic/plastic_light001a"
+	"$surfaceprop" "Plastic_Box"
+	"%keywords" "portal"
+
+	// NOTE: Even though env_cubemap is here, it will turned off for DX6
+	// because $multipass 1 isn't defined
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[ .03 .03 .03 ]"
+	"$envmapcontrast" 0.5
+	"$envmapsaturation" 1
+
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	"$basetexture" "plastic/plastic_light001b"
+	"$surfaceprop" "Plastic_Box"
+	"%keywords" "portal"
+
+	// NOTE: Even though env_cubemap is here, it will turned off for DX6
+	// because $multipass 1 isn't defined
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[ .03 .03 .03 ]"
+	"$envmapcontrast" 0.5
+	"$envmapsaturation" 1
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	"$basetexture" "plastic/plastic_light002a"
+	"$surfaceprop" "Plastic_Box"
+	"%keywords" "portal"
+
+	// NOTE: Even though env_cubemap is here, it will turned off for DX6
+	// because $multipass 1 isn't defined
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[ .03 .03 .03 ]"
+	"$envmapcontrast" 0.5
+	"$envmapsaturation" 1
+
+}
+// envmaptint_fix
+SDK_LightmappedGeneric
+{
+	"$basetexture" "plastic/plastic_light002b"
+	"$surfaceprop" "Plastic_Box"
+	"%keywords" "portal"
+
+	// NOTE: Even though env_cubemap is here, it will turned off for DX6
+	// because $multipass 1 isn't defined
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[ .03 .03 .03 ]"
+	"$envmapcontrast" 0.5
+	"$envmapsaturation" 1
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"plastic/plastic_light002c"
+	"$selfillum"	1
+	"$surfaceprop" "Plastic_Box"
+	"%keywords" "portal"
+
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[ .03 .03 .03 ]"
+	"$envmapcontrast" 0.5
+	"$envmapsaturation" 1
+
+}
+SDK_LightmappedGeneric
+ {
+  "$baseTexture" "signage/clock/countdown"
+  "$surfaceprop" "glass"
+  "$selfillum" 1
+  "%keywords" "portal"
+
+	"$frame" 9
+
+  "Proxies" 
+  { 
+  	"MaterialModify"
+		{
+			// fixme!  This has to be here, or material loading barfs.
+			"dummy" 0
+		}
+  	
+//   "ToggleTexture"
+//   {
+//    "toggleTextureVar" "$baseTexture"
+//    "toggleTextureFrameNumVar" "$frame"
+//    "toggleTextureShouldWrap" "0"
+//   } 	
+  } 
+ }
+SDK_LightmappedGeneric
+{
+  "$baseTexture" "signage/clock/clock_dots"
+  "$surfaceprop" "glass"
+  "$selfillum" 1
+  "%keywords" "portal"
+}
+SDK_LightmappedGeneric
+ {
+  "$baseTexture" "signage/clock/countdown_blurred"
+  "$surfaceprop" "glass"
+  "$selfillum" 1
+  "%keywords" "portal"
+
+	"$frame" 9
+
+  "Proxies" 
+  { 
+  	"MaterialModify"
+		{
+			// fixme!  This has to be here, or material loading barfs.
+			"dummy" 0
+		}
+  	
+//   "ToggleTexture"
+//   {
+//    "toggleTextureVar" "$baseTexture"
+//    "toggleTextureFrameNumVar" "$frame"
+//    "toggleTextureShouldWrap" "0"
+//   } 	
+  } 
+ }
+SDK_LightmappedGeneric
+ {
+  "$baseTexture" "signage/clock/clock_minutes"
+  "$surfaceprop" "glass"
+  "$selfillum" 1
+  "%keywords" "portal"
+
+  "Proxies" 
+  { 
+   "ToggleTexture"
+   {
+    "toggleTextureVar" "$baseTexture"
+    "toggleTextureFrameNumVar" "$frame"
+    "toggleTextureShouldWrap" "0"
+   } 	
+  } 
+ }
+SDK_LightmappedGeneric
+ {
+  "$baseTexture" "signage/clock/countdown"
+  "$surfaceprop" "glass"
+  "$selfillum" 1
+  "%keywords" "portal"
+
+	"$frame" 0
+
+  "Proxies" 
+  { 
+  	
+	
+   "ToggleTexture"
+   {
+    "toggleTextureVar" "$baseTexture"
+    "toggleTextureFrameNumVar" "$frame"
+    "toggleTextureShouldWrap" "0"
+   } 	
+  } 
+ }
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/hazard_orange_03b"
+	"$decal" 1
+	"$decalscale" 0.25
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/fixed_portal_border"
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/hazard_orange_03b"
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+ {
+  "$baseTexture" "signage/indicator_lights/indicator_lights_corner_floor"
+  "$surfaceprop" "glass"
+  "$selfillum" 1
+  "%keywords" "portal"
+  "$decal" 1
+
+  "Proxies" 
+  { 
+   "ToggleTexture"
+   {
+    "toggleTextureVar" "$baseTexture"
+    "toggleTextureFrameNumVar" "$frame"
+    "toggleTextureShouldWrap" "0"
+   } 	
+  } 
+ }
+SDK_LightmappedGeneric
+ {
+  "$baseTexture" "signage/indicator_lights/indicator_lights_corner_wall"
+  "$surfaceprop" "glass"
+  "$selfillum" 1
+  "%keywords" "portal"
+  "$decal" 1
+
+  "Proxies" 
+  { 
+   "ToggleTexture"
+   {
+    "toggleTextureVar" "$baseTexture"
+    "toggleTextureFrameNumVar" "$frame"
+    "toggleTextureShouldWrap" "0"
+   } 	
+  } 
+ }
+SDK_LightmappedGeneric
+ {
+  "$baseTexture" "signage/indicator_lights/indicator_lights_floor"
+  "$surfaceprop" "glass"
+  "$selfillum" 1
+  "%keywords" "portal"
+  "$decal" 1
+
+  "Proxies" 
+  { 
+   "ToggleTexture"
+   {
+    "toggleTextureVar" "$baseTexture"
+    "toggleTextureFrameNumVar" "$frame"
+    "toggleTextureShouldWrap" "0"
+   } 	
+  } 
+ }
+SDK_LightmappedGeneric
+ {
+  "$baseTexture" "signage/indicator_lights/indicator_lights_wall"
+  "$surfaceprop" "glass"
+  "$selfillum" 1
+  "%keywords" "portal"
+  "$decal" 1
+
+  "Proxies" 
+  { 
+   "ToggleTexture"
+   {
+    "toggleTextureVar" "$baseTexture"
+    "toggleTextureFrameNumVar" "$frame"
+    "toggleTextureShouldWrap" "0"
+   } 	
+  } 
+ }
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/overlay_aperture_logo_worn"
+	"$translucent" 1
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/overlay_button_accent"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$translucent" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_arrow"
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_border"
+	"$surfaceprop" "Plastic_Box"
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+ {
+  "$baseTexture" "signage/signage_doorstate"
+  "$surfaceprop" "glass"
+  "$selfillum" 1
+  "%keywords" "portal"
+
+  "Proxies" 
+  { 
+   "ToggleTexture"
+   {
+    "toggleTextureVar" "$baseTexture"
+    "toggleTextureFrameNumVar" "$frame"
+    "toggleTextureShouldWrap" "0"
+   } 	
+  } 
+ }
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_exit"
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_arrow"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_boxdispenser"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_boxhurt"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_cake"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_catcher"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_companioncube"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_companioncube_broken"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_dots1"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_dots2"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_dots3"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_dots4"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_energyball"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_fling1"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_fling2"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_fountain"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_incinerator"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_lab01"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_lab02"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_midair1"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_midair2"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_toxic"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "signage/signage_overlay_turret"
+	"$decal" 1
+	"$surfaceprop" "glass"
+	"$selfillum" 1
+	"%keywords" "portal"
+}
+SDK_UnlitTwoTexture
+{
+	"$basetexture"  "signage/summary_sign/sign_field"
+	"$texture2"  "signage/summary_sign/sign_field"
+
+	"$translucent" "1"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[1 1 1]"
+	"$additive" 1
+	"$nodecal" 1
+
+	"$playerdistance" "0"
+	"$inversealpha" "1"
+	"$alphainversed" "1"
+	"$one" "1"
+
+
+
+// +_+_+_+_+
+
+	"$sin_alpha" 0
+	"$sin_scale" 0
+	"$sin_ofs" 0
+	"$sin_rotate" 0
+
+	"$scale" 2
+	"$scale2" 1
+	"$scale_ofs" 0
+	"$texoffset"	"[0 0]"
+	"$midofs" 0.0
+
+// _+_+_+_+_+_+
+
+
+	"Proxies"
+	{
+
+		"TextureScroll"
+		{
+			"texturescrollvar" "$basetexturetransform"
+			"texturescrollrate" 0
+			"texturescrollangle" 90
+		}
+		
+		"AnimatedTexture"
+		{
+			"animatedtexturevar" "$basetexture"
+			"animatedtextureframenumvar" "$frame"
+			"animatedtextureframerate" 30 
+		}
+
+		"AnimatedTexture"
+		{
+			"animatedtexturevar" "$texture2"
+			"animatedtextureframenumvar" "$frame2"
+			"animatedtextureframerate" 22
+		}
+
+		"PlayerProximity"
+		{
+			"resultVar" "$inversealpha"
+			"scale" .0005 
+		}
+
+
+		"Subtract"
+		{
+			"srcVar1" "$one"
+			"srcVar2" "$inversealpha"
+			"resultVar" "$alphainversed"
+		}
+
+		"Clamp"
+		{
+			"srcVar1"	"$alphainversed"
+			"min"		"0"
+			"max"		"1"
+			"resultVar" "$alpha"
+		}
+
+	}
+
+}
+SDK_UnlitGeneric
+{
+
+ 	"$basetexture" "skybox/bts_custom_cubemapbk.vtf"
+	"$hdrbasetexture" "skybox/bts_custom_cubemapbk.vtf"
+ 	$ignorez 1
+}
+SDK_UnlitGeneric
+{
+
+ 	"$basetexture" "skybox/bts_custom_cubemapdn.vtf"
+	"$hdrbasetexture" "skybox/bts_custom_cubemapdn.vtf"
+ 	$ignorez 1
+}
+SDK_UnlitGeneric
+{
+
+ 	"$basetexture" "skybox/bts_custom_cubemapft.vtf"
+	"$hdrbasetexture" "skybox/bts_custom_cubemapft.vtf"
+ 	$ignorez 1
+}
+SDK_UnlitGeneric
+{
+
+ 	"$basetexture" "skybox/bts_custom_cubemaplf.vtf"
+	"$hdrbasetexture" "skybox/bts_custom_cubemaplf.vtf"
+ 	$ignorez 1
+}
+SDK_UnlitGeneric
+{
+
+ 	"$basetexture" "skybox/bts_custom_cubemaprt.vtf"
+	"$hdrbasetexture" "skybox/bts_custom_cubemaprt.vtf"
+ 	$ignorez 1
+}
+SDK_UnlitGeneric
+{
+
+ 	"$basetexture" "skybox/bts_custom_cubemapup.vtf"
+	"$hdrbasetexture" "skybox/bts_custom_cubemapup.vtf"
+ 	$ignorez 1
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture" "skybox/sky_blank"
+	"$selfillum" 1
+	"$surfaceprop" "glass" 
+	"%keywords" "portal"
+}
+SDK_UnlitGeneric
+{
+
+ 	"$basetexture" "skybox/sky_escape_01_bk.vtf"
+	"$hdrbasetexture" "skybox/sky_escape_01_bk.vtf"
+ 	"$nofog" 1
+ 	$ignorez 1
+}
+SDK_UnlitGeneric
+{
+
+ 	"$basetexture" "skybox/sky_escape_01_dn.vtf"
+	"$hdrbasetexture" "skybox/sky_escape_01_dn.vtf"
+ 	"$nofog" 1
+ 	$ignorez 1
+}
+SDK_UnlitGeneric
+{
+
+ 	"$basetexture" "skybox/sky_escape_01_ft.vtf"
+	"$hdrbasetexture" "skybox/sky_escape_01_ft.vtf"
+ 	"$nofog" 1
+ 	$ignorez 1
+}
+SDK_UnlitGeneric
+{
+
+ 	"$basetexture" "skybox/sky_escape_01_lf.vtf"
+	"$hdrbasetexture" "skybox/sky_escape_01_lf.vtf"
+ 	"$nofog" 1
+ 	$ignorez 1
+}
+SDK_UnlitGeneric
+{
+
+ 	"$basetexture" "skybox/sky_escape_01_rt.vtf"
+	"$hdrbasetexture" "skybox/sky_escape_01_rt.vtf"
+ 	"$nofog" 1
+ 	$ignorez 1
+}
+SDK_UnlitGeneric
+{
+
+ 	"$basetexture" "skybox/sky_escape_01_up.vtf"
+	"$hdrbasetexture" "skybox/sky_escape_01_up.vtf"
+ 	"$nofog" 1
+ 	$ignorez 1
+}
+SDK_LightmappedGeneric
+{
+	"$basetexture"	"slides/slide1"
+	"$surfaceprop"	"default"
+	"$selfillum"	1
+	"%keywords" "portal"
+
+	"Proxies"
+	{
+
+		"MaterialModifyAnimated"
+		{
+			"animatedtexturevar" "$basetexture"
+			"animatedtextureframenumvar" "$frame"
+			"animatedtextureframerate" .07
+		}
+	}
+	
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "sprites/bluelight"
+//	"$ignorez" 1
+	"$additive" 1
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "sprites/glow04"
+//	"$ignorez" 1
+	"$additive" 1
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+}
+SDK_Sprite
+{
+	"$spriteorientation" "vp_parallel"
+	"$spriteorigin" "[ 0.50 0.50 ]"
+	"$basetexture" "sprites/grav_beam"
+}
+SDK_Sprite
+{
+	"$spriteorientation" "vp_parallel"
+	"$spriteorigin" "[ 0.50 0.50 ]"
+	"$basetexture" "sprites/grav_beam"
+	"$ignorez" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "sprites/grav_flare"
+	"$additive" 1
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "sprites/grav_flare"
+//	"$ignorez" 1
+	"$additive" 1
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$spriteorientation" "vp_parallel"
+	"$spriteorigin" "[ 0.50 0.50 ]"
+	"$baseTexture" "sprites\hud/portal_crosshairs"
+	"$vertexcolor" "1"
+	"$vertexalpha" "1"
+	"$translucent"	"1"
+	"$ignorez"	"1"
+}
+
+SDK_UnlitGeneric
+{
+	"$spriteorientation" "vp_parallel"
+	"$spriteorigin" "[ 0.50 0.50 ]"
+	"$baseTexture" "sprites\hud/portal_crosshairs_x360"
+	"$vertexcolor" "1"
+	"$vertexalpha" "1"
+	"$translucent"	"1"
+	"$ignorez"	"1"
+}
+
+SDK_UnlitGeneric
+{
+	"$additive" 1
+	"$vertexalpha" 1
+	"$vertexcolor" 1
+	"$basetexture" "sprites/orangecore1"
+//	"$ignorez" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "sprites/orangecore2"
+	"$additive" 1
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "sprites/orangeflare1"
+	"$additive" 1
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "sprites/orangelight"
+//	"$ignorez" 1
+	"$additive" 1
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+}
+SDK_Sprite
+{
+	"$spriteorientation" "vp_parallel"
+	"$spriteorigin" "[ 0.50 0.50 ]"
+	"$basetexture" "sprites/orangelight1"
+	"$ignorez" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "sprites/portalgun_effects"
+//	"$ignorez" 1
+	"$additive" 1
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+}
+SDK_Sprite
+{
+	"$spriteorientation" "vp_parallel"
+	"$spriteorigin" "[ 0.50 0.50 ]"
+	"$basetexture" "sprites/redlaserglow"
+}
+SDK_Sprite
+{
+	"$spriteorientation" "vp_parallel_oriented"
+	"$spriteorigin" "[ 0.50 0.50 ]"
+	"$spritescale" "1"
+	"$translucent" 1
+	"$baseTexture" "sprites/sphere_silhouette"
+}
+SDK_Sprite
+{
+	"$spriteorientation" "vp_parallel"
+	"$spriteorigin" "[ 0.50 0.50 ]"
+	"$basetexture" "sprites/laser"
+}
+SDK_LightmappedGeneric
+{
+	"$baseTexture" "Tile/observation_tilefloor001a"	
+	"$surfaceprop" "tile"
+	"%keywords" "portal"
+
+	"$envmap"  "env_cubemap"
+	"$basealphaenvmapmask" 1
+	"$envmaptint" "[ .05 .05 .05 ]"
+
+//	"$bumpmap" "tile/observation_tilefloor001a_normal"
+//	"$bumpmap" "tile/observation_tilefloor001a_height-ssbump"
+//	"$ssbump" "1"
+
+
+
+//	"LightmappedGeneric_HDR_DX9"
+//	{
+//		"$bumpmap" "tile/observation_tilefloor001a_height-ssbump"
+//		"$ssbump" "1"
+//	}
+//
+//	"LightmappedGeneric_DX9"
+//	{
+//		"$bumpmap" "tile/observation_tilefloor001a_height-ssbump"
+//		"$ssbump" "1"
+//	}
+//
+//	"LightmappedGeneric_DX8"
+//	{
+//		"$bumpmap" "tile/observation_tilefloor001a_normal"
+//		"$nodiffusebumplighting" 1
+//	}
+//
+//	"LightmappedGeneric_NoBump_DX8"
+//	{
+//		"$basetexture" "tile/observation_tilefloor001a"
+//		"$basealphaenvmapmask" 1
+//	}
+
+}
+SDK_LightmappedGeneric
+{
+	"$baseTexture" "Tile/observation_tilefloor002a"	
+	"$surfaceprop" "tile"
+	"%keywords" "portal"
+
+	"$envmap"  "env_cubemap"
+	"$basealphaenvmapmask" 1
+	"$envmaptint" "[ .05 .05 .05 ]"
+
+//	"$bumpmap" "tile/observation_tilefloor001a_normal"
+//	"$bumpmap" "tile/observation_tilefloor001a_height-ssbump"
+//	"$ssbump" "1"
+
+
+
+//	"LightmappedGeneric_HDR_DX9"
+//	{
+//		"$bumpmap" "tile/observation_tilefloor001a_height-ssbump"
+//		"$ssbump" "1"
+//	}
+//
+//	"LightmappedGeneric_DX9"
+//	{
+//		"$bumpmap" "tile/observation_tilefloor001a_height-ssbump"
+//		"$ssbump" "1"
+//	}
+//
+//	"LightmappedGeneric_DX8"
+//	{
+//		"$bumpmap" "tile/observation_tilefloor001a_normal"
+//		"$nodiffusebumplighting" 1
+//	}
+//
+//	"LightmappedGeneric_NoBump_DX8"
+//	{
+//		"$basetexture" "tile/observation_tilefloor001a"
+//		"$basealphaenvmapmask" 1
+//	}
+
+}
+SDK_LightmappedGeneric
+{
+	"$baseTexture" "Tile/observation_tilefloor003a"	
+	"$surfaceprop" "tile"
+	"%keywords" "portal"
+
+	"$envmap"  "env_cubemap"
+	"$basealphaenvmapmask" 1
+	"$envmaptint" "[ .05 .05 .05 ]"
+
+//	"$bumpmap" "tile/observation_tilefloor001a_normal"
+//	"$bumpmap" "tile/observation_tilefloor001a_height-ssbump"
+//	"$ssbump" "1"
+
+
+
+//	"LightmappedGeneric_HDR_DX9"
+//	{
+//		"$bumpmap" "tile/observation_tilefloor001a_height-ssbump"
+//		"$ssbump" "1"
+//	}
+//
+//	"LightmappedGeneric_DX9"
+//	{
+//		"$bumpmap" "tile/observation_tilefloor001a_height-ssbump"
+//		"$ssbump" "1"
+//	}
+//
+//	"LightmappedGeneric_DX8"
+//	{
+//		"$bumpmap" "tile/observation_tilefloor001a_normal"
+//		"$nodiffusebumplighting" 1
+//	}
+//
+//	"LightmappedGeneric_NoBump_DX8"
+//	{
+//		"$basetexture" "tile/observation_tilefloor001a"
+//		"$basealphaenvmapmask" 1
+//	}
+
+}
+SDK_LightmappedGeneric
+{
+	"$baseTexture" "Tile/observation_tilefloor004a"	
+	"$surfaceprop" "tile"
+	"%keywords" "portal"
+
+	"$envmap"  "env_cubemap"
+	"$basealphaenvmapmask" 1
+	"$envmaptint" "[ .05 .05 .05 ]"
+
+//	"$bumpmap" "tile/observation_tilefloor001a_normal"
+//	"$bumpmap" "tile/observation_tilefloor001a_height-ssbump"
+//	"$ssbump" "1"
+
+
+
+//	"LightmappedGeneric_HDR_DX9"
+//	{
+//		"$bumpmap" "tile/observation_tilefloor001a_height-ssbump"
+//		"$ssbump" "1"
+//	}
+//
+//	"LightmappedGeneric_DX9"
+//	{
+//		"$bumpmap" "tile/observation_tilefloor001a_height-ssbump"
+//		"$ssbump" "1"
+//	}
+//
+//	"LightmappedGeneric_DX8"
+//	{
+//		"$bumpmap" "tile/observation_tilefloor001a_normal"
+//		"$nodiffusebumplighting" 1
+//	}
+//
+//	"LightmappedGeneric_NoBump_DX8"
+//	{
+//		"$basetexture" "tile/observation_tilefloor001a"
+//		"$basealphaenvmapmask" 1
+//	}
+
+}
+SDK_LightmappedGeneric
+{
+	"$baseTexture" "Tile/observation_tilestair001a"
+	"$surfaceprop" "tile"
+	"%keywords" "portal"
+
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" "[ .25 .25 .25 ]"
+
+	SDK_LightmappedGeneric_HDR_DX9
+	{
+		"$bumpmap" "tile/observation_tilestair001a_height-ssbump"
+		"$ssbump" "1"
+	}
+
+	SDK_LightmappedGeneric_DX9
+	{
+		"$bumpmap" "tile/observation_tilestair001a_height-ssbump"
+		"$ssbump" "1"
+	}
+
+	SDK_LightmappedGeneric_DX8
+	{
+		"$bumpmap" "tile/observation_tilestair001a_normal"
+		"$nodiffusebumplighting" 1
+	}
+
+	SDK_LightmappedGeneric_NoBump_DX8
+	{
+		"$basetexture" "tile/observation_tilestair001a"
+		"$basealphaenvmapmask" 1
+	}
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\achievements\portal_beat_2advancedmaps"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\achievements\portal_beat_4advancedmaps"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\achievements\portal_beat_6advancedmaps"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\achievements\portal_beat_game"
+}
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui\achievements/portal_detach_all_cameras"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\achievements\portal_escape_testchambers"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\achievements\portal_get_allbronze"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\achievements\portal_get_allgold"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\achievements\portal_get_allsilver"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\achievements\portal_get_portalguns"
+}
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui\achievements/portal_hit_turret_with_turret"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\achievements\portal_infinitefall"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\achievements\portal_kill_companioncube"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\achievements\portal_longjump"
+}
+SDK_UnlitGeneric
+{
+	"clamps" 1
+	"clampt" 1
+	"$basetexture" "VGUI\achievements\portal_transmission_received.vtf"
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/bonusmaps/advanced_chambers"
+	"$vertexalpha" 1
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/bonusmaps/challenges"
+	"$vertexalpha" 1
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/bonusmaps/testchmb_a_08_advanced"
+	"$vertexalpha" 1
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/bonusmaps/testchmb_a_08_challenges"
+	"$vertexalpha" 1
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/bonusmaps/testchmb_a_09_advanced"
+	"$vertexalpha" 1
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/bonusmaps/testchmb_a_09_challenges"
+	"$vertexalpha" 1
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/bonusmaps/testchmb_a_10_advanced"
+	"$vertexalpha" 1
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/bonusmaps/testchmb_a_10_challenges"
+	"$vertexalpha" 1
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/bonusmaps/testchmb_a_11_advanced"
+	"$vertexalpha" 1
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/bonusmaps/testchmb_a_11_challenges"
+	"$vertexalpha" 1
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/bonusmaps/testchmb_a_13_advanced"
+	"$vertexalpha" 1
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/bonusmaps/testchmb_a_13_challenges"
+	"$vertexalpha" 1
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/bonusmaps/testchmb_a_14_advanced"
+	"$vertexalpha" 1
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/bonusmaps/testchmb_a_14_challenges"
+	"$vertexalpha" 1
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/chapters/chapter1"
+	"$vertexalpha" 1
+	"$gammaColorRead" "1"
+	"$linearWrite" "1"
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/chapters/chapter10"
+	"$vertexalpha" 1
+	"$gammaColorRead" "1"
+	"$linearWrite" "1"
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/chapters/chapter11"
+	"$vertexalpha" 1
+	"$gammaColorRead" "1"
+	"$linearWrite" "1"
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/chapters/chapter2"
+	"$vertexalpha" 1
+	"$gammaColorRead" "1"
+	"$linearWrite" "1"
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/chapters/chapter3"
+	"$vertexalpha" 1
+	"$gammaColorRead" "1"
+	"$linearWrite" "1"
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/chapters/chapter4"
+	"$vertexalpha" 1
+	"$gammaColorRead" "1"
+	"$linearWrite" "1"
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/chapters/chapter5"
+	"$vertexalpha" 1
+	"$gammaColorRead" "1"
+	"$linearWrite" "1"
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/chapters/chapter6"
+	"$vertexalpha" 1
+	"$gammaColorRead" "1"
+	"$linearWrite" "1"
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/chapters/chapter7"
+	"$vertexalpha" 1
+	"$gammaColorRead" "1"
+	"$linearWrite" "1"
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/chapters/chapter8"
+	"$vertexalpha" 1
+	"$gammaColorRead" "1"
+	"$linearWrite" "1"
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/chapters/chapter9"
+	"$vertexalpha" 1
+	"$gammaColorRead" "1"
+	"$linearWrite" "1"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\medals\medal_00_bronze"
+	"$translucent" 1
+	"$alpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\medals\medal_00_gold"
+	"$translucent" 1
+	"$alpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\medals\medal_00_none"
+	"$translucent" 1
+	"$alpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\medals\medal_00_silver"
+	"$translucent" 1
+	"$alpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\medals\medal_01_bronze"
+	"$translucent" 1
+	"$alpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\medals\medal_01_gold"
+	"$translucent" 1
+	"$alpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\medals\medal_01_none"
+	"$translucent" 1
+	"$alpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\medals\medal_01_silver"
+	"$translucent" 1
+	"$alpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\medals\medal_02_bronze"
+	"$translucent" 1
+	"$alpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\medals\medal_02_gold"
+	"$translucent" 1
+	"$alpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\medals\medal_02_none"
+	"$translucent" 1
+	"$alpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "VGUI\medals\medal_02_silver"
+	"$translucent" 1
+	"$alpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" 		"vgui\resource\autosave"
+	"$ignorez"		1
+	"$translucent" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture"	"vgui/resource/best_with_ATI"
+	"$vertexcolor" 1
+	"$vertexalpha" 1
+	"$ignorez" 1
+	"$no_fullbright" "1"
+	"$nolod" "1"
+}
+//"LightmappedGeneric"
+SDK_UnlitGeneric
+{
+	"$baseTexture" "vgui/resource/black_round_rect"
+	"$vertexalpha" 1
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/screens/screen"
+
+}
+SDK_UnlitTwoTexture
+{
+	"$basetexture"  "dev/dev_scanline"
+	"$texture2"  "signage/summary_sign/sign_field"
+
+	"$translucent" "1"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[1 1 1]"
+	"$additive" 1
+	"$nodecal" 1
+
+	"$playerdistance" "0"
+	"$inversealpha" "1"
+	"$alphainversed" "1"
+	"$one" "1"
+
+
+
+// +_+_+_+_+
+
+	"$sin_alpha" 0
+	"$sin_scale" 0
+	"$sin_ofs" 0
+	"$sin_rotate" 0
+
+	"$scale" 2
+	"$scale2" 1
+	"$scale_ofs" 0
+	"$texoffset"	"[0 0]"
+	"$midofs" 0.0
+
+// _+_+_+_+_+_+
+
+
+	"Proxies"
+	{
+
+		"TextureScroll"
+		{
+			"texturescrollvar" "$basetexturetransform"
+			"texturescrollrate" -0.02
+			"texturescrollangle" 90
+		}
+		
+		"AnimatedTexture"
+		{
+			"animatedtexturevar" "$basetexture"
+			"animatedtextureframenumvar" "$frame"
+			"animatedtextureframerate" 30 
+		}
+
+		"AnimatedTexture"
+		{
+			"animatedtexturevar" "$texture2"
+			"animatedtextureframenumvar" "$frame2"
+			"animatedtextureframerate" 22
+		}
+
+		"PlayerProximity"
+		{
+			"resultVar" "$inversealpha"
+			"scale" 0.0005 
+		}
+
+
+		"Subtract"
+		{
+			"srcVar1" "$one"
+			"srcVar2" "$inversealpha"
+			"resultVar" "$alphainversed"
+		}
+
+		"Clamp"
+		{
+			"srcVar1"	"$alphainversed"
+			"min"		"0"
+			"max"		"1"
+			"resultVar" "$alpha"
+		}
+
+	}
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_barnexterior001"
+	//"$selfillum" 1
+	"%keywords" "test1, farm"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_barninterior001"
+	//"$selfillum" 1
+	"%keywords" "test2, farm"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_bench001"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, park"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_bird001"
+	//"$selfillum" 1
+	"%keywords" "test3, bird"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_bird002"
+	//"$selfillum" 1
+	"%keywords" "test1, bird"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_bird003"
+	//"$selfillum" 1
+	"%keywords" "test2, bird"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_bird004"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, bird"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_bird005"
+	//"$selfillum" 1
+	"%keywords" "test4, bird"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_blackmesa001"
+	//"$selfillum" 1
+	"%keywords" "dumb"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_black_bear_cub"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, animal"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_boots001"
+	//"$selfillum" 1
+	"%keywords" "test4, boots"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_bow001"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, bow"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake001"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake2"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake002"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake2"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake003"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake2"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake004"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake2"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake005"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake2"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake006"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake2"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake007"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake2"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake008"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake2"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake009"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake2"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake010"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake2"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake011"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake2"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake012"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake2"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake013"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake2"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake014"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake2"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake015"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake2"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake1"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake11"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake12"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake13"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake14"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake15"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake16"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake17"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake18"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake19"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake2"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake20"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake21"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake22"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake, rat, animal"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake23"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake24"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake25"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake4"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake5"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake6"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake7"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake8"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cake9"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencil001"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencil002"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencil003"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencil004"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencil005"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencil006"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencil007"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencil008"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencil009"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencil010"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencil011"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencil012"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencil013"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencil014"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencilb001"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencilb002"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencilb003"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencil004"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cakeandutencilb005"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake3"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_confusedcake001"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake4"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_confusedcake002"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake4"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_confusedcake003"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake4"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_confusedcake004"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake4"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_confusedcake005"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake4"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_confusedcake006"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake4"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_confusedcake007"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake4"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_confusedcake008"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake4"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_confusedcake009"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake4"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_confusedcake010"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, cake4"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_cow001"
+	//"$selfillum" 1
+	"%keywords" "test3, test4, animal, cow"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_dumb1"
+	//"$selfillum" 1
+	"%keywords" "test1, test2"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_eraser001"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, tool, eraser"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_euclid"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, science"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_farmequip001"
+	//"$selfillum" 1
+	"%keywords" "test1, parts"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_fort_hays_experiment_station"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, science"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_goat001"
+	//"$selfillum" 1
+	"%keywords" "test2, animal, goat"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_goat002"
+	//"$selfillum" 1
+	"%keywords" "test3, animal, goat"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_heart1"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, heart"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_hero1"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, hero"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_hero2"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, hero"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_horse001"
+	//"$selfillum" 1
+	"%keywords" "test4, animal, horse"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_horse002"
+	//"$selfillum" 1
+	"%keywords" "test1, animal, horse"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_knife001"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, tool, knife"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_parts1"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, parts"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_parts2"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, parts"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_parts3"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, parts"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_parts4"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, parts"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_parts5"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, parts"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_parts6"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, parts"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_parts7"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, idea"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_pig001"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, animal, pig"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_plateofstuff001"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, plate"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_rabbit001"
+	//"$selfillum" 1
+	"%keywords" "test3, animal, rabbit"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_science1"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, science"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_science10"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, science"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_science11"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, science"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_science12"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, science"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_science2"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, science"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_science3"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, science"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_science4"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, science"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_science5"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, science"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_science6"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, science"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_science7"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, science"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_science8"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, science"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_science9"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, science"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_scrap"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, scrap, parts"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_screw001"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, tool, screw"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_screw002"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, tool, screw"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_sheep1"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, sheep, animal"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_sign001"
+	//"$selfillum" 1
+	"%keywords" "test1, sign"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_sign002"
+	//"$selfillum" 1
+	"%keywords" "test2, sign"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_sign003"
+	//"$selfillum" 1
+	"%keywords" "test4, sign"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_sign_danger"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, sign, danger"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_sign_exit"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, sign, exit"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_sign_skull"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, poison, sign"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_spheres001"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, tool, sphere"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_spongeandutencil001"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, tool"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_spongeandutencil002"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, tool"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_spongeandutencil003"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, tool"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_spongeandutencil004"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, tool"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_spongeandutencil005"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, tool"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_spongeandutencil006"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, tool"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_spring001"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, tool, spring"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_techroom1"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, parts"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_toolsandfruit001"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, tool, fruit"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_toolsandfruit002"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, tool, fruit"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_toy001"
+	//"$selfillum" 1
+	"%keywords" "test3, test4, tool"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_trashcan001"
+	//"$selfillum" 1
+	"%keywords" "test4, trash"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_upside_down_shed"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, destruction"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_violin001"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, tool, violin"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_WarWorkers"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, hero"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/slideshow/glados/glados_screens_wrench001"
+	//"$selfillum" 1
+	"%keywords" "test1, test2, tool, wrench"
+}
+SDK_UnlitGeneric
+{
+	"$basetexture" "vgui/ui_logo"
+	"$vertexalpha" "1"
+	"$vertexcolor" "1"
+	"$translucent" "1"
+}

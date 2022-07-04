@@ -1,0 +1,31 @@
+"glados.PressDemo01"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/pressdemo/pressdemo01.wav"
+}
+
+"glados.PressDemo02"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/pressdemo/pressdemo02.wav"
+}
+
+"glados.PressDemo03"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/pressdemo/pressdemo03.wav"
+}
+
+"glados.PressDemo04"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/pressdemo/pressdemo04.wav"
+}

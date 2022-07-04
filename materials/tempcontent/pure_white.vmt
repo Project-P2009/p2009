@@ -1,0 +1,5 @@
+"SDK_UnlitGeneric"
+{
+	"$basetexture" "tempcontent/pure_white"
+	"%noportal"      "1"
+}

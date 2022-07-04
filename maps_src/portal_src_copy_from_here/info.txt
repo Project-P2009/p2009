@@ -1,0 +1,3 @@
+These are the original map sources for all Portal 1 maps, originating from the developer maps leak.
+
+To use these, copy them to either /maps_src/personal or just /maps_src/ (for final maps) as p29_prehub_##.vmf

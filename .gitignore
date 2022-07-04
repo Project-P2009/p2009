@@ -1,0 +1,16 @@
+
+cfg/config.cfg
+demoheader.tmp
+modelsounds.cache
+sound/sound.cache
+
+*.cache
+save/*
+*.ain
+cfg/server_blacklist.txt
+cfg/server_blacklist.txt
+cfg/server_*
+GameState.txt
+*.lin
+*.vmx
+*.log
