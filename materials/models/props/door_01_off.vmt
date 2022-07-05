@@ -1,4 +1,4 @@
-VertexLitGeneric
+SDK_VertexLitGeneric
 {
 $baseTexture "models\props/Door_01_off"
 $bumpmap "models\props\Door_01_normal"
