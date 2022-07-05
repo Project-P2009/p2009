@@ -1,7 +1,0 @@
-"SDK_LightmappedGeneric"
-{
-	// Purple.
-	"$basetexture" "Dev/dev_measuregeneric_purple02"
-	"$surfaceprop" "concrete"
-	"%keywords" "mapbase_dev"
-}

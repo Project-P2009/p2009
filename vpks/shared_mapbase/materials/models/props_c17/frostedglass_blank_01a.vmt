@@ -1,6 +1,0 @@
-"SDK_VertexLitGeneric"
-{
-	"$basetexture" "models/props_c17/frostedglass_blank_01a"
-	"$surfaceprop" "glass"
-	"$alphatest" "1"
-}

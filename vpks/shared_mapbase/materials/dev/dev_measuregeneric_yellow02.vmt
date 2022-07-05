@@ -1,7 +1,0 @@
-"SDK_LightmappedGeneric"
-{
-	// A much more acceptable yellow which doesn't suck.
-	"$basetexture" "Dev/dev_measuregeneric_yellow02"
-	"$surfaceprop" "concrete"
-	"%keywords" "mapbase_dev"
-}

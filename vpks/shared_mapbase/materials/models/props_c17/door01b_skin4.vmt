@@ -1,7 +1,0 @@
-"SDK_VertexLitGeneric"
-{
-	// Original shader: BaseTexture
-	"$basetexture" "metal/metaldoor034a"
-	"$surfaceprop" "wood"
-
-}
