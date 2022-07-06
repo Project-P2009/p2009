@@ -15,3 +15,5 @@ GameState.txt
 *.vmx
 *.log
 *.pdb
+*.prt
+maps_src/*.bsp
