@@ -1,3 +1,3 @@
-[submodule "p2009vpks"]
-	path = p2009vpks
-	url = https://gitlab.com/AnthonyPython/p2009vpks.git
+[submodule "p2_2009vpks"]
+	path = p2_2009vpks
+	url = https://gitlab.com/AnthonyPython/p2_2009vpks.git
