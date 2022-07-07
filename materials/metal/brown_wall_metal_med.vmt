@@ -1,0 +1,11 @@
+LightmappedGeneric
+{
+	$basetexture "metal/brown_wall_metal_med"
+	$bumpmap "metal/brown_wall_metal_med_normal"
+	$surfaceprop Metal
+
+	$envmap "env_cubemap"
+	$normalmapalphaenvmapmask 1
+	$envmaptint "[0.125 0.125 0.125]"
+	$envmapsaturation 0.125
+}

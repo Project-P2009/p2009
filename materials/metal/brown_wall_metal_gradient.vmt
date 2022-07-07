@@ -1,0 +1,7 @@
+LightmappedGeneric
+{
+	$basetexture "metal/brown_wall_metal_gradient"
+	$surfaceprop Metal
+
+	$selfillum 1
+}
