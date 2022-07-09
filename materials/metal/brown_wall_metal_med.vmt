@@ -8,4 +8,5 @@ LightmappedGeneric
 	$normalmapalphaenvmapmask 1
 	$envmaptint "[0.125 0.125 0.125]"
 	$envmapsaturation 0.125
+	"%noportal" 1
 }

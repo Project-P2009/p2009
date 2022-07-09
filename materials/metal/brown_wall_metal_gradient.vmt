@@ -4,4 +4,5 @@ LightmappedGeneric
 	$surfaceprop Metal
 
 	$selfillum 1
+	"%noportal" 1
 }
