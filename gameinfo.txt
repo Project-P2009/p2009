@@ -67,9 +67,9 @@
 			// system call.)
 			game_lv				hl2/hl2_lv.vpk
 			// crack
-			game				"D:/org/Games/Portal/portal/portal_sound_vo_english.vpk"
-			game				"D:/org/Games/Portal/portal/portal_pak.vpk"
-			game				"D:/org/Games/Portal/portal"
+			game				"B:/SteamLibrary/steamapps/common/Portal/portal/portal_sound_vo_english.vpk"
+			game				"B:/SteamLibrary/steamapps/common/Portal/portal/portal_pak.vpk"
+			game				"B:/SteamLibrary/steamapps/common/Portal/portal"
 			// actual paths
 			game				"|all_source_engine_paths|../Portal/portal/portal_sound_vo_english.vpk"
 			game				"|all_source_engine_paths|../Portal/portal/portal_pak.vpk"
