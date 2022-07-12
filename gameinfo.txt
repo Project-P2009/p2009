@@ -8,7 +8,7 @@
 	type		singleplayer_only
 	"icon"		"resource/icon"
 	GameData	"bin/portal.fgd"
-	GameLogo	0
+	GameLogo	1
 	
 	// Indicates this is an original Mapbase mod and not just a mod using its features.
 	mapbase_core 1
