@@ -1,7 +1,7 @@
 SDK_LightmappedGeneric
 {
 $baseTexture "Tile/white_wall_tile004a_top"
-$surfaceprop metal
+$surfaceprop tile
 $bumpmap "Tile/white_wall_tile004_height-ssbump"
 $ssbump 1
 
