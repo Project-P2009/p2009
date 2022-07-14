@@ -1,7 +1,7 @@
 SDK_LightmappedGeneric
 {
 $baseTexture "Tile/white_wall_tile003e"
-$surfaceprop tile
+$surfaceprop concrete
 $bumpmap "Tile/white_wall_tile003a_normal"
 
 $normalmapalphaenvmapmask 1
