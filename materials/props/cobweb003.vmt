@@ -1,0 +1,7 @@
+SDK_LightMappedGeneric
+{
+$baseTexture "Props/cobweb003"
+$translucent 1
+$nodecal 1
+"%noportal" 1
+}
