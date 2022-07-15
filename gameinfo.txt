@@ -66,10 +66,10 @@
 			// in folders where they don't exist.  (Searching a VPK is much faster than making an operating
 			// system call.)
 			game_lv				hl2/hl2_lv.vpk
-			// crack
-			game				"D:/org/Games/Portal/portal/portal_sound_vo_english.vpk"
-			game				"D:/org/Games/Portal/portal/portal_pak.vpk"
-			game				"D:/org/Games/Portal/portal"
+			// crack (temp)
+			game				"C:/Portal/portal/portal_sound_vo_english.vpk"
+			game				"C:/Portal/portal/portal_pak.vpk"
+			game				"C:/Portal/portal"
 			// actual paths
 			game				"|all_source_engine_paths|../Portal/portal/portal_sound_vo_english.vpk"
 			game				"|all_source_engine_paths|../Portal/portal/portal_pak.vpk"
