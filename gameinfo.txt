@@ -57,9 +57,9 @@
 			// Get our shared Mapbase files.
 			// They should be right next to this mod.
 			game+mod			|gameinfo_path|p2_2009vpks/portal_mapbase/*
-			game+mod			|gameinfo_path|p2_2009vpks/mapbase_episodic/*
-			game+mod			|gameinfo_path|p2_2009vpks/mapbase_hl2/*
-			game+mod			|gameinfo_path|p2_2009vpks/mapbase_shared/shared_content.vpk
+			game+mod			|gameinfo_path|p2_2009vpks/episodic_mapbase/*
+			game+mod			|gameinfo_path|p2_2009vpks/hl2_mapbase/*
+			game+mod			|gameinfo_path|p2_2009vpks/shared_mapbase/shared_content.vpk
 
 			// We search VPK files before ordinary folders, because most files will be found in
 			// VPK and we can avoid making thousands of file system calls to attempt to open files
