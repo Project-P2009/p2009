@@ -1,4 +1,4 @@
-VertexLitGeneric
+SDK_VertexLitGeneric
 {
 $basetexture "models/props_lights/stage_light01"
 $surfaceprop default

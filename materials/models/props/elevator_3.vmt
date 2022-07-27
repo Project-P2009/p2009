@@ -1,4 +1,4 @@
-VertexLitGeneric
+SDK_VertexLitGeneric
 {
 $basetexture "models/props/elevator_3"
 $surfaceprop metal

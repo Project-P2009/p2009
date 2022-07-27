@@ -1,4 +1,4 @@
-VertexLitGeneric
+SDK_VertexLitGeneric
 {
 $basetexture "models/props_destruction/ibeam_destroyed01"
 $surfaceprop default

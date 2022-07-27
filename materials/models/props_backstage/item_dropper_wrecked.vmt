@@ -1,4 +1,4 @@
-VertexLitGeneric
+SDK_VertexLitGeneric
 {
 $basetexture "models/props_backstage/item_dropper_wrecked"
 $surfaceprop metal

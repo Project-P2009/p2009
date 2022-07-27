@@ -1,4 +1,4 @@
-VertexLitGeneric
+SDK_VertexLitGeneric
 {
 $basetexture "models/props/ball_button_orange"
 $selfillum 1

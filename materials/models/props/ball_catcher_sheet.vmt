@@ -1,4 +1,4 @@
-VertexLitGeneric
+SDK_VertexLitGeneric
 {
 $baseTexture "models\props/Ball_Catcher_sheet"
 /*

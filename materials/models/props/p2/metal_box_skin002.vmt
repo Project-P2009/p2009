@@ -1,4 +1,4 @@
-VertexLitGeneric
+SDK_VertexLitGeneric
 {
 $basetexture "models/props/metal_box_skin002"
 $bumpmap "models\props\Metal_box_normal"

@@ -1,4 +1,4 @@
-"VertexLitGeneric"
+"SDK_VertexLitGeneric"
 {
 "$baseTexture" "models/props/p1_switch/base"
 "$bumpmap" "models/props/p1_switch/normal"

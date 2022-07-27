@@ -1,4 +1,4 @@
-VertexLitGeneric
+SDK_VertexLitGeneric
 {
 $baseTexture "models/props/floor_button/base_sign_ball"
 $phong 1
