@@ -123,7 +123,7 @@ event SuitAuxPowerNoItemsActive
 	Animate HudSuitPower Size			"102 26"			Linear 0.0 0.4	[$WIN32]
 	Animate HudSuitPower Position		"16 400"			Linear 0.0 0.4	[$WIN32]
 	Animate HudSuitPower Size			"102 32"			Linear 0.0 0.4	[$X360]
-	Animate HudSuitPower Position		"32 378"			Linear 0.0 0.4	[$X360]
+	Animate HudSuitPower Position		"48 378"			Linear 0.0 0.4	[$X360]
 }
 
 event SuitAuxPowerOneItemActive
@@ -132,7 +132,7 @@ event SuitAuxPowerOneItemActive
 	Animate HudSuitPower Size			"102 36"			Linear 0.0 0.4	[$WIN32]
 	Animate HudSuitPower Position		"16 390"			Linear 0.0 0.4	[$WIN32]
 	Animate HudSuitPower Size			"102 42"			Linear 0.0 0.4	[$X360]
-	Animate HudSuitPower Position		"32 368"			Linear 0.0 0.4	[$X360]
+	Animate HudSuitPower Position		"48 368"			Linear 0.0 0.4	[$X360]
 }
 
 event SuitAuxPowerTwoItemsActive
@@ -141,7 +141,7 @@ event SuitAuxPowerTwoItemsActive
 	Animate HudSuitPower Size			"102 46"			Linear 0.0 0.4	[$WIN32]
 	Animate HudSuitPower Position		"16 380"			Linear 0.0 0.4	[$WIN32]
 	Animate HudSuitPower Size			"102 52"			Linear 0.0 0.4	[$X360]
-	Animate HudSuitPower Position		"32 358"			Linear 0.0 0.4	[$X360]
+	Animate HudSuitPower Position		"48 358"			Linear 0.0 0.4	[$X360]
 }
 
 event SuitAuxPowerThreeItemsActive
@@ -150,7 +150,37 @@ event SuitAuxPowerThreeItemsActive
 	Animate HudSuitPower Size			"102 56"			Linear 0.0 0.4	[$WIN32]
 	Animate HudSuitPower Position		"16 370"			Linear 0.0 0.4	[$WIN32]
 	Animate HudSuitPower Size			"102 62"			Linear 0.0 0.4	[$X360]
-	Animate HudSuitPower Position		"32 348"			Linear 0.0 0.4	[$X360]
+	Animate HudSuitPower Position		"48 348"			Linear 0.0 0.4	[$X360]
+}
+
+// Mapbase
+event SuitAuxPowerFourItemsActive
+{
+	// resize the aux power to fit four items
+	Animate HudSuitPower Size			"102 66"			Linear 0.0 0.4	[$WIN32]
+	Animate HudSuitPower Position		"16 360"			Linear 0.0 0.4	[$WIN32]
+	Animate HudSuitPower Size			"102 72"			Linear 0.0 0.4	[$X360]
+	Animate HudSuitPower Position		"48 338"			Linear 0.0 0.4	[$X360]
+}
+
+// Mapbase
+event SuitAuxPowerFiveItemsActive
+{
+	// resize the aux power to fit five items
+	Animate HudSuitPower Size			"102 76"			Linear 0.0 0.4	[$WIN32]
+	Animate HudSuitPower Position		"16 350"			Linear 0.0 0.4	[$WIN32]
+	Animate HudSuitPower Size			"102 82"			Linear 0.0 0.4	[$X360]
+	Animate HudSuitPower Position		"48 328"			Linear 0.0 0.4	[$X360]
+}
+
+// Mapbase
+event SuitAuxPowerSixItemsActive
+{
+	// resize the aux power to fit six items
+	Animate HudSuitPower Size			"102 86"			Linear 0.0 0.4	[$WIN32]
+	Animate HudSuitPower Position		"16 340"			Linear 0.0 0.4	[$WIN32]
+	Animate HudSuitPower Size			"102 92"			Linear 0.0 0.4	[$X360]
+	Animate HudSuitPower Position		"48 318"			Linear 0.0 0.4	[$X360]
 }
 
 event SuitFlashlightOn
@@ -516,7 +546,7 @@ event WeaponUsesClips	[$WIN32]
 }
 event WeaponUsesClips	[$X360]
 {
-	Animate HudAmmo		Position	"r192 416"	Deaccel	0.0		0.4
+	Animate HudAmmo		Position	"r208 416"	Deaccel	0.001	0.4
 	Animate HudAmmo		Size		"160 36"	Deaccel	0.0		0.4
 }
 
@@ -528,7 +558,7 @@ event WeaponDoesNotUseClips	[$WIN32]
 }
 event WeaponDoesNotUseClips	[$X360]
 {
-	Animate HudAmmo		Position	"r157 416"	Deaccel	0.0		0.4
+	Animate HudAmmo		Position	"r175 416"	Deaccel	0.0		0.4
 	Animate HudAmmo		Size		"125 36"	Deaccel	0.0		0.4
 }
 
@@ -537,6 +567,7 @@ event WeaponUsesSecondaryAmmo
 	StopAnimation 	HudAmmo Position 0.0
 	StopAnimation 	HudAmmo Size 0.0
 	StopPanelAnimations HudAmmoSecondary 0.0
+	//StopPanelAnimations HudAmmo 0.0
 
 	Animate HudAmmoSecondary	BgColor		"250 220 0 60"	Linear	0.0		0.1
 	Animate HudAmmoSecondary	BgColor		"BgColor"		Deaccel	0.1		1.0
@@ -546,7 +577,7 @@ event WeaponUsesSecondaryAmmo
 
 	Animate HudAmmo		Position	"r222 432"	Deaccel	0.0		0.5	[$WIN32]
 	Animate HudAmmo		Size		"132 36"	Deaccel	0.0		0.4	[$WIN32]
-	Animate HudAmmo		Position	"r263 416"	Deaccel	0.0		0.5	[$X360]
+	Animate HudAmmo		Position	"r279 416"	Deaccel	0.0		0.5	[$X360]
 	Animate HudAmmo		Size		"155 36"	Deaccel	0.0		0.4	[$X360]
 }
 
@@ -568,6 +599,8 @@ event CraneMagnetFlash
 
 event HintMessageShow
 {
+	StopPanelAnimations HudHintDisplay	0.0
+
 	Animate HudHintDisplay HintSize	"1"		Deaccel 0.0	0.3
 	Animate HudHintDisplay FgColor	"FgColor" 	Linear 0.4      0.4
 
@@ -592,6 +625,8 @@ event HintMessageHide
 
 event KeyHintMessageShow
 {
+	StopPanelAnimations HudHintKeyDisplay	0.0
+
 	// show the hints
 	Animate HudHintKeyDisplay Alpha	255 Linear 0.0 0.5
 
@@ -695,5 +730,149 @@ event HideCommentary
 {
 	StopEvent	ShowCommentary 0.0
 	Animate 	HudCommentary 	Alpha	0 Linear 0.0 0.5
+}
+
+// Voting
+event PulseOption1
+{
+	Animate		Option2Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option3Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option4Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option5Background_Selected	Alpha	0	Linear	0.0 0.001
+	
+	Animate		Option1Background_Selected	Alpha	255 Linear	0.0 0.001
+	Animate		Option1Background_Selected	Alpha	128	Linear	0.5 1.5
+	
+	Animate		YesLeftLabel	Alpha	0	Linear	1.25 1.7
+	Animate		YesIcon			Alpha	0	Linear	1.25 1.7
+	Animate		YesRightLabel	Alpha	0	Linear	1.25 1.7
+	
+	Animate		NoLeftLabel		Alpha	0	Linear	1.25 1.7
+	Animate		NoIcon			Alpha	0	Linear	1.25 1.7
+	Animate		NoRightLabel	Alpha	0	Linear	1.25 1.7
+	
+	Animate		LabelOption2	Alpha	60	Linear	1.25 1.7
+	Animate		LabelOption3	Alpha	60	Linear	1.25 1.7
+	Animate		LabelOption4	Alpha	60	Linear	1.25 1.7
+	Animate		LabelOption5	Alpha	60	Linear	1.25 1.7
+}
+
+event PulseOption2
+{
+	Animate		Option1Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option3Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option4Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option5Background_Selected	Alpha	0	Linear	0.0 0.001
+	
+	Animate		Option2Background_Selected	Alpha	255 Linear	0.0 0.001
+	Animate		Option2Background_Selected	Alpha	128	Linear	0.5 1.5
+	
+	Animate		YesLeftLabel	Alpha	0	Linear	1.25 1.7
+	Animate		YesIcon			Alpha	0	Linear	1.25 1.7
+	Animate		YesRightLabel	Alpha	0	Linear	1.25 1.7
+	
+	Animate		NoLeftLabel		Alpha	0	Linear	1.25 1.7
+	Animate		NoIcon			Alpha	0	Linear	1.25 1.7
+	Animate		NoRightLabel	Alpha	0	Linear	1.25 1.7
+	
+	Animate		LabelOption1	Alpha	60	Linear	1.25 1.7
+	Animate		LabelOption3	Alpha	60	Linear	1.25 1.7
+	Animate		LabelOption4	Alpha	60	Linear	1.25 1.7
+	Animate		LabelOption5	Alpha	60	Linear	1.25 1.7
+}
+
+event PulseOption3
+{
+	Animate		Option1Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option2Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option4Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option5Background_Selected	Alpha	0	Linear	0.0 0.001
+	
+	Animate		Option3Background_Selected	Alpha	255 Linear	0.0 0.001
+	Animate		Option3Background_Selected	Alpha	128	Linear	0.5 1.5
+	
+	Animate		YesLeftLabel	Alpha	0	Linear	1.25 1.7
+	Animate		YesIcon			Alpha	0	Linear	1.25 1.7
+	Animate		YesRightLabel	Alpha	0	Linear	1.25 1.7
+	
+	Animate		NoLeftLabel		Alpha	0	Linear	1.25 1.7
+	Animate		NoIcon			Alpha	0	Linear	1.25 1.7
+	Animate		NoRightLabel	Alpha	0	Linear	1.25 1.7
+	
+	Animate		LabelOption1	Alpha	60	Linear	1.25 1.7
+	Animate		LabelOption2	Alpha	60	Linear	1.25 1.7
+	Animate		LabelOption4	Alpha	60	Linear	1.25 1.7
+	Animate		LabelOption5	Alpha	60	Linear	1.25 1.7
+}
+
+event PulseOption4
+{
+	Animate		Option1Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option2Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option3Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option5Background_Selected	Alpha	0	Linear	0.0 0.001
+	
+	Animate		Option4Background_Selected	Alpha	255 Linear	0.0 0.001
+	Animate		Option4Background_Selected	Alpha	128	Linear	0.5 1.5
+	
+	Animate		YesLeftLabel	Alpha	0	Linear	1.25 1.7
+	Animate		YesIcon			Alpha	0	Linear	1.25 1.7
+	Animate		YesRightLabel	Alpha	0	Linear	1.25 1.7
+	
+	Animate		NoLeftLabel		Alpha	0	Linear	1.25 1.7
+	Animate		NoIcon			Alpha	0	Linear	1.25 1.7
+	Animate		NoRightLabel	Alpha	0	Linear	1.25 1.7
+	
+	Animate		LabelOption1	Alpha	60	Linear	1.25 1.7
+	Animate		LabelOption2	Alpha	60	Linear	1.25 1.7
+	Animate		LabelOption3	Alpha	60	Linear	1.25 1.7
+	Animate		LabelOption5	Alpha	60	Linear	1.25 1.7
+}
+
+event PulseOption5
+{
+	Animate		Option1Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option2Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option3Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option4Background_Selected	Alpha	0	Linear	0.0 0.001
+	
+	Animate		Option5Background_Selected	Alpha	255 Linear	0.0 0.001
+	Animate		Option5Background_Selected	Alpha	128	Linear	0.5 1.5
+	
+	Animate		YesLeftLabel	Alpha	0	Linear	1.25 1.7
+	Animate		YesIcon			Alpha	0	Linear	1.25 1.7
+	Animate		YesRightLabel	Alpha	0	Linear	1.25 1.7
+	
+	Animate		NoLeftLabel		Alpha	0	Linear	1.25 1.7
+	Animate		NoIcon			Alpha	0	Linear	1.25 1.7
+	Animate		NoRightLabel	Alpha	0	Linear	1.25 1.7
+	
+	Animate		LabelOption1	Alpha	60	Linear	1.25 1.7
+	Animate		LabelOption2	Alpha	60	Linear	1.25 1.7
+	Animate		LabelOption3	Alpha	60	Linear	1.25 1.7
+	Animate		LabelOption4	Alpha	60	Linear	1.25 1.7
+}
+
+event HideVoteBackgrounds
+{
+	Animate		Option1Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option2Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option3Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option4Background_Selected	Alpha	0	Linear	0.0 0.001
+	Animate		Option5Background_Selected	Alpha	0	Linear	0.0 0.001
+	
+	Animate		YesLeftLabel	Alpha	255 Linear	0.0 0.001
+	Animate		YesIcon			Alpha	255 Linear	0.0 0.001
+	Animate		YesRightLabel	Alpha	255 Linear	0.0 0.001
+	
+	Animate		NoLeftLabel		Alpha	255 Linear	0.0 0.001
+	Animate		NoIcon			Alpha	255 Linear	0.0 0.001
+	Animate		NoRightLabel	Alpha	255 Linear	0.0 0.001
+	
+	Animate		LabelOption1	Alpha	255 Linear	0.0 0.001
+	Animate		LabelOption2	Alpha	255 Linear	0.0 0.001
+	Animate		LabelOption3	Alpha	255 Linear	0.0 0.001
+	Animate		LabelOption4	Alpha	255 Linear	0.0 0.001
+	Animate		LabelOption5	Alpha	255 Linear	0.0 0.001
 }
 
