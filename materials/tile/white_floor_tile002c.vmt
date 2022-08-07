@@ -1,18 +1,21 @@
-SDK_LightmappedGeneric
+LightmappedGeneric
 {
 $baseTexture "Tile/white_floor_tile002c"
 $surfaceprop concrete
-$bumpmap "tile/white_floor_tile004d_height-ssbump"
-$ssbump 1
+$bumpmap "Tile/white_floor_tile002a_normal"
 
 
 
 
 
 
-$detail "detail\white_floor_detail_height-ssbump"
-$detailscale 160
-$detailblendfactor 1
-$detailblendmode 10
+// $detail "detail\detail_dirt02a"
+$detailscale ".4"
+$detailblendfactor .45
+$detailblendmode 0
+
+
+
+
 "%keywords" "portal2 chamber"
 }
