@@ -1,0 +1,7 @@
+"mus.selfesteem"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*music/SelfEsteemBroken.wav"
+}
