@@ -1,0 +1,9 @@
+VertexLitGeneric
+{
+	$basetexture "models/props_hub/Control_Panel_Metal"
+
+	$envmap "env_cubemap"
+	$normalmapalphaenvmapmask 1
+	$envmaptint "[0.50 0.50 0.50]"
+	$envmapsaturation 0.5
+}
