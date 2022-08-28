@@ -58,7 +58,7 @@ gameinfo
 	nocrosshair	"0"
 	advcrosshair	"0"
 	nomodels	"0"
-	developer	""
+	developer	"Incruncersator"
 	developer_url	""
 	manual	""
 	nodegraph	"1"
