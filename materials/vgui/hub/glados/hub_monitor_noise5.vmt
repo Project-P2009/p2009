@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$basetexture" "vgui/hub/glados/hub_monitor_noise5"
+	//"$selfillum" 1
+	"%keywords" "test3"
+}
