@@ -4,7 +4,7 @@ $basetexture "metal/black_wall_metal_002e"
 $surfaceprop metal
 $bumpmap "metal/black_wall_metal_002e_normal"
 $reflectivity "[ 0.6 0.6 0.6 ]" 
-$envmap "metal/black_wall_envmap_002a_hdr"
+$envmap env_cubemap
 
 $normalmapalphaenvmapmask 1
 $envmapcontrast 1
