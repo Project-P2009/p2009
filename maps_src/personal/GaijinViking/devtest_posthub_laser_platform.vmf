@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8862"
-	"mapversion" "639"
+	"mapversion" "650"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -20,7 +20,7 @@ viewsettings
 	"bSnapToGrid" "1"
 	"bShowGrid" "1"
 	"bShowLogicalGrid" "0"
-	"nGridSpacing" "16"
+	"nGridSpacing" "32"
 }
 palette_plus
 {
@@ -78,7 +78,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "639"
+	"mapversion" "650"
 	"classname" "worldspawn"
 	"chaptertitlenomessage" "1"
 	"detailmaterial" "detail/detailsprites"
@@ -428,7 +428,7 @@ world
 				"v" "512 256 256"
 			}
 			"material" "TILE/WHITE_WALL_TILE003H"
-			"uaxis" "[1 0 0 0] 0.25"
+			"uaxis" "[1 0 0 -0] 0.25"
 			"vaxis" "[0 0 -1 0] 0.25"
 			"rotation" "0"
 			"lightmapscale" "8"
@@ -33564,9 +33564,9 @@ entity
 				"v" "145 -1072 256"
 				"v" "145 -1072 512"
 			}
-			"material" "EFFECTS/LASERPLANE"
+			"material" "EFFECTS/LASERPLANE_SCROLL"
 			"uaxis" "[0 -1 0 -51.2001] 0.625"
-			"vaxis" "[0 0 -1 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.5"
 			"rotation" "0"
 			"lightmapscale" "4"
 			"smoothing_groups" "0"
@@ -33582,9 +33582,9 @@ entity
 				"v" "143 -1072 512"
 				"v" "143 -1072 256"
 			}
-			"material" "EFFECTS/LASERPLANE"
+			"material" "EFFECTS/LASERPLANE_SCROLL"
 			"uaxis" "[0 -1 0 -51.2001] 0.625"
-			"vaxis" "[0 0 -1 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.5"
 			"rotation" "0"
 			"lightmapscale" "4"
 			"smoothing_groups" "0"
@@ -39886,9 +39886,9 @@ entity
 				"v" "145 -1152 256"
 				"v" "145 -1152 512"
 			}
-			"material" "EFFECTS/LASERPLANE"
+			"material" "EFFECTS/LASERPLANE_SCROLL"
 			"uaxis" "[0 1 0 51.2001] 0.625"
-			"vaxis" "[0 0 -1 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.5"
 			"rotation" "0"
 			"lightmapscale" "4"
 			"smoothing_groups" "0"
@@ -39904,9 +39904,9 @@ entity
 				"v" "143 -1152 512"
 				"v" "143 -1152 256"
 			}
-			"material" "EFFECTS/LASERPLANE"
+			"material" "EFFECTS/LASERPLANE_SCROLL"
 			"uaxis" "[0 1 0 51.2001] 0.625"
-			"vaxis" "[0 0 -1 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.5"
 			"rotation" "0"
 			"lightmapscale" "4"
 			"smoothing_groups" "0"
@@ -39935,7 +39935,7 @@ entity
 	"StartDisabled" "0"
 	connections
 	{
-		"OnTrigger" "level_sign,instance:info_panel_activate_rl;Trigger,,0,-1"
+		"OnTrigger" "summary_sign_relay,Trigger,,0,-1"
 	}
 	solid
 	{
@@ -45025,8 +45025,8 @@ cameras
 	"activecamera" "0"
 	camera
 	{
-		"position" "[342.349 -965.31 164.713]"
-		"look" "[341.674 -964.693 164.306]"
+		"position" "[595.352 -193.792 116.574]"
+		"look" "[596.343 -193.778 116.434]"
 	}
 }
 cordons
