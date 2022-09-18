@@ -269,15 +269,24 @@
 	ConeOfFire(float) 	: "Cone of Fire" : 60 : "Cone of fire in degrees."
 ]
 
-// Cores of GlaDOS computer. Resemble little eyeballs with handles. These play lines and look around when near the player.
-@PointClass base(BasePropPhysics) studioprop() studio( "models/props_bts/glados_ball_reference.mdl" ) = prop_glados_core : "Core of GlaDOS computer."
+// Cores of Aperture Science. Resemble little eyeballs with handles. These play lines and look around when near the player.
+@PointClass base(BasePropPhysics) studioprop() = prop_glados_core : "Cores of Aperture Science"
 [
-	CoreType(choices) : "Core Personality" : 1 : "Which personality VO set the core is set to." =
+	CoreType(choices) : "Core Personality" : 1 : "Which personality VO set & Skin the core is set to." =
 	[
 		0 : "Curious"
 		1 : "Aggressive"
 		2 : "Crazy"
-		3 : "None"
+		3 : "Morgan"
+		4 : "Aquarium"
+		5 : "Pendleton"
+		6 : "None"
+	]
+
+	CoreModel(choices) : "Core Version" : 1 : "Which version of the model the core is set to." =
+	[
+		0 : "GladOS"
+		1 : "Corehub"
 	]
 	
 	DelayBetweenLines(float) : "Pause (in secs) between VO Lines." : "0.4" : "When the core is talking, this is the number of seconds delay between it's spoken lines."
@@ -288,7 +297,7 @@
 	output OnPlayerPickup(void)		: "Player picked up core."
 ]
 
-@PointClass base(npc_turret_floor) studio( "models/props/turret_01.mdl" ) = npc_portal_turret_floor : "Combine (Portal) Floor Turret"
+@PointClass base(npc_turret_floor) studio( "models/props/turret_01.mdl" ) = npc_portal_turret_floor : "(Portal) Floor Turret"
 [
 	DamageForce(choices) : "Damage pushes player" : 1 : "Being hit by this turret will push the player back."	=
 	[

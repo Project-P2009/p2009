@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8862"
-	"mapversion" "651"
+	"mapversion" "653"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -78,7 +78,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "651"
+	"mapversion" "653"
 	"classname" "worldspawn"
 	"chaptertitlenomessage" "1"
 	"detailmaterial" "detail/detailsprites"
@@ -36640,7 +36640,7 @@ entity
 	"radius" "-1"
 	"soundscape" "portal_testchmb.energy_ball"
 	"StartDisabled" "0"
-	"origin" "-384 160 64"
+	"origin" "-320 -64 64"
 	editor
 	{
 		"color" "220 30 220"
@@ -40201,9 +40201,9 @@ entity
 	"id" "13694"
 	"classname" "env_soundscape"
 	"radius" "256"
-	"soundscape" "TestChamber.Industrial_clean_04a"
+	"soundscape" "portal_testchmb.elevator_shaft"
 	"StartDisabled" "0"
-	"origin" "32 544 64"
+	"origin" "32 704 64"
 	editor
 	{
 		"color" "220 30 220"
@@ -45026,8 +45026,8 @@ cameras
 	"activecamera" "0"
 	camera
 	{
-		"position" "[13.6048 -240.432 291.027]"
-		"look" "[13.9928 -241.082 290.372]"
+		"position" "[-321.868 -41.0071 228.572]"
+		"look" "[-322.248 -40.701 227.698]"
 	}
 }
 cordons
