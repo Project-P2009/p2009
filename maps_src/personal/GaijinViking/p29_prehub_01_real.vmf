@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8862"
-	"mapversion" "1235"
+	"mapversion" "1236"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -138,7 +138,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "1235"
+	"mapversion" "1236"
 	"classname" "worldspawn"
 	"chaptertitlenomessage" "1"
 	"detailmaterial" "detail/detailsprites"
@@ -13732,124 +13732,6 @@ world
 	}
 	solid
 	{
-		"id" "192695"
-		side
-		{
-			"id" "24232"
-			"plane" "(-416 449.107 33) (-384 449.107 33) (-384 444.177 33)"
-			vertices_plus
-			{
-				"v" "-416 449.107 33"
-				"v" "-384 449.107 33"
-				"v" "-384 444.177 33"
-				"v" "-416 444.177 33"
-			}
-			"material" "SIGNAGE/SIGNAGE_DOORSTATE"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 -1 0 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "8"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "24233"
-			"plane" "(-416 444.177 2) (-384 444.177 2) (-384 449.107 2)"
-			vertices_plus
-			{
-				"v" "-416 444.177 2"
-				"v" "-384 444.177 2"
-				"v" "-384 449.107 2"
-				"v" "-416 449.107 2"
-			}
-			"material" "SIGNAGE/SIGNAGE_DOORSTATE"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 -1 0 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "8"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "24234"
-			"plane" "(-416 449.107 33) (-416 444.177 33) (-416 444.177 2)"
-			vertices_plus
-			{
-				"v" "-416 449.107 33"
-				"v" "-416 444.177 33"
-				"v" "-416 444.177 2"
-				"v" "-416 449.107 2"
-			}
-			"material" "SIGNAGE/SIGNAGE_DOORSTATE"
-			"uaxis" "[0 1 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "8"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "24235"
-			"plane" "(-384 449.107 2) (-384 444.177 2) (-384 444.177 33)"
-			vertices_plus
-			{
-				"v" "-384 449.107 2"
-				"v" "-384 444.177 2"
-				"v" "-384 444.177 33"
-				"v" "-384 449.107 33"
-			}
-			"material" "SIGNAGE/SIGNAGE_DOORSTATE"
-			"uaxis" "[0 1 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "8"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "24236"
-			"plane" "(-384 449.107 33) (-416 449.107 33) (-416 449.107 2)"
-			vertices_plus
-			{
-				"v" "-384 449.107 33"
-				"v" "-416 449.107 33"
-				"v" "-416 449.107 2"
-				"v" "-384 449.107 2"
-			}
-			"material" "SIGNAGE/SIGNAGE_DOORSTATE"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "8"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "24237"
-			"plane" "(-384 444.177 2) (-416 444.177 2) (-416 444.177 33)"
-			vertices_plus
-			{
-				"v" "-384 444.177 2"
-				"v" "-416 444.177 2"
-				"v" "-416 444.177 33"
-				"v" "-384 444.177 33"
-			}
-			"material" "TILE/WHITE_WALL_TILE004A_BOTTOM"
-			"uaxis" "[1 0 0 768] 0.25"
-			"vaxis" "[0 0 -1 768] 0.25"
-			"rotation" "0"
-			"lightmapscale" "4"
-			"smoothing_groups" "0"
-		}
-		editor
-		{
-			"color" "0 164 105"
-			"visgroupshown" "1"
-			"visgroupautoshown" "1"
-		}
-	}
-	solid
-	{
 		"id" "179312"
 		side
 		{
@@ -23599,6 +23481,35 @@ world
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
+	}
+}
+entity
+{
+	"id" "182510"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "-0 1 0"
+	"BasisOrigin" "-544 -256 256"
+	"BasisU" "1 0 0"
+	"BasisV" "-0 0 -1"
+	"EndU" "0"
+	"EndV" "1"
+	"fademindist" "-1"
+	"material" "overlays/stain_tile001"
+	"sides" "18811 18793 18835"
+	"StartU" "1"
+	"StartV" "0"
+	"uv0" "-32 -64 0"
+	"uv1" "-32 64 0"
+	"uv2" "32 64 0"
+	"uv3" "32 -64 0"
+	"origin" "-544 -256 256"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[2000 16000]"
 	}
 }
 hidden
@@ -37292,32 +37203,31 @@ entity
 }
 entity
 {
-	"id" "192241"
+	"id" "182528"
 	"classname" "info_overlay"
 	"angles" "0 0 0"
-	"BasisNormal" "0 -1 0"
-	"BasisOrigin" "-400 437 18"
-	"BasisU" "1 0 0"
-	"BasisV" "-0 0 1"
+	"BasisNormal" "1 0 0"
+	"BasisOrigin" "-640 -32 0"
+	"BasisU" "0 1 0"
+	"BasisV" "0 0 1"
 	"EndU" "1"
 	"EndV" "0"
 	"fademindist" "-1"
-	"material" "groxkiller/decals/signage/decal_signage_doorstate"
-	"sides" "24237"
+	"material" "overlays/stain_tile001"
+	"sides" "18416"
 	"StartU" "0"
 	"StartV" "1"
-	"targetname" "indi_light"
-	"uv0" "-16 -16 0"
-	"uv1" "-16 16 0"
-	"uv2" "16 16 0"
-	"uv3" "16 -16 0"
-	"origin" "-400 437 18"
+	"uv0" "-32 -64 0"
+	"uv1" "-32 64 0"
+	"uv2" "32 64 0"
+	"uv3" "32 -64 0"
+	"origin" "-640 -32 0"
 	editor
 	{
 		"color" "80 150 225"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
-		"logicalpos" "[0 3000]"
+		"logicalpos" "[0 -6268]"
 	}
 }
 entity
@@ -47514,60 +47424,147 @@ entity
 }
 entity
 {
-	"id" "182510"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "-0 1 0"
-	"BasisOrigin" "-544 -256 256"
-	"BasisU" "1 0 0"
-	"BasisV" "-0 0 -1"
-	"EndU" "0"
-	"EndV" "1"
-	"fademindist" "-1"
-	"material" "overlays/stain_tile001"
-	"sides" "18811 18793 18835"
-	"StartU" "1"
-	"StartV" "0"
-	"uv0" "-32 -64 0"
-	"uv1" "-32 64 0"
-	"uv2" "32 64 0"
-	"uv3" "32 -64 0"
-	"origin" "-544 -256 256"
-	editor
+	"id" "194084"
+	"classname" "func_brush"
+	"disablereceiveshadows" "0"
+	"disableshadows" "0"
+	"InputFilter" "0"
+	"invert_exclusion" "0"
+	"origin" "-400 446.64 17.5"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"renderfx" "0"
+	"rendermode" "0"
+	"solidbsp" "0"
+	"Solidity" "0"
+	"spawnflags" "2"
+	"StartDisabled" "0"
+	"targetname" "indi_light"
+	"vrad_brush_cast_shadows" "0"
+	solid
 	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[2000 16000]"
+		"id" "192695"
+		side
+		{
+			"id" "24243"
+			"plane" "(-416 449.107 33) (-384 449.107 33) (-384 444.177 33)"
+			vertices_plus
+			{
+				"v" "-416 449.107 33"
+				"v" "-384 449.107 33"
+				"v" "-384 444.177 33"
+				"v" "-416 444.177 33"
+			}
+			"material" "SIGNAGE/SIGNAGE_DOORSTATE"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "24242"
+			"plane" "(-416 444.177 2) (-384 444.177 2) (-384 449.107 2)"
+			vertices_plus
+			{
+				"v" "-416 444.177 2"
+				"v" "-384 444.177 2"
+				"v" "-384 449.107 2"
+				"v" "-416 449.107 2"
+			}
+			"material" "SIGNAGE/SIGNAGE_DOORSTATE"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "24241"
+			"plane" "(-416 449.107 33) (-416 444.177 33) (-416 444.177 2)"
+			vertices_plus
+			{
+				"v" "-416 449.107 33"
+				"v" "-416 444.177 33"
+				"v" "-416 444.177 2"
+				"v" "-416 449.107 2"
+			}
+			"material" "SIGNAGE/SIGNAGE_DOORSTATE"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "24240"
+			"plane" "(-384 449.107 2) (-384 444.177 2) (-384 444.177 33)"
+			vertices_plus
+			{
+				"v" "-384 449.107 2"
+				"v" "-384 444.177 2"
+				"v" "-384 444.177 33"
+				"v" "-384 449.107 33"
+			}
+			"material" "SIGNAGE/SIGNAGE_DOORSTATE"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "24239"
+			"plane" "(-384 449.107 33) (-416 449.107 33) (-416 449.107 2)"
+			vertices_plus
+			{
+				"v" "-384 449.107 33"
+				"v" "-416 449.107 33"
+				"v" "-416 449.107 2"
+				"v" "-384 449.107 2"
+			}
+			"material" "SIGNAGE/SIGNAGE_DOORSTATE"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "8"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "24238"
+			"plane" "(-384 444.177 2) (-416 444.177 2) (-416 444.177 33)"
+			vertices_plus
+			{
+				"v" "-384 444.177 2"
+				"v" "-416 444.177 2"
+				"v" "-416 444.177 33"
+				"v" "-384 444.177 33"
+			}
+			"material" "SIGNAGE/SIGNAGE_DOORSTATE"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 6] 0.25"
+			"rotation" "0"
+			"lightmapscale" "4"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "220 30 220"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
 	}
-}
-entity
-{
-	"id" "182528"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "1 0 0"
-	"BasisOrigin" "-640 -32 0"
-	"BasisU" "0 1 0"
-	"BasisV" "0 0 1"
-	"EndU" "1"
-	"EndV" "0"
-	"fademindist" "-1"
-	"material" "overlays/stain_tile001"
-	"sides" "18416"
-	"StartU" "0"
-	"StartV" "1"
-	"uv0" "-32 -64 0"
-	"uv1" "-32 64 0"
-	"uv2" "32 64 0"
-	"uv3" "32 -64 0"
-	"origin" "-640 -32 0"
 	editor
 	{
-		"color" "80 150 225"
+		"color" "220 30 220"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
-		"logicalpos" "[0 -6268]"
+		"logicalpos" "[0 0]"
 	}
 }
 cameras
@@ -47575,8 +47572,8 @@ cameras
 	"activecamera" "0"
 	camera
 	{
-		"position" "[-261.997 -208.933 45.1948]"
-		"look" "[-262.211 -207.958 45.118]"
+		"position" "[-237.365 247.162 59.2065]"
+		"look" "[-238.021 247.912 59.1089]"
 	}
 }
 cordons
