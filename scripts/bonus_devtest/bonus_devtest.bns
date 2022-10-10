@@ -1,0 +1,69 @@
+"VCD Test"
+{
+	"map"		"devtest_vcd"
+	"image"		""
+	"comment"	""
+}
+
+"trigger_catapult Test"
+{
+	"map"		"devtest_trigger_catapult"
+	"image"		""
+	"comment"	""
+}
+
+"Slowfield Test"
+{
+	"map"		"devtest_slowfield"
+	"image"		""
+	"comment"	""
+}
+
+"Zoo Props Hub"
+{
+	"map"		"zoo_props_hub"
+	"image"		""
+	"comment"	"A collection of props from the Hub."
+}
+
+"Multicore Stairs Test"
+{
+	"map"		"devtest_stairs"
+	"image"		""
+	"comment"	"A test of Multicore Panel Stairs."
+}
+
+"Style Test"
+{
+	"map"		"bonus/style_test_crimester"
+	"image"		""
+	"comment"	"A old Styleguide created by Crimester"
+}
+
+"Laser Staircase (OLD)"
+{
+	"map"		"devtest_laser_staircase"
+	"image"		""
+	"comment"	"An older version of Laser Staircase."
+}
+
+"Laser over Goo (BROKEN)"
+{
+	"map"		"devtest_p2"
+	"image"		""
+	"comment"	"Laser over Goo but really broken and janky."
+}
+
+"Laser Platform"
+{
+	"map"		"devtest_posthub_laser_platform"
+	"image"		""
+	"comment"	"Laser Platform from Retail in the Posthub Style."
+}
+
+"Paranoia room"
+{
+	"map"		"paranoia_room"
+	"image"		""
+	"comment"	"The Paranoia Sphere's room."
+}

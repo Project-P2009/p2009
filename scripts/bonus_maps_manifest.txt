@@ -1,0 +1,7 @@
+bonus_maps_manifest
+{
+	"dir"		"scripts/bonus_devtest"
+	"dir"		"scripts/bonus_extras"
+
+	"search"	"maps"	[$WIN32]
+}

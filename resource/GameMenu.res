@@ -7,71 +7,61 @@
 		"InGameOrder" "10"
 		"OnlyInGame" "1"
 	}
-	"5"	
+	"2"
 	{
 		"label" "#GameUI_GameMenu_NewGame"
 		"command" "OpenNewGameDialog"
-		"InGameOrder" "20"
+		"InGameOrder" "40"
 		"notmulti" "1"
 	}
-	"6"
+	"3"	[$WIN32]
+	{
+		"label" "#GameUI_GameMenu_BonusMaps"
+		"command" "OpenBonusMapsDialog"
+		"InGameOrder" "50"
+		"notmulti" "1"
+	}
+	"4"
 	{
 		"label" "#GameUI_GameMenu_LoadGame"
 		"command" "OpenLoadGameDialog"
 		"InGameOrder" "30"
 		"notmulti" "1"
 	}
-	"7"
+	"5"
 	{
 		"label" "#GameUI_GameMenu_SaveGame"
 		"command" "OpenSaveGameDialog"
-		"InGameOrder" "40"
+		"InGameOrder" "20"
 		"notmulti" "1"
 		"OnlyInGame" "1"
 	}
-	"7_5"
+	"6"
 	{
-		"label" "#GameUI_GameMenu_ActivateVR"
-		"command" "engine vr_activate"
-		"InGameOrder" "50"
-		"OnlyWhenVREnabled" "1"
-		"OnlyWhenVRInactive" "1"
-	}
-	"7_6"
-	{
-		"label" "#GameUI_GameMenu_DeactivateVR"
-		"command" "engine vr_deactivate"
+		"label"	"#GameUI_LoadCommentary"
+		"command" "OpenLoadSingleplayerCommentaryDialog"
 		"InGameOrder" "60"
-		"OnlyWhenVREnabled" "1"
-		"OnlyWhenVRActive" "1"
 	}
-	"8"
+	"7"
 	{
 		"label" "#GameUI_GameMenu_Achievements"
 		"command" "OpenAchievementsDialog"
 		"InGameOrder" "70"
 	}
-	"9"
+	"8"
 	{
 		"label" "#GameUI_Controller"
 		"command" "OpenControllerDialog"
 		"InGameOrder" "80"
 		"ConsoleOnly" "1"
 	}
-	"10"
+	"9"
 	{
 		"label" "#GameUI_GameMenu_Options"
 		"command" "OpenOptionsDialog"
 		"InGameOrder" "90"
 	}
-	"10_1"
-	{
-		"label" "QUIT TO MENU"
-		"command" "disconnect"
-		"InGameOrder" "95"
-		"OnlyInGame" "1"
-	}
-	"11"
+	"10"
 	{
 		"label" "#GameUI_GameMenu_Quit"
 		"command" "Quit"
