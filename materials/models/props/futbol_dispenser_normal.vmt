@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "models/props/futbol_dispenser_normal"
+	"$translucent" 1
+}
