@@ -6,6 +6,54 @@
 	"wave"	"*vo/glados/prehub04.wav"
 }
 
+"glados.PreHub06"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub06.wav"
+}
+
+"glados.PreHub08"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub08.wav"
+}
+
+"glados.PreHub09"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub09.wav"
+}
+
+"glados.PreHub10"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub10.wav"
+}
+
+"glados.PreHub11"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub11.wav"
+}
+
+"glados.PreHub12"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub12.wav"
+}
+
 "glados.PreHub14"
 {
 	"channel"	"CHAN_VOICE"
@@ -28,6 +76,38 @@
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
 	"wave"	"vo/glados/prehub16.wav"
+}
+
+"glados.PreHub17"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub17.wav"
+}
+
+"glados.PreHub18"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub18.wav"
+}
+
+"glados.PreHub19"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub19.wav"
+}
+
+"glados.PreHub20"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub20.wav"
 }
 
 "glados.PreHub24"
@@ -108,6 +188,30 @@
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
 	"wave"	"vo/glados/prehub36.wav"
+}
+
+"glados.PreHub42"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub42.wav"
+}
+
+"glados.PreHub43"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub43.wav"
+}
+
+"glados.PreHub44"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub44.wav"
 }
 
 "glados.PreHub47"
