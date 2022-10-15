@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8862"
-	"mapversion" "127"
+	"mapversion" "128"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -90,7 +90,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "127"
+	"mapversion" "128"
 	"classname" "worldspawn"
 	"chaptertitlenomessage" "1"
 	"detailmaterial" "detail/detailsprites"
@@ -26305,7 +26305,7 @@ entity
 				"v" "447 -1023 -384"
 				"v" "447 -1023 256"
 			}
-			"material" "METAL/METALGRATE018"
+			"material" "METAL/BACKSTAGE_GRATE_001A"
 			"uaxis" "[1 0 0 0] 0.25"
 			"vaxis" "[0 0 -1 0] 0.25"
 			"rotation" "0"
@@ -26323,7 +26323,7 @@ entity
 				"v" "448 -1024 256"
 				"v" "448 -1024 -384"
 			}
-			"material" "METAL/METALGRATE018"
+			"material" "METAL/BACKSTAGE_GRATE_001A"
 			"uaxis" "[1 0 0 0] 0.25"
 			"vaxis" "[0 0 -1 0] 0.25"
 			"rotation" "0"
@@ -26387,7 +26387,7 @@ entity
 				"v" "447 -640 -384"
 				"v" "447 -640 256"
 			}
-			"material" "METAL/METALGRATE018"
+			"material" "METAL/BACKSTAGE_GRATE_001A"
 			"uaxis" "[0 1 0 0] 0.25"
 			"vaxis" "[0 0 -1 0] 0.25"
 			"rotation" "0"
@@ -26405,7 +26405,7 @@ entity
 				"v" "448 -640 256"
 				"v" "448 -640 -384"
 			}
-			"material" "METAL/METALGRATE018"
+			"material" "METAL/BACKSTAGE_GRATE_001A"
 			"uaxis" "[0 1 0 0] 0.25"
 			"vaxis" "[0 0 -1 0] 0.25"
 			"rotation" "0"
@@ -35459,7 +35459,7 @@ entity
 				"v" "640 -384 -127"
 				"v" "256 -384 -127"
 			}
-			"material" "METAL/METALGRATE018"
+			"material" "METAL/BACKSTAGE_GRATE_001A"
 			"uaxis" "[1 0 -0 0] 0.25"
 			"vaxis" "[0 -1 0 0] 0.25"
 			"rotation" "0"
