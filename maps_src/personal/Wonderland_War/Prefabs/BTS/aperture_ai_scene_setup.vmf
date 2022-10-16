@@ -1,0 +1,105 @@
+versioninfo
+{
+	"editorversion" "400"
+	"editorbuild" "6157"
+	"mapversion" "6"
+	"formatversion" "100"
+	"prefab" "0"
+}
+visgroups
+{
+}
+viewsettings
+{
+	"bSnapToGrid" "1"
+	"bShowGrid" "1"
+	"bShowLogicalGrid" "0"
+	"nGridSpacing" "8"
+	"bShow3DGrid" "0"
+}
+world
+{
+	"id" "1"
+	"mapversion" "6"
+	"classname" "worldspawn"
+	"detailmaterial" "detail/detailsprites"
+	"detailvbsp" "detail.vbsp"
+	"maxpropscreenwidth" "-1"
+	"skyname" "sky_day01_01"
+}
+entity
+{
+	"id" "2"
+	"classname" "logic_choreographed_scene"
+	"busyactor" "1"
+	"SceneFile" "scenes/escape/ai_escape_speaker06.vcd"
+	"targetname" "vo_glados_&i"
+	connections
+	{
+		"OnCompletion" "glados_microphone_speaker&i,Disable,,0,-1"
+		"OnCanceled" "glados_microphone_speaker&i,Disable,,0,-1"
+		"OnCompletion" "glados_microphone_resetdsp,Disable,,1,-1"
+		"OnCompletion" "glados_microphone_resetdsp,Enable,,0.5,-1"
+		"OnCanceled" "glados_microphone_resetdsp,Disable,,1,-1"
+		"OnCanceled" "glados_microphone_resetdsp,Enable,,0.5,-1"
+	}
+	"origin" "0 16 8"
+	editor
+	{
+		"color" "0 0 255"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "4"
+	"classname" "env_microphone"
+	"MaxRange" "240"
+	"Sensitivity" "1"
+	"spawnflags" "64"
+	"speaker_dsp_preset" "57"
+	"SpeakerName" "glados_speaker_&i"
+	"StartDisabled" "1"
+	"targetname" "glados_microphone_speaker&i"
+	"origin" "0 -16 8"
+	editor
+	{
+		"color" "0 0 255"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "7"
+	"classname" "logic_relay"
+	"spawnflags" "0"
+	"StartDisabled" "0"
+	"targetname" "relay_vo_glados_&i"
+	connections
+	{
+		"OnTrigger" "vo_glados_&i,Start,,0.01,-1"
+		"OnTrigger" "glados_microphone_speaker&i,Enable,,0,-1"
+	}
+	"origin" "0 0 24"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 3000]"
+	}
+}
+cameras
+{
+	"activecamera" "-1"
+}
+cordon
+{
+	"mins" "(-1024 -1024 -1024)"
+	"maxs" "(1024 1024 1024)"
+	"active" "0"
+}
