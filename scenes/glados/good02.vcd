@@ -5,7 +5,7 @@ actor "!target1"
   {
     event speak "glados.Good02"
     {
-      time -0.006667 6.959319
+      time -0.006667 0.492562
       param "glados.Good02"
       fixedlength
       cctype "cc_master"
