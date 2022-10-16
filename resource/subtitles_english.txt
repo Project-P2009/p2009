@@ -1,0 +1,72 @@
+"lang"
+{
+	"Language" "english"
+	"Tokens"
+	{	
+		// == GLaDOS - Prehub & OOB Escape ==
+		"glados.Good02"		"<clr:219,112,147><I>Good!"
+		"glados.PreHub04"	"<clr:219,112,147><I>Commence standing by in three. Two. One."
+		"glados.PreHub06"	"<clr:219,112,147><I>[Sinister Laughter] Hello and, again, welcome to the Aperture Science computer-aided enrichment center."
+		"glados.PreHub08"	"<clr:219,112,147><I>We are currently experiencing technical difficulties due to circumstances of potentially apocalyptic significance beyond our control."
+		"glados.PreHub09"	"<clr:219,112,147><I>However, thanks to Emergency Testing Protocols, testing will continue. *I* will provide instructional and motivational support, so that science can still be done, even in the event of environmental, social, economic, or structural collapse."
+		"glados.PreHub10"	"<clr:219,112,147><I>The portal will open and emergency testing will begin in three. Two. One."
+		"glados.PreHub11"	"<clr:219,112,147><I>Cube- and button-based testing remains an important tool for science, even in a dire emergency."
+		"glados.PreHub12"	"<clr:219,112,147><I>If cube- and button-based testing caused this emergency, don't worry. The odds of this happening twice are very slim."
+		"glados.PreHub14"	"<clr:219,112,147><I>You performed this test better than anyone on record. This is a pre-recorded message."
+		"glados.PreHub15"	"<clr:219,112,147><I>Due to events beyond our control, some testing environments may contain flood damage or ongoing tribal warfare resulting from the collapse of civilization."
+		"glados.PreHub16"	"<clr:219,112,147><I>If groups of hunter-gatherers appear to have made this - or any - test chamber their home, DO NOT AGITATE THEM. Test through them."
+		"glados.PreHub17"	"<clr:219,112,147><I>If you are a non-employee who has discovered this facility amid the ruins of civilization, remember: Testing is the future, and the future starts with you."
+		"glados.PreHub18"	"<clr:219,112,147><I>Good work, future-starter! That said, if you are old, simpleminded or cripplingly irradiated in such a way that the future should not start with you, please return to your primitive post-apocalyptic tribe and send back someone better-qualified for testing."
+		"glados.PreHub19"	"<clr:219,112,147><I>Because of the technical difficulties we are currently experiencing, your test environment is unsupervised."
+		"glados.PreHub20"	"<clr:219,112,147><I>Before re-entering a relaxation vault at the conclusion of testing, please take a moment to write down the results of your test. An Aperture Science Reintegration Associate will revive you for an interview when society has been rebuilt."
+		"glados.PreHub24"	"<clr:219,112,147><I>In the event that the Enrichment Center is currently being bombarded with fireballs, meteorites, or other objects from space, please avoid unsheltered testing areas wherever a lack of shelter from space-debris DOES NOT appear to be a deliberate part of the test."
+		"glados.PreHub26"	"<clr:219,112,147><I>You have just passed through an Aperture Science Material Emancipation Grill, which erases most Aperture Science equipment that touches it."
+		"glados.PreHub27"	"<clr:219,112,147><I>If you feel liquid running down your neck, relax, lie on your back, and apply immediate pressure to your temples."
+		"glados.PreHub28"	"<clr:219,112,147><I>You are simply experiencing a rare reaction, in which the Material Emancipation Grill may have erased the ear tubes inside your head."
+		"glados.PreHub29"	"<clr:219,112,147><I>Because this message is prerecorded, the Enrichment Center has no way of knowing if whatever government remains offers any sort of Cattle Tuberculosis Testing Credit for taxes."
+		"glados.PreHub30"	"<clr:219,112,147><I>In the event that it does, this next test involves exposure to cattle tuberculosis. Good luck!"
+		"glados.PreHub32"	"<clr:219,112,147><I>Very impressive! Because this message is prerecorded, any comments we may make about your success are speculation on our part. Please disregard any undeserved compliments."
+		"glados.PreHub34"	"<clr:219,112,147><I>This next test applies the principles of momentum to movement through portals. If the laws of physics no longer apply in the future, God help you."
+		"glados.PreHub35"	"<clr:219,112,147><I>Congratulations! This pre-recorded congratulations assumes you have mastered the principles of portal momentum."
+		"glados.PreHub36"	"<clr:219,112,147><I>If you have, in fact, not, you are encouraged to take a moment to reflect on your failure before proceeding into the next chamber."
+		"glados.PreHub37"	"<clr:219,112,147><I>Pre-recorded observation: You have left the testing environment."
+		"glados.PreHub38"	"<clr:219,112,147><I>Leaving the testing environment may be interpreted as an indication that you think you no longer require testing and, in fact, know everything."
+		"glados.PreHub39"	"<clr:219,112,147><I>It could even be seen as arrogance on your part."
+		"glados.PreHub40"	"<clr:219,112,147><I>Stop now and take a moment to think about how your actions could be perceived by others before returning to the test chamber."
+		"glados.PreHub42"	"<clr:219,112,147><I>This next test is very dangerous. To help you remain tranquil in the face of almost certain death, smooth jazz will be deployed in three. Two. One. <SMOOTH JAZZ>"
+		"glados.PreHub43"	"<clr:219,112,147><I>At the time of this recording, Federal disclosure policies require us to inform you that this next test is probably lethal and to redirect you to a safer test environment."
+		"glados.PreHub44"	"<clr:219,112,147><I>We will attempt to comply with these now non-existent agencies by playing some more smooth jazz. <SMOOTH JAZZ>"
+		"glados.PreHub45"	"<clr:219,112,147><I>If the Earth is currently governed by a manner of animal-king, sentient cloud or other governing body that either refuses to or is incapable of listening to reason..."
+		"glados.PreHub46"	"<clr:219,112,147><I>The Enrichment Center will compensate you for any retribution you may suffer as a result of performing this next test."
+		"glados.PreHub47"	"<clr:219,112,147><I>In order to ensure that sufficient power remains for core testing protocols, all safety devices have been disabled."
+		"glados.PreHub48"	"<clr:219,112,147><I>The Enrichment Center respects your right to have questions or concerns about this policy."
+		"glados.PreHub49"	"<clr:219,112,147><I>Well done! The Enrichment Center reminds you that although circumstances may appear bleak, you are not alone."
+		"glados.PreHub50"	"<clr:219,112,147><I>Please note that this is NOT a guarantee, as you may, in fact, be the last man or woman on Earth."
+		"glados.PreHub55"	"<clr:219,112,147><I>Excellent. The Enrichment Center reminds you that bold, persistent experimentation is the hallmark of good science."
+		"glados.PreHub56"	"<clr:219,112,147><I>Well done. In the event that oxygen is no longer available in the Enrichment Center, an auxiliary air supply will be provided to you by an Aperture Science Test Associate, if one exists."
+		
+		// == GLaDOS - Hub ==
+		"glados.HubStage01a01"	"<clr:219,112,147><I>You have breached the central core of the Aperture Science Genetic Lifeform and Disk Operating System."
+		"glados.HubStage01a02"	"<clr:219,112,147><I>Pre-Apocalypse, this would have been an act of criminal trespass and an opportunity for you to go to prison,"
+		"glados.HubStage01a03"	"<clr:219,112,147><I>As it is, however, this is a rare opportunity for you to become an honorary Aperture Scientist."
+		"glados.HubStage01a04"	"<clr:219,112,147><I>Do you see a power object? The Enrichment Center invites you to pick up the power object and plug it in."
+		"glados.HubStage01a05"	"<clr:219,112,147><I>Something will happen. Something wonderful."
+		"glados.BOOTUP_SEQUENCE01"	"<clr:219,112,147><I>Thank you for reactivating your Enrichment Center Test Supervisor. Aperture Science is grateful for your help."
+		"glados.BOOTUP_SEQUENCE02"	"<clr:219,112,147><I>Running environment scan."
+		"glados.BOOTUP_SEQUENCE03"	"<clr:219,112,147><I>Available test subjects: [BING] one."
+		"glados.BOOTUP_SEQUENCE04"	"<clr:219,112,147><I>Uploading personality program."
+		"glados.BOOTUP_SEQUENCE05"	"<clr:219,112,147><I>Warning: Personality program is eighty-nine percent corrupted."
+		"glados.BOOTUP_SEQUENCE06"	"<clr:219,112,147><I>Reactivation in three. Two. One."
+		"glados.BOOTUP_SEQUENCE07"	"<clr:219,112,147><I>Welcome to the Aperture Science Enrichment Center."
+		"glados.BOOTUP_SEQUENCE08"	"<clr:219,112,147><I>Let’s get to know each other."
+		"glados.BOOTUP_SEQUENCE09"	"<clr:219,112,147><I>How are you? I’M not crazy. This water cooler water is excellent. Mm!"
+		"glados.BOOTUP_SEQUENCE10"	"<clr:219,112,147><I>Well, enough small talk, let’s test."
+
+		// == GLaDOS - Laser Course ==
+		
+		// == GLaDOS - Catapult Course ==
+
+		// == GLaDOS - Slowfield Course ==
+		"glados.Slowfield01"	"<clr:219,112,147><I>You have just experienced an Aperture Science Self Esteem Field, which temporarily increases your reaction time."
+	}
+}
