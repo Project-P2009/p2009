@@ -1,0 +1,19 @@
+LightmappedGeneric
+{
+	$basetexture "poo_room/poo1"
+	$bumpmap "poo_room/poo1_bump"
+	$surfaceprop Wet
+
+	$envmap "env_cubemap"
+	$envmaptint "[0.97 0.97 0.97]"
+	$envmapsaturation 0.97
+	$fresnelreflection 0.14
+	$envmaplightscale 0.08
+	$envmaplightscaleminmax "[0 1]"
+	$envmapanisotropy 1
+	$envmapanisotropyscale 0.04
+
+	$phong 1
+	$phongexponent 96
+	$phongamount "[1 1 1 1]"
+}
