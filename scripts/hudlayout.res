@@ -757,4 +757,16 @@
 		"bgcolor_override"	"0 0 0 0"
 		"PaintBackgroundType"	"0" // rounded corners
 	}
+	HudDevtag
+   	{
+      "fieldName" "HudDevtag"
+      "xpos" "r75"
+      "ypos" "0"
+      "wide" "139"
+      "tall" "34"
+      "visible" "0"
+      "enabled" "1"
+	  "bgcolor_override" "0 0 0 1"
+      "PaintBackgroundType"   "0"
+    }
 }
