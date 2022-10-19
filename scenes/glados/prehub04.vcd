@@ -18,6 +18,7 @@ scalesettings
 {
   "CChoreoView" "100"
   "SceneRampTool" "100"
+  "RampTool" "100"
 }
 fps 60
 snap off
