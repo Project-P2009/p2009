@@ -1,3 +1,35 @@
+"glados.PressDemo01"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/pressdemo/pressdemo01.wav"
+}
+
+"glados.PressDemo02"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/pressdemo/pressdemo02.wav"
+}
+
+"glados.PressDemo03"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/pressdemo/pressdemo03.wav"
+}
+
+"glados.PressDemo04"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/pressdemo/pressdemo04.wav"
+}
+
 "glados.Good02"
 {
 	"channel"	"CHAN_VOICE"
@@ -174,6 +206,14 @@
 	"wave"	"vo/glados/prehub32.wav"
 }
 
+"glados.PreHub33"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub32.wav"
+}
+
 "glados.PreHub34"
 {
 	"channel"	"CHAN_VOICE"
@@ -196,6 +236,38 @@
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
 	"wave"	"vo/glados/prehub36.wav"
+}
+
+"glados.PreHub37"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub37.wav"
+}
+
+"glados.PreHub38"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub38.wav"
+}
+
+"glados.PreHub39"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub39.wav"
+}
+
+"glados.PreHub40"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub40.wav"
 }
 
 "glados.PreHub42"
@@ -222,6 +294,14 @@
 	"wave"	"vo/glados/prehub44.wav"
 }
 
+"glados.PreHub45"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub45.wav"
+}
+
 "glados.PreHub47"
 {
 	"channel"	"CHAN_VOICE"
@@ -238,6 +318,22 @@
 	"wave"	"vo/glados/prehub48.wav"
 }
 
+"glados.PreHub49"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub49.wav"
+}
+
+"glados.PreHub50"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub55.wav"
+}
+
 "glados.PreHub55"
 {
 	"channel"	"CHAN_VOICE"
@@ -252,4 +348,132 @@
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
 	"wave"	"vo/glados/prehub56.wav"
+}
+
+"glados.HubStage01a01"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/HubStage01a01.wav"
+}
+
+"glados.HubStage01a02"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/HubStage01a02.wav"
+}
+
+"glados.HubStage01a03"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/HubStage01a03.wav"
+}
+
+"glados.HubStage01a04"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/HubStage01a04.wav"
+}
+
+"glados.HubStage01a05"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/HubStage01a05.wav"
+}
+
+"glados.BOOTUP_SEQUENCE01"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE01.wav"
+}
+
+"glados.BOOTUP_SEQUENCE02"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE02.wav"
+}
+
+"glados.BOOTUP_SEQUENCE03"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE03.wav"
+}
+
+"glados.BOOTUP_SEQUENCE04"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE04.wav"
+}
+
+"glados.BOOTUP_SEQUENCE05"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE05.wav"
+}
+
+"glados.BOOTUP_SEQUENCE06"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE06.wav"
+}
+
+"glados.BOOTUP_SEQUENCE07"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE07.wav"
+}
+
+"glados.BOOTUP_SEQUENCE08"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE08.wav"
+}
+
+"glados.BOOTUP_SEQUENCE09"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE09.wav"
+}
+
+"glados.BOOTUP_SEQUENCE10"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE10.wav"
+}
+
+"glados.Slowfield01"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/Slowfield01.wav"
 }

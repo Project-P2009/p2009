@@ -131,8 +131,7 @@ game_sounds_manifest
 	"precache_file"		"scripts/npc_sounds_glados_cores.txt"
 
 	// P2009 Stuff
-	"precache_file"		"scripts/npc_sounds_glados_prehub.txt"
-	"precache_file"		"scripts/npc_sounds_glados_pressdemo.txt"
+	"precache_file"		"scripts/npc_sounds_glados.txt"
 	
 	"precache_file"		"scripts/music.txt"
 }
