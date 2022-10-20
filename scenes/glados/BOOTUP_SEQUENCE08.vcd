@@ -3,10 +3,10 @@ actor "!target1"
 {
   channel "vo"
   {
-    event speak "glados.BOOTUP_SEQUENCE07"
+    event speak "glados.BOOTUP_SEQUENCE08"
     {
-      time 0.000000 12.068571
-      param "glados.BOOTUP_SEQUENCE07"
+      time 0.000000 2.542585
+      param "glados.BOOTUP_SEQUENCE08"
       fixedlength
       cctype "cc_master"
       cctoken ""

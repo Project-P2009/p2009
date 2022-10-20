@@ -3,10 +3,10 @@ actor "!target1"
 {
   channel "vo"
   {
-    event speak "glados.BOOTUP_SEQUENCE04"
+    event speak "glados.BOOTUP_SEQUENCE05"
     {
       time 0.000000 1.950476
-      param "glados.BOOTUP_SEQUENCE04"
+      param "glados.BOOTUP_SEQUENCE05"
       fixedlength
       cctype "cc_master"
       cctoken ""
@@ -16,9 +16,11 @@ actor "!target1"
 
 scalesettings
 {
-  "CChoreoView" "100"
-  "SceneRampTool" "100"
+  "GestureTool" "100"
+  "ExpressionTool" "100"
   "RampTool" "100"
+  "SceneRampTool" "100"
+  "CChoreoView" "100"
 }
 fps 60
 snap off

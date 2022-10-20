@@ -3,10 +3,10 @@ actor "!target1"
 {
   channel "vo"
   {
-    event speak "glados.PreHub50"
+    event speak "glados.HubStage01a03"
     {
-      time 0.000000 7.523265
-      param "glados.PreHub50"
+      time 0.000000 6.013968
+      param "glados.HubStage01a03"
       fixedlength
       cctype "cc_master"
       cctoken ""
