@@ -5,3 +5,27 @@
 	"soundlevel"	"SNDLVL_NONE"
 	"wave"	"*music/SelfEsteemBroken.wav"
 }
+
+"mus.triplelaser_l1"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*music/sp_a2_triple_laser_l1_01.wav"
+}
+
+"mus.triplelaser_l2"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*music/sp_a2_triple_laser_l2_01.wav"
+}
+
+"mus.triplelaser_l3"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*music/sp_a2_triple_laser_l3_01.wav"
+}
