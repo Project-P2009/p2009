@@ -414,28 +414,12 @@
 	"wave"	"*vo/glados/BOOTUP_SEQUENCE03.wav"
 }
 
-"glados.BOOTUP_SEQUENCE04"
+"glados.BOOTUP_SEQUENCE04-06"
 {
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"*vo/glados/BOOTUP_SEQUENCE04.wav"
-}
-
-"glados.BOOTUP_SEQUENCE05"
-{
-	"channel"	"CHAN_VOICE"
-	"volume"	"1.0"
-	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"*vo/glados/BOOTUP_SEQUENCE05.wav"
-}
-
-"glados.BOOTUP_SEQUENCE06"
-{
-	"channel"	"CHAN_VOICE"
-	"volume"	"1.0"
-	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"*vo/glados/BOOTUP_SEQUENCE06.wav"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE04-06.wav"
 }
 
 "glados.BOOTUP_SEQUENCE07"

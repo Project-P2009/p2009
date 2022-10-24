@@ -5,22 +5,22 @@ actor "!target1"
   {
     event speak "glados.PreHub11"
     {
-      time -0.006667 5.995691
+      time 0.000000 6.002358
       param "glados.PreHub11"
       fixedlength
       cctype "cc_master"
-      cctoken ""
+      cctoken "glados.PreHub11"
     }
   }
 }
 
 scalesettings
 {
-  "CChoreoView" "100"
+  "CChoreoView" "24"
   "SceneRampTool" "100"
-  "RampTool" "100"
   "ExpressionTool" "100"
   "GestureTool" "100"
+  "RampTool" "100"
 }
 fps 60
 snap off

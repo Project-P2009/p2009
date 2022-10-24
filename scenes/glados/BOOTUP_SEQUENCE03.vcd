@@ -5,7 +5,7 @@ actor "!target1"
   {
     event speak "glados.BOOTUP_SEQUENCE03"
     {
-      time 0.000000 12.068571
+      time 0.000000 2.542585
       param "glados.BOOTUP_SEQUENCE03"
       fixedlength
       cctype "cc_master"
