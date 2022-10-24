@@ -67,3 +67,10 @@
 	"image"		""
 	"comment"	"The Paranoia Sphere's room."
 }
+
+"Music Test 01"
+{
+	"map"		"devtest_dynamic_music_01"
+	"image"		""
+	"comment"	"Triple Laser music."
+}
