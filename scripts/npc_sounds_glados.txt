@@ -211,7 +211,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub32.wav"
+	"wave"	"vo/glados/prehub33.wav"
 }
 
 "glados.PreHub34"
