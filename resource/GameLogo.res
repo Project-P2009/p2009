@@ -14,7 +14,7 @@ Resource/GameLogo.res
 		visible		1
 		enabled		1
 		offsetX		0
-		offsetY		30
+		offsetY		20
 	}
 
 	Logo

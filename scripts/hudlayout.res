@@ -757,4 +757,28 @@
 		"bgcolor_override"	"0 0 0 0"
 		"PaintBackgroundType"	"0" // rounded corners
 	}
+	HudDevtag
+   	{
+      "fieldName" "HudDevtag"
+      "xpos" "r75"
+      "ypos" "0"
+      "wide" "139"
+      "tall" "500" // scary
+      "visible" "0"
+      "enabled" "1"
+	  "bgcolor_override" "0 0 0 1"
+      "PaintBackgroundType"   "0"
+    }
+	HudMaptag
+   	{
+      "fieldName" "HudMaptag"
+      "xpos" "4"
+      "ypos" "0"
+      "wide" "139"
+      "tall" "500" // scary
+      "visible" "0"
+      "enabled" "1"
+	  "bgcolor_override" "0 0 0 1"
+      "PaintBackgroundType"   "0"
+    }
 }

@@ -1,0 +1,525 @@
+"portal_testchmb.fixed_portal"
+{
+	"dsp"	"1"
+	"dsp_spatial"	"0"
+	"dsp_volume"	"1"
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"1"
+		"pitch"	"100"
+		"position"	"0"
+		"soundlevel"	"SNDLVL_70dB"
+		"wave"	"ambient\levels\citadel\field_loop1.wav"
+	}
+	"playrandom"
+	{
+		"time"	"1,3"
+		"volume"	"0.600000023841858,1"
+		"pitch"	"130,200"
+		"position"	"random"
+		"soundlevel"	"SNDLVL_55dB"
+		"rndwave"
+		{
+			"wave"	"ambient\atmosphere\hole_hit3.wav"
+			"wave"	"ambient\atmosphere\hole_hit4.wav"
+		}
+	}
+}
+
+
+"portal_testchmb.tight_space"
+{
+	"dsp"	"1"
+	"dsp_spatial"	"0"
+	"dsp_volume"	"1"
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.699999988079071"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\atmosphere\drone4lp.wav"
+	}
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.300000011920929"
+		"pitch"	"90"
+		"attenuation"	"0"
+		"wave"	"ambient\atmosphere\indoor1.wav"
+	}
+}
+
+
+"portal_testchmb.elevator_shaft"
+{
+	"dsp"	"1"
+	"dsp_spatial"	"0"
+	"dsp_volume"	"1"
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.600000023841858"
+		"pitch"	"95"
+		"attenuation"	"0"
+		"wave"	"ambient\atmosphere\elev_shaft1.wav"
+	}
+	"playrandom"
+	{
+		"time"	"0,1"
+		"volume"	"0.600000023841858,0.800000011920929"
+		"pitch"	"80,90"
+		"position"	"random"
+		"soundlevel"	"SNDLVL_70dB"
+		"rndwave"
+		{
+			"wave"	"ambient\atmosphere\cave_hit1.wav"
+			"wave"	"ambient\atmosphere\cave_hit2.wav"
+		}
+	}
+}
+
+
+"portal_testchmb.get_the_box"
+{
+	"dsp"	"1"
+	"dsp_spatial"	"0"
+	"dsp_volume"	"1"
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.699999988079071"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\levels\citadel\citadel_drone_loop4.wav"
+	}
+	"playrandom"
+	{
+		"time"	"1,3"
+		"volume"	"0.5,0.800000011920929"
+		"pitch"	"60,80"
+		"position"	"random"
+		"soundlevel"	"SNDLVL_55dB"
+		"rndwave"
+		{
+			"wave"	"ambient\atmosphere\cave_hit3.wav"
+			"wave"	"ambient\atmosphere\hole_hit1.wav"
+			"wave"	"ambient\atmosphere\hole_hit2.wav"
+			"wave"	"ambient\atmosphere\hole_hit3.wav"
+		}
+	}
+}
+
+
+"portal_testchmb.explore_space"
+{
+	"dsp"	"1"
+	"dsp_spatial"	"0"
+	"dsp_volume"	"1"
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.699999988079071"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\atmosphere\ambience_base.wav"
+	}
+	"playrandom"
+	{
+		"time"	"1,5"
+		"volume"	"0.400000005960464,0.699999988079071"
+		"pitch"	"90,120"
+		"position"	"random"
+		"soundlevel"	"SNDLVL_50dB"
+		"rndwave"
+		{
+			"wave"	"ambient\levels\canals\headcrab_canister_ambient1.wav"
+			"wave"	"ambient\levels\canals\headcrab_canister_ambient2.wav"
+			"wave"	"ambient\levels\canals\headcrab_canister_ambient3.wav"
+			"wave"	"ambient\levels\canals\headcrab_canister_ambient4.wav"
+		}
+	}
+}
+
+
+"portal_testchmb.cross_the_gap"
+{
+	"dsp"	"1"
+	"dsp_spatial"	"0"
+	"dsp_volume"	"1"
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.800000011920929"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\atmosphere\ambience5.wav"
+	}
+	"playrandom"
+	{
+		"time"	"4,6"
+		"volume"	"0.699999988079071,1"
+		"pitch"	"90,120"
+		"position"	"random"
+		"soundlevel"	"SNDLVL_60dB"
+		"rndwave"
+		{
+			"wave"	"ambient\atmosphere\city_truckpass1.wav"
+			"wave"	"ambient\atmosphere\hole_hit5.wav"
+		}
+	}
+	"playrandom"
+	{
+		"time"	"7,15"
+		"volume"	"0.5,0.699999988079071"
+		"pitch"	"70,80"
+		"position"	"0"
+		"soundlevel"	"SNDLVL_75dB"
+		"rndwave"
+		{
+			"wave"	"ambient\levels\canals\windchime5.wav"
+		}
+	}
+}
+
+
+"portal_testchmb.energy_ball"
+{
+	"dsp"	"1"
+	"dsp_spatial"	"0"
+	"dsp_volume"	"1"
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.699999988079071"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\levels\citadel\citadel_drone_loop3.wav"
+	}
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.5"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\atmosphere\quiet_cellblock_amb.wav"
+	}
+}
+
+
+"portal_testchmb.goo_pit"
+{
+	"dsp"	"1"
+	"dsp_spatial"	"0"
+	"dsp_volume"	"1"
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.649999976158142"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\atmosphere\ambience6.wav"
+	}
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.25"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\levels\canals\toxic_slime_loop1.wav"
+	}
+	"playrandom"
+	{
+		"time"	"1,4"
+		"volume"	"0.400000005960464,0.600000023841858"
+		"pitch"	"90,110"
+		"position"	"random"
+		"soundlevel"	"SNDLVL_55dB"
+		"rndwave"
+		{
+			"wave"	"ambient\levels\canals\toxic_slime_gurgle2.wav"
+			"wave"	"ambient\levels\canals\toxic_slime_gurgle3.wav"
+			"wave"	"ambient\levels\canals\toxic_slime_gurgle4.wav"
+			"wave"	"ambient\levels\canals\toxic_slime_gurgle5.wav"
+			"wave"	"ambient\levels\canals\toxic_slime_gurgle7.wav"
+			"wave"	"ambient\levels\canals\toxic_slime_gurgle8.wav"
+		}
+	}
+}
+
+
+"portal_testchmb.cleanser"
+{
+	"dsp"	"1"
+	"dsp_spatial"	"0"
+	"dsp_volume"	"1"
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.7"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\levels\citadel\field_loop1.wav"
+	}
+	"playrandom"
+	{
+		"time"	"3,6"
+		"volume"	"0.400000005960464,0.699999988079071"
+		"pitch"	"60,75"
+		"position"	"random"
+		"soundlevel"	"SNDLVL_55dB"
+		"rndwave"
+		{
+			"wave"	"ambient\atmosphere\hole_hit1.wav"
+			"wave"	"ambient\atmosphere\hole_hit2.wav"
+		}
+	}
+}
+
+
+"portal_testchmb.fling"
+{
+	"dsp"	"1"
+	"dsp_spatial"	"0"
+	"dsp_volume"	"1"
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.899999976158142"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\atmosphere\tone_alley.wav"
+	}
+	"playrandom"
+	{
+		"time"	"3,7"
+		"volume"	"0.25,0.349999994039536"
+		"pitch"	"90,110"
+		"position"	"random"
+		"soundlevel"	"SNDLVL_55dB"
+		"rndwave"
+		{
+			"wave"	"ambient\levels\streetwar\city_chant1.wav"
+		}
+	}
+}
+
+
+"portal_testchmb.turret_danger"
+{
+	"dsp"	"1"
+	"dsp_spatial"	"0"
+	"dsp_volume"	"1"
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.5"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\atmosphere\drone1lp.wav"
+	}
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.699999988079071"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\levels\citadel\citadel_drone_loop5.wav"
+	}
+	"playrandom"
+	{
+		"time"	"5,10"
+		"volume"	"0.5,0.699999988079071"
+		"pitch"	"90,110"
+		"position"	"random"
+		"soundlevel"	"SNDLVL_45dB"
+		"rndwave"
+		{
+			"wave"	"ambient\levels\citadel\citadel_flyer1.wav"
+		}
+	}
+}
+
+
+"portal_testchmb.use_your_box"
+{
+	"dsp"	"1"
+	"dsp_spatial"	"0"
+	"dsp_volume"	"1"
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.800000011920929"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\atmosphere\corridor2.wav"
+	}
+	"playrandom"
+	{
+		"time"	"3,7"
+		"volume"	"0.300000011920929,0.5"
+		"pitch"	"70,90"
+		"position"	"0"
+		"soundlevel"	"SNDLVL_60dB"
+		"rndwave"
+		{
+			"wave"	"ambient\levels\canals\headcrab_canister_ambient1.wav"
+			"wave"	"ambient\levels\canals\headcrab_canister_ambient2.wav"
+			"wave"	"ambient\levels\canals\headcrab_canister_ambient3.wav"
+			"wave"	"ambient\levels\canals\headcrab_canister_ambient4.wav"
+		}
+	}
+}
+
+
+"portal_testchmb.track_train"
+{
+	"dsp"	"1"
+	"dsp_spatial"	"0"
+	"dsp_volume"	"1"
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.6"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\atmosphere\corridor.wav"
+	}
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.600000023841858"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\atmosphere\tone_quiet.wav"
+	}
+}
+
+
+"portal_testchmb.fire_pit"
+{
+	"dsp"	"1"
+	"dsp_spatial"	"0"
+	"dsp_volume"	"1"
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.2"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\fire\fire_big_loop1.wav"
+	}
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.200000002980232"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\fire\firebig.wav"
+	}
+}
+
+"p2009_testchmb.vegetation"
+{
+	"dsp"	"1"
+	"dsp_spatial"	"0"
+	"dsp_volume"	"1"
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.5"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\wind\wasteland_wind.wav"
+	}
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.100000001490116"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\levels\citadel\citadel_drone_loop2.wav"
+	}
+}
+
+"p2009_testchmb.infestation"
+{
+	"dsp"	"1"
+	"dsp_spatial"	"0"
+	"dsp_volume"	"1"
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.5"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\wind\wasteland_wind.wav"
+	}
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.100000001490116"
+		"pitch"	"100"
+		"attenuation"	"0"
+		"wave"	"ambient\levels\citadel\citadel_drone_loop2.wav"
+	}
+	"playrandom"
+	{
+		"time"	"11,17"
+		"volume"	"0.1"
+		"pitch"	"100"
+		"rndwave"
+		{
+			"wave"	"npc\crow\alert1.wav"
+		}
+	}
+	"playrandom"
+	{
+		"time"	"2,6"
+		"volume"	"0.1,0.2"
+		"pitch"	"100"
+		"rndwave"
+		{
+			"wave"	"ambient\creatures\rats1.wav"
+			"wave"	"ambient\creatures\rats2.wav"
+			"wave"	"ambient\creatures\rats3.wav"
+			"wave"	"ambient\creatures\rats4.wav"
+		}
+	}
+}
+
+"p2009_testchmb.moist_space"
+{
+	"dsp"	"0"
+	"dsp_spatial"	"0"
+	"dsp_volume"	"1"
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.1"
+		"pitch"	"90"
+		"wave"	"ambient\atmosphere\sewer_air1.wav"
+	}
+	"playlooping"
+	{
+		"time"	"1"
+		"volume"	"0.1"
+		"pitch"	"90"
+		"attenuation"	"0"
+		"wave"	"ambient\atmosphere\indoor1.wav"
+	}
+	"playrandom"
+	{
+		"time"	"2,3"
+		"volume"	"0.1,1"
+		"pitch"	"100"
+		"rndwave"
+		{
+			"wave"	"ambient\water\distant_drip1.wav"
+			"wave"	"ambient\water\distant_drip2.wav"
+			"wave"	"ambient\water\distant_drip3.wav"
+			"wave"	"ambient\water\distant_drip4.wav"
+		}
+	}
+}

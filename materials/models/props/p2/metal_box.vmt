@@ -1,9 +1,9 @@
 SDK_VertexLitGeneric
 {
-$baseTexture "models\props/Metal_box"
-$bumpmap "models\props\Metal_box_normal"
+$baseTexture "models\props\p2\metal_box"
+$bumpmap "models\props\p2\metal_box_normal"
 $phong 1
-$phongexponenttexture "models\props\Metal_box_exponent"
+$phongexponenttexture "models\props\p2\metal_box_exponent"
 
 $phongboost 1
 

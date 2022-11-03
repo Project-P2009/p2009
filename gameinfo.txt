@@ -3,7 +3,7 @@
 
 gameinfo
 {
-	game	"Portal 2: Project 2009"
+	game	"Portal: Project 2009 [DEV]"
 	title	""
 	title2	""
 	nodifficulty	"1"

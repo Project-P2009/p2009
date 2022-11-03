@@ -1,81 +1,75 @@
-"GameMenu"
+// Made with XBLAH's Modding tool.
+// Download it at https://github.com/jean-knapp/windows-source-modding-tool/releases
+
+"gamemenu"
 {
+	"0"
+	{
+		"label"	"New Game"
+		"command"	"OpenNewGameDialog"
+		"ingameorder"	"0"
+	}
 	"1"
 	{
-		"label" "#GameUI_GameMenu_ResumeGame"
-		"command" "ResumeGame"
-		"InGameOrder" "10"
-		"OnlyInGame" "1"
+		"label"	"Load Game"
+		"command"	"OpenLoadGameDialog"
+		"ingameorder"	"1"
 	}
-	"5"	
+	"2"
 	{
-		"label" "#GameUI_GameMenu_NewGame"
-		"command" "OpenNewGameDialog"
-		"InGameOrder" "20"
-		"notmulti" "1"
+		"label"	"Save Game"
+		"command"	"OpenSaveGameDialog"
+		"ingameorder"	"2"
+		"onlyingame"	"1"
+	}
+	"3"
+	{
+		"label"	"[DEV] PRESS HERE FOR A SURPRISE"
+		"command"	"engine npc_create npc_antlionguard;"
+		"ingameorder"	"3"
+		"onlyingame"	"1"
+	}
+	"4"
+	{
+		"label"	"[DEV] SCREENSHOT ACCURATE"
+		"command"	"engine mat_setvideomode 1152 864 1;default_fov 75;fov_desired 75;mat_antialias 2;"
+		"ingameorder"	"4"
+		"nomulti"	"1"
+	}
+	"5"
+	{
+		"label"	"[DEV] 1600x900 WINDOWED"
+		"command"	"engine mat_setvideomode 1600 900 1"
+		"ingameorder"	"5"
 	}
 	"6"
 	{
-		"label" "#GameUI_GameMenu_LoadGame"
-		"command" "OpenLoadGameDialog"
-		"InGameOrder" "30"
-		"notmulti" "1"
+		"label"	"[DEV] DEVELOPER CONSOLE"
+		"command"	"engine toggleconsole"
+		"ingameorder"	"6"
 	}
 	"7"
 	{
-		"label" "#GameUI_GameMenu_SaveGame"
-		"command" "OpenSaveGameDialog"
-		"InGameOrder" "40"
-		"notmulti" "1"
-		"OnlyInGame" "1"
-	}
-	"7_5"
-	{
-		"label" "#GameUI_GameMenu_ActivateVR"
-		"command" "engine vr_activate"
-		"InGameOrder" "50"
-		"OnlyWhenVREnabled" "1"
-		"OnlyWhenVRInactive" "1"
-	}
-	"7_6"
-	{
-		"label" "#GameUI_GameMenu_DeactivateVR"
-		"command" "engine vr_deactivate"
-		"InGameOrder" "60"
-		"OnlyWhenVREnabled" "1"
-		"OnlyWhenVRActive" "1"
+		"label"	"Bonus Maps!!!"
+		"command"	"OpenBonusMapsDialog"
+		"ingameorder"	"7"
 	}
 	"8"
 	{
-		"label" "#GameUI_GameMenu_Achievements"
-		"command" "OpenAchievementsDialog"
-		"InGameOrder" "70"
+		"label"	"New Game (Dev Commentary)"
+		"command"	"OpenLoadSingleplayerCommentaryDialog"
+		"ingameorder"	"8"
 	}
 	"9"
 	{
-		"label" "#GameUI_Controller"
-		"command" "OpenControllerDialog"
-		"InGameOrder" "80"
-		"ConsoleOnly" "1"
+		"label"	"Options"
+		"command"	"OpenOptionsDialog"
+		"ingameorder"	"9"
 	}
 	"10"
 	{
-		"label" "#GameUI_GameMenu_Options"
-		"command" "OpenOptionsDialog"
-		"InGameOrder" "90"
-	}
-	"10_1"
-	{
-		"label" "QUIT TO MENU"
-		"command" "disconnect"
-		"InGameOrder" "95"
-		"OnlyInGame" "1"
-	}
-	"11"
-	{
-		"label" "#GameUI_GameMenu_Quit"
-		"command" "Quit"
-		"InGameOrder" "100"
+		"label"	"Exit"
+		"command"	"Quit"
+		"ingameorder"	"10"
 	}
 }
-

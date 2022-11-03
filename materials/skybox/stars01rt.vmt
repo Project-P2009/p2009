@@ -1,0 +1,7 @@
+"Sky"
+{
+"$basetexture" "skybox/stars01"
+"$hdrbasetexture" "skybox/stars01"
+"$nofog" 1
+$ignorez 1
+}

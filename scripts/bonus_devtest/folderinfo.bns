@@ -1,0 +1,9 @@
+// Info describing the folder must be in folderinfo.txt!
+// The image shown for the folder is assumed to be foldericon.tga if none is specified!
+
+"Development Maps"
+{
+	"image"		"bonusmaps/advanced_chambers"
+	"comment"	"Maps from the Mods development."
+	"lock"		"0"
+}

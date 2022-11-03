@@ -65,4 +65,5 @@ particles_manifest
 
 	// Mapbase particles - Add these to your own mod's particle manifest file (or copy this file)
 	"file"		"particles/rain_fx.pcf"
+	"file"		"particles/drip_fx.pcf"
 }

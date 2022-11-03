@@ -2,6 +2,7 @@ SDK_LightMappedGeneric
 {
 $basetexture "props/diorama_card001"
 $surfaceprop default
-$translucent 1
+$AlphaTest 1
+$AlphaTestReference "0.3"
 "%noportal" 1
 }

@@ -1,0 +1,463 @@
+"glados.PressDemo01"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/pressdemo/pressdemo01.wav"
+}
+
+"glados.PressDemo02"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/pressdemo/pressdemo02.wav"
+}
+
+"glados.PressDemo03"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/pressdemo/pressdemo03.wav"
+}
+
+"glados.PressDemo04"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/pressdemo/pressdemo04.wav"
+}
+
+"glados.Good02"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/good02.wav"
+}
+
+"glados.PreHub04"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub04.wav"
+}
+
+"glados.PreHub06"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub06.wav"
+}
+
+"glados.PreHub08"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub08.wav"
+}
+
+"glados.PreHub09"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub09.wav"
+}
+
+"glados.PreHub10"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub10.wav"
+}
+
+"glados.PreHub11"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub11.wav"
+}
+
+"glados.PreHub12"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub12.wav"
+}
+
+"glados.PreHub14"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub14.wav"
+}
+
+"glados.PreHub15"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub15.wav"
+}
+
+"glados.PreHub16"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub16.wav"
+}
+
+"glados.PreHub17"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub17.wav"
+}
+
+"glados.PreHub18"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub18.wav"
+}
+
+"glados.PreHub19"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub19.wav"
+}
+
+"glados.PreHub20"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/prehub20.wav"
+}
+
+"glados.PreHub24"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub24.wav"
+}
+
+"glados.PreHub26"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub26.wav"
+}
+
+"glados.PreHub27"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub27.wav"
+}
+
+"glados.PreHub28"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub28.wav"
+}
+
+"glados.PreHub29"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub29.wav"
+}
+
+"glados.PreHub30"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub30.wav"
+}
+
+"glados.PreHub32"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub32.wav"
+}
+
+"glados.PreHub33"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub33.wav"
+}
+
+"glados.PreHub34"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub34.wav"
+}
+
+"glados.PreHub35"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub35.wav"
+}
+
+"glados.PreHub36"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub36.wav"
+}
+
+"glados.PreHub37"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub37.wav"
+}
+
+"glados.PreHub38"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub38.wav"
+}
+
+"glados.PreHub39"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub39.wav"
+}
+
+"glados.PreHub40"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub40.wav"
+}
+
+"glados.PreHub42"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub42.wav"
+}
+
+"glados.PreHub43"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub43.wav"
+}
+
+"glados.PreHub44"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub44.wav"
+}
+
+"glados.PreHub45"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub45.wav"
+}
+
+"glados.PreHub47"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub47.wav"
+}
+
+"glados.PreHub48"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub48.wav"
+}
+
+"glados.PreHub49"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub49.wav"
+}
+
+"glados.PreHub50"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub55.wav"
+}
+
+"glados.PreHub55"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub55.wav"
+}
+
+"glados.PreHub56"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"vo/glados/prehub56.wav"
+}
+
+"glados.HubStage01a01"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/HubStage01a01.wav"
+}
+
+"glados.HubStage01a02"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/HubStage01a02.wav"
+}
+
+"glados.HubStage01a03"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/HubStage01a03.wav"
+}
+
+"glados.HubStage01a04"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/HubStage01a04.wav"
+}
+
+"glados.HubStage01a05"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/HubStage01a05.wav"
+}
+
+"glados.BOOTUP_SEQUENCE01"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE01.wav"
+}
+
+"glados.BOOTUP_SEQUENCE02"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE02.wav"
+}
+
+"glados.BOOTUP_SEQUENCE03"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE03.wav"
+}
+
+"glados.BOOTUP_SEQUENCE04-06"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE04-06.wav"
+}
+
+"glados.BOOTUP_SEQUENCE07"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE07.wav"
+}
+
+"glados.BOOTUP_SEQUENCE08"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE08.wav"
+}
+
+"glados.BOOTUP_SEQUENCE09"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE09.wav"
+}
+
+"glados.BOOTUP_SEQUENCE10"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/BOOTUP_SEQUENCE10.wav"
+}
+
+"glados.Slowfield01"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*vo/glados/Slowfield01.wav"
+}

@@ -1,0 +1,27 @@
+// Choreo version 1
+actor "!target1"
+{
+  channel "vo"
+  {
+    event speak "glados.PreHub11"
+    {
+      time 0.000000 6.002358
+      param "glados.PreHub11"
+      fixedlength
+      cctype "cc_master"
+      cctoken "glados.PreHub11"
+    }
+  }
+}
+
+scalesettings
+{
+  "CChoreoView" "24"
+  "SceneRampTool" "100"
+  "ExpressionTool" "100"
+  "GestureTool" "100"
+  "RampTool" "100"
+}
+fps 60
+snap off
+ignorePhonemes off

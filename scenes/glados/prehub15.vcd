@@ -9,7 +9,7 @@ actor "!target1"
       param "glados.PreHub15"
       fixedlength
       cctype "cc_master"
-      cctoken ""
+      cctoken "glados.PreHub15"
     }
   }
 }
