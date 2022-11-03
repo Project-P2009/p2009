@@ -1,7 +1,7 @@
 SDK_LightMappedGeneric
 {
 $basetexture "metal/black_floor_metal_001a"
-$bumpmap "metal/black_floor_tile_001c_height-ssbump"
+$bumpmap "metal/black_floor_metal_001a_normal"
 $ssbump 1
 $reflectivity "[ 0.6 0.6 0.6 ]" 
 $envmap "env_cubemap"
