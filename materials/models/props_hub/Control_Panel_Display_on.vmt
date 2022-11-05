@@ -1,0 +1,7 @@
+VertexLitGeneric
+{
+	$basetexture "models/props_hub/control_panel_display_on"
+
+	$selfillum 1
+	$selfillummask "models/props_hub/control_panel_display_light_on"
+}
