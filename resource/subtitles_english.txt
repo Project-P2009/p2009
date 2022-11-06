@@ -44,6 +44,10 @@
 		"glados.PreHub50"	"<clr:207,99,205>GLaDOS: Please note that this is NOT a guarantee, as you may, in fact, be the last man or woman on Earth."
 		"glados.PreHub55"	"<clr:207,99,205>GLaDOS: Excellent. The Enrichment Center reminds you that bold, persistent experimentation is the hallmark of good science."
 		"glados.PreHub56"	"<clr:207,99,205>GLaDOS: Well done. In the event that oxygen is no longer available in the Enrichment Center, an auxiliary air supply will be provided to you by an Aperture Science Test Associate, if one exists."
+		"glados.PreHubGetPortalGun01"	"<clr:207,99,205>GLaDOS: Well done. In the event that oxygen is no longer available in the Enrichment Center, an auxiliary air supply will be provided to you by an Aperture Science Test Associate, if one exists."
+		"glados.PreHubGetPortalGun02"	"<clr:207,99,205>GLaDOS: Well done. In the event that oxygen is no longer available in the Enrichment Center, an auxiliary air supply will be provided to you by an Aperture Science Test Associate, if one exists."
+		"glados.PreHubGetPortalGun03"	"<clr:207,99,205>GLaDOS: Well done. In the event that oxygen is no longer available in the Enrichment Center, an auxiliary air supply will be provided to you by an Aperture Science Test Associate, if one exists."
+		PreHubGetPortalGun01
 		
 		// == GLaDOS - Hub ==
 		"glados.HubStage01a01"			"<clr:207,99,205>GLaDOS: You have breached the central core of the Aperture Science Genetic Lifeform and Disk Operating System."
