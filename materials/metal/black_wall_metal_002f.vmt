@@ -11,7 +11,7 @@ $envmapcontrast 1
 $envmapsaturation .2
 $envmaptint .2 .2 .2
 "%noportal" 1
-$detail "detail/detail_fractal04c"
+// $detail "detail/detail_fractal04c"
 $detailscale 1.25
 $detailblendfactor 1
 $detailblendmode 0
