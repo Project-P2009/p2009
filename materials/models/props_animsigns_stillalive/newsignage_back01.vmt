@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"Models/props_animsigns_stillalive/newsignage_back01"
+
+
+	"$surfaceprop" "metal"
+	"$selfillum" "1"
+}

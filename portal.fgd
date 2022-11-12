@@ -277,22 +277,27 @@
 		0 : "Curious"
 		1 : "Aggressive"
 		2 : "Crazy"
-		3 : "Morgan"
-		4 : "Aquarium"
-		5 : "Pendleton"
-		6 : "None"
-	]
-
-	CoreModel(choices) : "Core Version" : 1 : "Which version of the model the core is set to." =
-	[
-		0 : "GladOS"
-		1 : "Corehub"
+		3 : "None"
 	]
 	
 	DelayBetweenLines(float) : "Pause (in secs) between VO Lines." : "0.4" : "When the core is talking, this is the number of seconds delay between it's spoken lines."
 
 	input Panic(void)	: "Core is near death, panic."
 	input StartTalking(void)	: "Start playing lines, play looking animations."
+	
+	output OnPlayerPickup(void)		: "Player picked up core."
+]
+
+/ Cores of Aperture Science. Resemble little eyeballs with handles. These play lines and guide the player around Aperture.
+@PointClass base(BasePropPhysics) studioprop() = prop_personality_core : "Cores of Aperture Science"
+[
+	CoreType(choices) : "Core Personality" : 1 : "Which personality VO set & Skin the core is set to." =
+	[
+		0 : "Morgan"
+		1 : "Aquarium"
+		2 : "Pendleton"
+		3 : "None"
+	]
 	
 	output OnPlayerPickup(void)		: "Player picked up core."
 ]

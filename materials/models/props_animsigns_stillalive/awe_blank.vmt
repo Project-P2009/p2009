@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"Models/props_animsigns_stillalive/awe_blank"
+	"$surfaceprop"    "metal"
+
+	"$alphatest" "1"
+
+}
