@@ -37,7 +37,7 @@ function SlowFieldStart()
 {
 	SendToConsole( "sv_cheats 1" )
 	SendToConsole( "host_timescale " + SLOWSCALE )
-
+	SendToConsole( "cl_quick_portal_anim 1" )
 	/*
 
 	SendToConsole( "joy_pitchsensitivity 10" )
@@ -64,8 +64,8 @@ function SlowFieldStart()
 function SlowFieldEnd()
 {
 	SendToConsole( "host_timescale 1" )
-	SendToConsole( "sv_cheats 0" )
-
+	// SendToConsole( "sv_cheats 0" ) // REENABLE THIS before shipping, it's annoying when developing -litevex
+	SendToConsole( "cl_quick_portal_anim 0" )
 	/*
 	SendToConsole( "joy_pitchsensitivity 1.0" )
 	SendToConsole( "joy_yawsensitivity -1.4" )
@@ -150,6 +150,7 @@ function Think()
 		// but it fixes the problem of the cvars getting stuck in the wrong state in the event of map restart during slowfield
 
 		SendToConsole( "host_timescale 1" )
+		SendToConsole( "cl_quick_portal_anim 0" )
 
 		/*
 		SendToConsole( "joy_pitchsensitivity 1.0" )
