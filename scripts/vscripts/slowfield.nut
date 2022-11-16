@@ -13,7 +13,7 @@ function SlowFieldStart()
 	SendToConsole( "host_timescale " + SLOWSCALE )
 	SendToConsole( "joy_pitchsensitivity 10" )
 	SendToConsole( "joy_yawsensitivity -10" )
-	SendToConsole( "portalgun_fire_delay .05" )
+//	SendToConsole( "portalgun_fire_delay .05" )
 	SendToConsole( "cl_quick_portal_anim 1" )
 	
 	// map entity IO to fire
@@ -36,7 +36,7 @@ function SlowFieldEnd()
 	SendToConsole( "host_timescale 1" )
 	SendToConsole( "joy_pitchsensitivity 1.0" )
 	SendToConsole( "joy_yawsensitivity -1.4" )
-	SendToConsole( "portalgun_fire_delay .5" )
+//	SendToConsole( "portalgun_fire_delay .5" )
 	SendToConsole( "cl_quick_portal_anim 0" )
 	
 	// map entity IO to fire
