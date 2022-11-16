@@ -32,7 +32,7 @@ function SlowFieldStart()
 //---------------------------------------------------------
 function SlowFieldEnd()
 {
-	SendToConsole( "sv_cheats 0" )
+//	SendToConsole( "sv_cheats 0" ) // Federal Regulations have banned this function until Release
 	SendToConsole( "host_timescale 1" )
 	SendToConsole( "joy_pitchsensitivity 1.0" )
 	SendToConsole( "joy_yawsensitivity -1.4" )

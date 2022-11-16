@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8864"
-	"mapversion" "2"
+	"mapversion" "4"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -72,7 +72,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "2"
+	"mapversion" "4"
 	"classname" "worldspawn"
 	"chaptertitlenomessage" "1"
 	"detailmaterial" "detail/detailsprites"
@@ -126,7 +126,7 @@ entity
 	"classname" "env_zoom"
 	"angles" "4.82226e-37 7.48449e-37 7.47506e-37"
 	"FOV" "65"
-	"Rate" "0.5"
+	"Rate" "0.25"
 	"spawnflags" "1"
 	"targetname" "slowfield_zoom"
 	"origin" "-16 0 0"
