@@ -1,34 +1,8 @@
-/*
-	=== TODO ===
-	- Zooming
-	- Color Correction
-	- Sounds
-	- whatever the fuck portal slowfield effect is
-	-
-*/
-
 // constants
 DBG 			<- 1
 SLOWSCALE 	<- 0.2 // host_timescale
 EFFECT_DURATION <- 5.5
-infiniteDuration <- false
 hasThunk 		<- false
-
-// Sets infinite duration
-function EnableInfiniteDuration()
-{
-	infiniteDuration = true
-}
-
-function DisableInfiniteDuration()
-{
-	infiniteDuration = false
-}
-
-function SetEffectDuration(in_dur)
-{
-	EFFECT_DURATION = in_dur
-}
 
 //---------------------------------------------------------
 // the function that starts the slowfield
@@ -37,23 +11,18 @@ function SlowFieldStart()
 {
 	SendToConsole( "sv_cheats 1" )
 	SendToConsole( "host_timescale " + SLOWSCALE )
-	SendToConsole( "cl_quick_portal_anim 1" )
-	/*
-
 	SendToConsole( "joy_pitchsensitivity 10" )
 	SendToConsole( "joy_yawsensitivity -10" )
 	SendToConsole( "portalgun_fire_delay .05" )
-
+	SendToConsole( "cl_quick_portal_anim 1" )
+	
 	// map entity IO to fire
-	EntFire( zoom_in.GetName(), "Zoom" )
-	EntFire( slowtime_color_correction.GetName(), "enable" )
-	EntFire( slowtime_sound_time_start.GetName(), "playsound" )
-	EntFire( slowtime_sound_loop.GetName(), "playsound" )
-
+	EntFire( "slowfield_zoom", "zoom" )
+	EntFire( "slowfield_cc", "enable" )
+	EntFire( "slowfield_sound_start", "playsound" )
+	EntFire( "slowfield_sound_loop", "playsound" )
+			
 	// set the stop time for the slowfield
-
-	*/
-
 	::GlobalSlowfieldStarted = true
 	::GlobalSlowfieldStopTime = Time() + ( SLOWSCALE * EFFECT_DURATION )
 }
@@ -63,29 +32,25 @@ function SlowFieldStart()
 //---------------------------------------------------------
 function SlowFieldEnd()
 {
+	SendToConsole( "sv_cheats 0" )
 	SendToConsole( "host_timescale 1" )
-	// SendToConsole( "sv_cheats 0" ) // REENABLE THIS before shipping, it's annoying when developing -litevex
-	SendToConsole( "cl_quick_portal_anim 0" )
-	/*
 	SendToConsole( "joy_pitchsensitivity 1.0" )
 	SendToConsole( "joy_yawsensitivity -1.4" )
 	SendToConsole( "portalgun_fire_delay .5" )
-
+	SendToConsole( "cl_quick_portal_anim 0" )
+	
 	// map entity IO to fire
-	EntFire( zoom_out.GetName(), "zoom" )
-	EntFire( slowtime_color_correction.GetName(), "disable" )
-	EntFire( slowtime_sound_time_end.GetName(), "playsound" )
-	EntFire( slowtime_sound_loop.GetName(), "stopsound" )
-
-	*/
-
+	EntFire( "slowfield_zoom", "unzoom" )
+	EntFire( "slowfield_cc", "disable" )
+	EntFire( "slowfield_sound_stop_relay", "trigger" )
+	EntFire( "slowfield_sound_loop", "stopsound" )
+	
 }
 
 //---------------------------------------------------------
-// When a portal is in this field, modify it's
+// When a portal is in this field, modify it's 
 // behaviour on teleport to start the slow field.
 //---------------------------------------------------------
-/*
 function AddPortalSlowfieldEffect()
 {
 	activator.ValidateScriptScope()
@@ -94,7 +59,7 @@ function AddPortalSlowfieldEffect()
 	{
 		portal_scope.SlowFieldStart <- SlowFieldStart.bindenv( this )
 	}
-
+	
 	activator.ConnectOutput( "OnPlayerTeleportFromMe", "SlowFieldStart" )
 	activator.ConnectOutput( "OnPlayerTeleportToMe", "SlowFieldStart" )
 }
@@ -108,7 +73,7 @@ function CleanupPortalSlowFieldEffect()
 {
 	activator.DisconnectOutput( "OnPlayerTeleportFromMe", "SlowFieldStart" )
 	activator.DisconnectOutput( "OnPlayerTeleportToMe", "SlowFieldStart" )
-
+	
 	// TODO: Is this cleanup needed? Cost of delete/re-add vs bloating the portal's scope table
 	activator.ValidateScriptScope()
 	local portal_scope = activator.GetScriptScope()
@@ -119,7 +84,6 @@ function CleanupPortalSlowFieldEffect()
 }
 
 self.ConnectOutput( "OnEndTouchPortal", "CleanupPortalSlowFieldEffect" )
-*/
 
 //---------------------------------------------------------
 // THINK function
@@ -129,19 +93,14 @@ function Think()
 	// Is the slowfield running?
 	if ( ::GlobalSlowfieldStarted )
 	{
-		// If we're not infinite
-		if ( !infiniteDuration ) {
-
-			// is it time to stop the slowfield?
-			if ( ::GlobalSlowfieldStopTime < Time() )
-			{
-				::GlobalSlowfieldStarted = false
-				SlowFieldEnd()
-			}
-
+		// is it time to stop the slowfield?
+		if ( ::GlobalSlowfieldStopTime < Time() )
+		{
+			::GlobalSlowfieldStarted = false
+			SlowFieldEnd()
 		}
 	}
-
+	
 	// do this once
 	if ( !hasThunk )
 	{
@@ -149,15 +108,12 @@ function Think()
 		// hack hack hack this is a horrible thing to do since it is slamming the state blindly
 		// but it fixes the problem of the cvars getting stuck in the wrong state in the event of map restart during slowfield
 
+		SendToConsole( "sv_cheats 0" )		
 		SendToConsole( "host_timescale 1" )
-		SendToConsole( "cl_quick_portal_anim 0" )
-
-		/*
 		SendToConsole( "joy_pitchsensitivity 1.0" )
 		SendToConsole( "joy_yawsensitivity -1.4" )
 		SendToConsole( "portalgun_fire_delay .5" )
-		*/
-
+		
 		hasThunk = true
 	}
 }

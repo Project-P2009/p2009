@@ -2,7 +2,7 @@ SDK_LightMappedGeneric
 {
 $basetexture "metal/brown_wall_metal_med"
 $surfaceprop metal
-$bumpmap "metal/brown_wall_metal_normal"
+$bumpmap "metal/brown_wall_metal_med_normal"
 $envmap env_cubemap
 $normalmapalphaenvmapmask 1
 $envmapcontrast 1
