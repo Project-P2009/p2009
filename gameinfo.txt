@@ -3,7 +3,7 @@
 
 gameinfo
 {
-	game	"Portal: Project 2009 [DEV]"
+	game	"Portal 2: Project 2009"
 	title	""
 	title2	""
 	nodifficulty	"1"
@@ -29,9 +29,6 @@ gameinfo
 			game+mod	"|gameinfo_path|vpks/hl2_mapbase/*"
 			game+mod	"|gameinfo_path|vpks/mapbase_shared/shared_content_v7_0.vpk"
 			game_lv	"hl2/hl2_lv.vpk"
-			game	"C:/Portal/portal/portal_sound_vo_english.vpk"
-			game	"C:/Portal/portal/portal_pak.vpk"
-			game	"C:/Portal/portal"
 			game	"|all_source_engine_paths|../Portal/portal/portal_sound_vo_english.vpk"
 			game	"|all_source_engine_paths|../Portal/portal/portal_pak.vpk"
 			game	"|all_source_engine_paths|../Portal/portal"
@@ -58,7 +55,7 @@ gameinfo
 	nocrosshair	"0"
 	advcrosshair	"0"
 	nomodels	"0"
-	developer	"Incruncersator"
+	developer	"Incrue Software"
 	developer_url	""
 	manual	""
 	nodegraph	"1"
