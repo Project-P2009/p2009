@@ -47,7 +47,6 @@
 		"glados.PreHubGetPortalGun01"	"<clr:207,99,205>GLaDOS: Well done. In the event that oxygen is no longer available in the Enrichment Center, an auxiliary air supply will be provided to you by an Aperture Science Test Associate, if one exists."
 		"glados.PreHubGetPortalGun02"	"<clr:207,99,205>GLaDOS: Well done. In the event that oxygen is no longer available in the Enrichment Center, an auxiliary air supply will be provided to you by an Aperture Science Test Associate, if one exists."
 		"glados.PreHubGetPortalGun03"	"<clr:207,99,205>GLaDOS: Well done. In the event that oxygen is no longer available in the Enrichment Center, an auxiliary air supply will be provided to you by an Aperture Science Test Associate, if one exists."
-		PreHubGetPortalGun01
 		
 		// == GLaDOS - Hub ==
 		"glados.HubStage01a01"			"<clr:207,99,205>GLaDOS: You have breached the central core of the Aperture Science Genetic Lifeform and Disk Operating System."

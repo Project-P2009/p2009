@@ -99,7 +99,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub14.wav"
+	"wave"	"*vo/glados/prehub14.wav"
 }
 
 "glados.PreHub15"
@@ -107,7 +107,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub15.wav"
+	"wave"	"*vo/glados/prehub15.wav"
 }
 
 "glados.PreHub16"
@@ -115,7 +115,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub16.wav"
+	"wave"	"*vo/glados/prehub16.wav"
 }
 
 "glados.PreHub17"
@@ -155,7 +155,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub24.wav"
+	"wave"	"*vo/glados/prehub24.wav"
 }
 
 "glados.PreHub26"
@@ -163,7 +163,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub26.wav"
+	"wave"	"*vo/glados/prehub26.wav"
 }
 
 "glados.PreHub27"
@@ -171,7 +171,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub27.wav"
+	"wave"	"*vo/glados/prehub27.wav"
 }
 
 "glados.PreHub28"
@@ -179,7 +179,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub28.wav"
+	"wave"	"*vo/glados/prehub28.wav"
 }
 
 "glados.PreHub29"
@@ -187,7 +187,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub29.wav"
+	"wave"	"*vo/glados/prehub29.wav"
 }
 
 "glados.PreHub30"
@@ -195,7 +195,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub30.wav"
+	"wave"	"*vo/glados/prehub30.wav"
 }
 
 "glados.PreHub32"
@@ -203,7 +203,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub32.wav"
+	"wave"	"*vo/glados/prehub32.wav"
 }
 
 "glados.PreHub33"
@@ -211,7 +211,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub33.wav"
+	"wave"	"*vo/glados/prehub33.wav"
 }
 
 "glados.PreHub34"
@@ -219,7 +219,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub34.wav"
+	"wave"	"*vo/glados/prehub34.wav"
 }
 
 "glados.PreHub35"
@@ -227,7 +227,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub35.wav"
+	"wave"	"*vo/glados/prehub35.wav"
 }
 
 "glados.PreHub36"
@@ -235,7 +235,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub36.wav"
+	"wave"	"*vo/glados/prehub36.wav"
 }
 
 "glados.PreHub37"
@@ -243,7 +243,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub37.wav"
+	"wave"	"*vo/glados/prehub37.wav"
 }
 
 "glados.PreHub38"
@@ -251,7 +251,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub38.wav"
+	"wave"	"*vo/glados/prehub38.wav"
 }
 
 "glados.PreHub39"
@@ -259,7 +259,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub39.wav"
+	"wave"	"*vo/glados/prehub39.wav"
 }
 
 "glados.PreHub40"
@@ -267,7 +267,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub40.wav"
+	"wave"	"*vo/glados/prehub40.wav"
 }
 
 "glados.PreHub42"
@@ -275,7 +275,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub42.wav"
+	"wave"	"*vo/glados/prehub42.wav"
 }
 
 "glados.PreHub43"
@@ -283,7 +283,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub43.wav"
+	"wave"	"*vo/glados/prehub43.wav"
 }
 
 "glados.PreHub44"
@@ -291,7 +291,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub44.wav"
+	"wave"	"*vo/glados/prehub44.wav"
 }
 
 "glados.PreHub45"
@@ -299,7 +299,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub45.wav"
+	"wave"	"*vo/glados/prehub45.wav"
 }
 
 "glados.PreHub47"
@@ -307,7 +307,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub47.wav"
+	"wave"	"*vo/glados/prehub47.wav"
 }
 
 "glados.PreHub48"
@@ -315,7 +315,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub48.wav"
+	"wave"	"*vo/glados/prehub48.wav"
 }
 
 "glados.PreHub49"
@@ -323,7 +323,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub49.wav"
+	"wave"	"*vo/glados/prehub49.wav"
 }
 
 "glados.PreHub50"
@@ -331,7 +331,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub55.wav"
+	"wave"	"*vo/glados/prehub55.wav"
 }
 
 "glados.PreHub55"
@@ -339,7 +339,7 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub55.wav"
+	"wave"	"*vo/glados/prehub55.wav"
 }
 
 "glados.PreHub56"
@@ -347,7 +347,23 @@
 	"channel"	"CHAN_VOICE"
 	"volume"	"1.0"
 	"soundlevel"	"SNDLVL_NONE"
-	"wave"	"vo/glados/prehub56.wav"
+	"wave"	"*vo/glados/prehub56.wav"
+}
+
+"glados.HubActivated_hub_monitor02"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"hub/hubactivated_hub_monitor02.wav"
+}
+
+"glados.HubActivated_cardinal"
+{
+	"channel"	"CHAN_ITEM"
+	"volume"	"1.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"hub/hubactivated_cardinal.wav"
 }
 
 "glados.HubStage01a01"
