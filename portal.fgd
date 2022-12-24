@@ -288,7 +288,7 @@
 	output OnPlayerPickup(void)		: "Player picked up core."
 ]
 
-/ Cores of Aperture Science. Resemble little eyeballs with handles. These play lines and guide the player around Aperture.
+// Cores of Aperture Science. Resemble little eyeballs with handles. These play lines and guide the player around Aperture.
 @PointClass base(BasePropPhysics) studioprop() = prop_personality_core : "Cores of Aperture Science"
 [
 	CoreType(choices) : "Core Personality" : 1 : "Which personality VO set & Skin the core is set to." =
@@ -300,6 +300,8 @@
 	]
 	
 	output OnPlayerPickup(void)		: "Player picked up core."
+	output OnPlayerDrop(void)		: "Player dropped the core."
+	output OnTakeDamage(void)		: "Core has taken Damage."
 ]
 
 @PointClass base(npc_turret_floor) studio( "models/props/turret_01.mdl" ) = npc_portal_turret_floor : "(Portal) Floor Turret"
