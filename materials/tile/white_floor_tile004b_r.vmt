@@ -6,9 +6,8 @@ $surfaceprop concrete
 $bumpmap "Tile/white_floor_tile004b_R_normal"
 $bumptransform "center 0 0 scale 2 2 rotate 0 translate 0 0"
 $envmap env_cubemap
-$envmapmask "Tile/white_floor_tile004b_R_EMM"
-$envmapmasktransform "center 0 0 scale 2 2 rotate 0 translate 0 0"
-$envmaptint "[ 0.3 0.3 0.3]"
+$normalmapalphaenvmapmask 1
+
 
 
 
