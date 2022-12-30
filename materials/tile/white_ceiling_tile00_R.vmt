@@ -6,10 +6,10 @@ $surfaceprop concrete
 $bumpmap "Tile/white_ceiling_tile00_R _Normal"
 $bumptransform "center 0 0 scale 2 2 rotate 0 translate 0 0"
 $envmap env_cubemap
-$normalmapalphaenvmapmask 1
+$envmaptint "[0.13 0.13 0.13]"
 
 
-
+//TODO: FUCKING REMOVE THE ENVMAPTINT AND FIX THE ENVMAP MASK IN THE NORMAL MAP FFS
 
 
 
