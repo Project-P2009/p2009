@@ -24,8 +24,8 @@ Resource/GameLogo.res
 		xpos		0
 		ypos		0
 		zpos		50
-		wide		372
-		tall		78
+		wide		512
+		tall		128
 		visible		1
 		enabled		1
 		image		logo

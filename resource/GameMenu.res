@@ -31,32 +31,32 @@
 	}
 	"4"
 	{
-		"label"	"[DEV] SCREENSHOT ACCURATE"
+		"label"	"Screenshot Accurate"
 		"command"	"engine mat_setvideomode 1152 864 1;default_fov 75;fov_desired 75;mat_antialias 2;"
 		"ingameorder"	"4"
 		"nomulti"	"1"
 	}
 	"5"
 	{
-		"label"	"[DEV] 1600x900 WINDOWED"
+		"label"	"Windowed"
 		"command"	"engine mat_setvideomode 1600 900 1"
 		"ingameorder"	"5"
 	}
 	"6"
 	{
-		"label"	"[DEV] DEVELOPER CONSOLE"
+		"label"	"Developer Console"
 		"command"	"engine toggleconsole"
 		"ingameorder"	"6"
 	}
 	"7"
 	{
-		"label"	"Bonus Maps!!!"
+		"label"	"Bonus Maps"
 		"command"	"OpenBonusMapsDialog"
 		"ingameorder"	"7"
 	}
 	"8"
 	{
-		"label"	"New Game (Dev Commentary)"
+		"label"	"Dev Commentary"
 		"command"	"OpenLoadSingleplayerCommentaryDialog"
 		"ingameorder"	"8"
 	}
