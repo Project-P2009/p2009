@@ -1,4 +1,4 @@
-///====== Copyright © 1996-2005, Valve Corporation, All rights reserved. =======
+///====== Copyright ï¿½ 1996-2005, Valve Corporation, All rights reserved. =======
 //
 // Purpose: Portal game definition file (.fgd) 
 //
@@ -484,9 +484,55 @@
 	output OnPainted(void) : "Cube got painted."
 ]
 
+@PointClass base(Parentname, BaseNPC) size(-14 -14 -14, 14 14 14) color(255 0 0) = env_laser_target : "LaserTarget"
+[
+	output OnPowered(void) : "Fires when powered by laser"
+	output OnUnpowered(void) : "Fires when no longer powered by laser"
+]
+
 @PointClass base(prop_button) studio("models/props_underground/underground_testchamber_button.mdl") = prop_under_button :
 "A button which is activated by player use or by game inputs, for use in underground test chambers"
 [
+]
+
+@PointClass base(Targetname, Angles) studioprop() = prop_laser_catcher : 
+"Discouragement Beam Catcher that detects a laser, absorbing the beam. The entity will fire outputs when struck and unstruck."
+[
+	modelscale(float) : "Model Scale" : "0.65" : "[H] Model scale DON'T CHANGE IF YOU WANT TO HAVE CORRECTLY ALIGNED CATCHER."
+	model(choices) : "[H] Model to show in hammer" : "models/props/combine_laser_catcher.mdl" =
+	[
+		"models/props/combine_laser_catcher.mdl" : "Standard"
+		"models/props/laser_catcher_center.mdl" : "Retail"
+	]
+	CatcherType(choices) : "Catcher Type" : 0 =
+	[
+		0 : "Standard"
+		1 : "Retail"
+	]
+	// Outputs
+	output OnPowered(void) : "Fired when a laser hits the target."
+	output OnUnpowered(void) : "Fired when a laser has stopped hitting the target."
+]
+
+@PointClass base(Targetname, Angles) studioprop() = prop_laser_emitter : 
+"A Thermal Discouragement Beam that will move through portals, redirect using Redirection Cubes and reflect off of Reflection Gel."
+[
+	modelscale(float) : "Model Scale" : "0.65" : "[H] Model scale DON'T CHANGE IF YOU WANT TO HAVE CORRECTLY ALIGNED EMITTER."
+	model(choices) : "[H] Model to show in hammer" : "models/props/combine_laser_emitter.mdl" =
+	[
+		"models/props/combine_laser_emitter.mdl" : "Standard"
+		"models/props/laser_emitter_center.mdl" : "Retail"
+	]
+	EmitterType(choices) : "Emitter Type" : 0 =
+	[
+		0 : "Standard"
+		1 : "Retail"
+	]
+
+	// Outputs
+	input Toggle(void) : "Toggle the laser on and off."
+	input TurnOn(void) : "Turn the laser on."
+	input TurnOff(void) : "Turn the laser off."
 ]
 
 @PointClass base(Targetname, Angles, Parentname, RenderFxChoices) size(-4 -4 -4, 4 4 4) line(255 255 255, targetname, LaserTarget) = env_portal_laser : 
