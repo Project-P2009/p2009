@@ -1,0 +1,8 @@
+LightMappedGeneric
+{
+$basetexture "overlays/dirtartifacts01b"
+$surfaceprop default
+$translucent 1
+$decal 1
+"%keywords" portal2
+}
