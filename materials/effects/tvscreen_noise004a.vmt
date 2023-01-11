@@ -4,7 +4,7 @@
 	"$texture2"	"effects/tvscreen_noise001b"
 	"$texture2scale" 0
 	"$additive" 1
-	$color "[.50 0 0]"
+	$color "[.60 0 0]"
 //	"$ignorez" 1
 //	"$nofog" 1
 
