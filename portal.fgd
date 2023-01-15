@@ -4,6 +4,7 @@
 //
 ///=============================================================================
 
+@include "instructor.fgd"
 @include "halflife2.fgd"
 
 ///=============================================================================
@@ -34,6 +35,56 @@
 	output OnPressedBlue(void) : "Called in Coop when the button has been pressed by the Blue player."
 	output OnPressedOrange(void) : "Called in Coop when the button has been pressed by the Orange player."
 	output OnButtonReset(void) : "Called when the button has reset after being pressed."
+]
+
+@PointClass base(prop_button) studio("models/props_underground/underground_testchamber_button.mdl") = prop_under_button :
+"A button which is activated by player use or by game inputs, for use in underground test chambers"
+[
+]
+
+@PointClass base(Targetname, Parentname, Angles) studio("models/props/p1_door.mdl") = prop_testchamber_door :
+"Test chamber door entity."
+[
+	lightingorigin(target_destination) : "Lighting Origin" : "" : "Select an info_lighting to specify a location to sample lighting from for all gibs spawned by this shooter, instead of their own origins."
+
+	AreaPortalWindow(target_destination) : "Area Portal Window Name" : "" : "The name of an area portal window that is controlled by the door."
+	UseAreaPortalFade(boolean) : "Fade Area Portal?" : 0 : "If the area portal should use the specified fade distances to fade out."
+	AreaPortalFadeStart(float) : "Fade Start Distance" : 0 : "The distance at which the area portal starts fading out."
+	AreaPortalFadeEnd(float) : "Fade End Distance" : 0 : "The distance at which the area portal turns completely opaque."
+
+	input Open(void) : "Open the door and cause the portal to activate."
+	input Close(void) : "Close the door and cause the portal to deactivate."
+	input Lock(void) : "Locking a door will prevent the Open or Close inputs from doing anything."
+	input Unlock(void) : "If locked, unocking a door will allow the Open or Close inputs to function."
+
+	output OnOpen(void) : "Called when the door has started its open animation."
+	output OnClose(void) : "Called when the door has started its close animation."
+	output OnFullyOpen(void) : "Called when the door has finished its open animation."
+	output OnFullyClosed(void) : "Called when the door has finished its close animation."
+]
+
+@BaseClass = LinkedPortalDoor : "An entity that can be linked to another door and create a passage between them dynamically."
+[
+	partnername(target_destination) : "Linked Partner" : : "Another 'prop_linked_portal_door' entity which will link to this one."
+
+	input SetPartner(string) : "Set a new partner door."
+	input Open(void) : "Open the door and cause the portal to activate."
+	input Close(void) : "Close the door and cause the portal to deactivate."
+
+	output OnOpen(void) : "Called when the door has started its open animation."
+	output OnClose(void) : "Called when the door has started its close animation."
+	output OnEntityTeleportFromMe(void)		: "When any entity is teleported from this portal to the linked partner."
+	output OnPlayerTeleportFromMe(void)		: "When the player is teleported from this portal to the linked partner."
+	output OnEntityTeleportToMe(void)		: "When any entity is teleported from this linked partner to the portal."
+	output OnPlayerTeleportToMe(void)		: "When the player is teleported from this linked partner to the portal."
+]
+
+@PointClass base(Targetname, Parentname, Angles, LinkedPortalDoor) studio("models/editor/axis_helper_thick.mdl") line(255 255 0, targetname, partnername) = linked_portal_door :
+"A door which is linked by a portal to another 'linked_portal_door' entity."
+[
+	width(integer) : "Width" : 128 : "Width of the desired portal."
+	height(integer) : "Height" : 128 : "Height of the desired portal."
+	startactive(boolean) : "Start Active" : 0 : "Whether to start the linkage as active from the start."
 ]
 
 @PointClass base(CombineBallSpawners, Parentname, Targetname) = point_energy_ball_launcher :
