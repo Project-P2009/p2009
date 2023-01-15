@@ -1,0 +1,15 @@
+"Laser.Ambience"
+{
+    "wave" "world\laser_activation_01.wav"
+    "volume" "0.4"
+}
+"LaserCatcher.Activate"
+{
+    "wave" "world\laser_node_power_on.wav"
+    "volume" "1"
+}
+"LaserCatcher.Deactivate"
+{
+    "wave" "world\laser_node_power_off.wav"
+    "volume" "1"
+}

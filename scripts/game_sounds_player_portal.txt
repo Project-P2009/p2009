@@ -121,3 +121,17 @@
 
 	"wave"	"physics/nearmiss/whoosh_large4.wav"
 }
+
+"Player.BurnPain"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"0.5"
+	"soundlevel"  "SNDLVL_75dB"
+
+	"rndwave"
+	{
+			"wave"	"player/pl_burnpain1_no_vo.wav"
+			"wave"	"player/pl_burnpain2_no_vo.wav"
+			"wave"	"player/pl_burnpain3_no_vo.wav"
+	}
+}

@@ -495,82 +495,107 @@
 [
 ]
 
-@PointClass base(Targetname, Angles) studioprop() = prop_laser_catcher : 
+@PointClass base(Targetname, Parentname, Angles) studioprop() = prop_laser_catcher : 
 "Discouragement Beam Catcher that detects a laser, absorbing the beam. The entity will fire outputs when struck and unstruck."
 [
-	modelscale(float) : "Model Scale" : "0.65" : "[H] Model scale DON'T CHANGE IF YOU WANT TO HAVE CORRECTLY ALIGNED CATCHER."
 	model(choices) : "[H] Model to show in hammer" : "models/props/combine_laser_catcher.mdl" =
 	[
 		"models/props/combine_laser_catcher.mdl" : "Standard"
 		"models/props/laser_catcher_center.mdl" : "Retail"
+		"models/props/laser_catcher.mdl" : "Retail offset"
 	]
-	CatcherType(choices) : "Catcher Type" : 0 =
+
+	rendermode(choices) : "Render Mode" : 0 : "Used to set a non-standard rendering mode on this entity. See also 'FX Amount' and 'FX Color'. \n* Color & Texture = src*a+dest*(1-a)\n* Glow = src*a + dest, fixed on screen for sprites\n* Solid = Performs alphatest transparency\n* Additive = src*a + dest\n* Additive FF = blend between sprite nimation frames\n* Alpha Add = src + dest*(1-a)\n* World Space Glow = src*a + dest" =
 	[
-		0 : "Standard"
-		1 : "Retail"
+		0: "Normal"
+		1: "Color"
+		2: "Texture"
+		3: "Glow"
+		4: "Solid"
+		5: "Additive"
+		7: "Additive Fractional Frame"
+		8: "Additive Alpha"
+		9: "World Space Glow"
+		10: "Don't Render"
 	]
+
+	idle_anim(string) : "Idle animation" : "idle" : "Animation to play while the catcher is inactive."
+	active_anim(string) : "Activated animation" : "spin" : "Animation to play while the catcher is active."
+
 	// Outputs
 	output OnPowered(void) : "Fired when a laser hits the target."
 	output OnUnpowered(void) : "Fired when a laser has stopped hitting the target."
 ]
 
-@PointClass base(Targetname, Angles) studioprop() = prop_laser_emitter : 
+@PointClass base(Targetname, Parentname, Angles) studioprop() = prop_laser_emitter : 
 "A Thermal Discouragement Beam that will move through portals, redirect using Redirection Cubes and reflect off of Reflection Gel."
 [
-	modelscale(float) : "Model Scale" : "0.65" : "[H] Model scale DON'T CHANGE IF YOU WANT TO HAVE CORRECTLY ALIGNED EMITTER."
-	model(choices) : "[H] Model to show in hammer" : "models/props/combine_laser_emitter.mdl" =
+	model(choices) : "Model" : "models/props/combine_laser_emitter.mdl" =
 	[
 		"models/props/combine_laser_emitter.mdl" : "Standard"
 		"models/props/laser_emitter_center.mdl" : "Retail"
+		"models/props/laser_emitter.mdl" : "Retail Offset"
 	]
-	EmitterType(choices) : "Emitter Type" : 0 =
+	startactive(choices) : "Start Active" : 1 =
 	[
-		0 : "Standard"
-		1 : "Retail"
+		0 : "No"
+		1 : "Yes"
 	]
 
-	// Outputs
+	rendermode(choices) : "Render Mode" : 0 : "Used to set a non-standard rendering mode on this entity. See also 'FX Amount' and 'FX Color'. \n* Color & Texture = src*a+dest*(1-a)\n* Glow = src*a + dest, fixed on screen for sprites\n* Solid = Performs alphatest transparency\n* Additive = src*a + dest\n* Additive FF = blend between sprite nimation frames\n* Alpha Add = src + dest*(1-a)\n* World Space Glow = src*a + dest" =
+	[
+		0: "Normal"
+		1: "Color"
+		2: "Texture"
+		3: "Glow"
+		4: "Solid"
+		5: "Additive"
+		7: "Additive Fractional Frame"
+		8: "Additive Alpha"
+		9: "World Space Glow"
+		10: "Don't Render"
+	]
+
+	// Inputs
 	input Toggle(void) : "Toggle the laser on and off."
 	input TurnOn(void) : "Turn the laser on."
 	input TurnOff(void) : "Turn the laser off."
 ]
 
-@PointClass base(Targetname, Angles, Parentname, RenderFxChoices) size(-4 -4 -4, 4 4 4) line(255 255 255, targetname, LaserTarget) = env_portal_laser : 
-	"An entity that creates a laser beam between itself and a given target."
+// Alternative name for "prop_laser_emitter"
+@PointClass base(Targetname, Parentname, Angles) studioprop() = env_portal_laser : 
+"A Thermal Discouragement Beam that will move through portals, redirect using Redirection Cubes and reflect off of Reflection Gel."
 [
-	LaserTarget(target_destination) : "Target of Laser" : : "Name of entity, or entities, to strike at. The target is randomly chosen if there are multiple entities matching the given name."
-	renderamt(integer) : "Brightness (1 - 255)" : 100
-	rendercolor(color255) : "Beam Color (R G B)" : "255 255 255"
-	width(float) : "Width of Beam" : 2 : "The width of the laser beam, in pixels."
-	NoiseAmplitude(integer) : "Amount of noise (0-255)" : 0 : "The amount of noise in the beam. 0 is a perfectly straight beam."
-	texture(sprite) : "Sprite Name" : "sprites/laserbeam.spr" : "The material used to draw the laser beam."
-	EndSprite(sprite) : "End Sprite" : "" : "If specified, this sprite will be drawn at the end of the laser beam."
-	TextureScroll(integer) : "Texture Scroll Rate (0-100)" : 35 : "Rate at which the beam texture should scroll along the beam."
-	framestart(integer) : "Starting Frame" : 0 : "The frame to start the beam texture on."
-	damage(string) : "Damage / second" : "100" : "How much damage this laser does. per second. to things it hits."
-	dissolvetype(choices) : "Dissolve Type" : "None" =
+	model(choices) : "Model" : "models/props/combine_laser_emitter.mdl" =
 	[
-		-1 : "None"
-		0 : "Energy"
-		1 : "Heavy electrical"
-		2 : "Light electrical"
+		"models/props/combine_laser_emitter.mdl" : "Standard"
+		"models/props/laser_emitter_center.mdl" : "Retail"
+		"models/props/laser_emitter.mdl" : "Retail Offset"
 	]
-	spawnflags(flags) = 
+	startactive(choices) : "Start Active" : 1 =
 	[
-		1 : "[1] Start On" : 0
-		16: "[16] StartSparks" : 0
-		32: "[32] EndSparks" : 0
-		64: "[64] Decal End" : 0
+		0 : "No"
+		1 : "Yes"
+	]
+
+	rendermode(choices) : "Render Mode" : 0 : "Used to set a non-standard rendering mode on this entity. See also 'FX Amount' and 'FX Color'. \n* Color & Texture = src*a+dest*(1-a)\n* Glow = src*a + dest, fixed on screen for sprites\n* Solid = Performs alphatest transparency\n* Additive = src*a + dest\n* Additive FF = blend between sprite nimation frames\n* Alpha Add = src + dest*(1-a)\n* World Space Glow = src*a + dest" =
+	[
+		0: "Normal"
+		1: "Color"
+		2: "Texture"
+		3: "Glow"
+		4: "Solid"
+		5: "Additive"
+		7: "Additive Fractional Frame"
+		8: "Additive Alpha"
+		9: "World Space Glow"
+		10: "Don't Render"
 	]
 
 	// Inputs
-	input TurnOn(void) : "Turns the laser on."
-	input TurnOff(void) : "Turns the laser off."
-	input Toggle(void) : "Toggles the laser between on and off."
-	input SetTarget(target_destination) : "Sets the laser's target."
-	
-	// Outputs
-	output OnTouchedByEntity(void) : "Fired when an entity touches the laser. Please note this fires for each frame the entity is touching, unlike env_beam."
+	input Toggle(void) : "Toggle the laser on and off."
+	input TurnOn(void) : "Turn the laser on."
+	input TurnOff(void) : "Turn the laser off."
 ]
 
 @PointClass base(Targetname, Parentname, Angles ) studio() = prop_floor_button :

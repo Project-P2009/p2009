@@ -134,4 +134,5 @@ game_sounds_manifest
 	"precache_file"		"scripts/npc_sounds_glados.txt"
 	
 	"precache_file"		"scripts/music.txt"
+	"precache_file"		"scripts/game_sounds_p2009.txt"
 }
