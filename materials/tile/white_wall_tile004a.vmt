@@ -3,6 +3,7 @@ LightmappedGeneric
 $baseTexture "Tile/white_wall_tile004a"
 $surfaceprop concrete
 $bumpmap "Tile/white_wall_tile004a_normal"
+$ssbump 1
 
 $normalmapalphaenvmapmask 1
 $envmapcontrast 1
