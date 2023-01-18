@@ -1,6 +1,6 @@
 // Created by Crowbar 0.72
 
-$modelname "reflection_cube.mdl"
+$modelname "props/reflection_cube.mdl"
 
 $bodygroup "Body"
 {

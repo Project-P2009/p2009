@@ -495,7 +495,7 @@
 [
 ]
 
-@PointClass base(Targetname, Parentname, Angles) studioprop() = prop_laser_catcher : 
+@PointClass base(Targetname, Parentname, Angles, DXLevelChoice, BaseFadeProp, RenderFields) studioprop() = prop_laser_catcher : 
 "Discouragement Beam Catcher that detects a laser, absorbing the beam. The entity will fire outputs when struck and unstruck."
 [
 	model(choices) : "[H] Model to show in hammer" : "models/props/combine_laser_catcher.mdl" =
@@ -519,6 +519,13 @@
 		10: "Don't Render"
 	]
 
+	solid(choices) : "Collisions" : 6 =
+	[
+		0: "Not Solid"
+		2: "Use Bounding Box"
+		6: "Use VPhysics"
+	]
+
 	idle_anim(string) : "Idle animation" : "idle" : "Animation to play while the catcher is inactive."
 	active_anim(string) : "Activated animation" : "spin" : "Animation to play while the catcher is active."
 
@@ -527,7 +534,7 @@
 	output OnUnpowered(void) : "Fired when a laser has stopped hitting the target."
 ]
 
-@PointClass base(Targetname, Parentname, Angles) studioprop() = prop_laser_emitter : 
+@PointClass base(Targetname, Parentname, Angles, DXLevelChoice, BaseFadeProp, RenderFields) studioprop() = prop_laser_emitter : 
 "A Thermal Discouragement Beam that will move through portals, redirect using Redirection Cubes and reflect off of Reflection Gel."
 [
 	model(choices) : "Model" : "models/props/combine_laser_emitter.mdl" =
@@ -538,8 +545,8 @@
 	]
 	startactive(choices) : "Start Active" : 1 =
 	[
-		0 : "No"
-		1 : "Yes"
+		0: "No"
+		1: "Yes"
 	]
 
 	rendermode(choices) : "Render Mode" : 0 : "Used to set a non-standard rendering mode on this entity. See also 'FX Amount' and 'FX Color'. \n* Color & Texture = src*a+dest*(1-a)\n* Glow = src*a + dest, fixed on screen for sprites\n* Solid = Performs alphatest transparency\n* Additive = src*a + dest\n* Additive FF = blend between sprite nimation frames\n* Alpha Add = src + dest*(1-a)\n* World Space Glow = src*a + dest" =
@@ -554,6 +561,13 @@
 		8: "Additive Alpha"
 		9: "World Space Glow"
 		10: "Don't Render"
+	]
+
+	solid(choices) : "Collisions" : 6 =
+	[
+		0: "Not Solid"
+		2: "Use Bounding Box"
+		6: "Use VPhysics"
 	]
 
 	// Inputs
@@ -562,36 +576,9 @@
 	input TurnOff(void) : "Turn the laser off."
 ]
 
-// Alternative name for "prop_laser_emitter"
-@PointClass base(Targetname, Parentname, Angles) studioprop() = env_portal_laser : 
+@PointClass base(Targetname, Parentname, Angles) = env_portal_laser : 
 "A Thermal Discouragement Beam that will move through portals, redirect using Redirection Cubes and reflect off of Reflection Gel."
 [
-	model(choices) : "Model" : "models/props/combine_laser_emitter.mdl" =
-	[
-		"models/props/combine_laser_emitter.mdl" : "Standard"
-		"models/props/laser_emitter_center.mdl" : "Retail"
-		"models/props/laser_emitter.mdl" : "Retail Offset"
-	]
-	startactive(choices) : "Start Active" : 1 =
-	[
-		0 : "No"
-		1 : "Yes"
-	]
-
-	rendermode(choices) : "Render Mode" : 0 : "Used to set a non-standard rendering mode on this entity. See also 'FX Amount' and 'FX Color'. \n* Color & Texture = src*a+dest*(1-a)\n* Glow = src*a + dest, fixed on screen for sprites\n* Solid = Performs alphatest transparency\n* Additive = src*a + dest\n* Additive FF = blend between sprite nimation frames\n* Alpha Add = src + dest*(1-a)\n* World Space Glow = src*a + dest" =
-	[
-		0: "Normal"
-		1: "Color"
-		2: "Texture"
-		3: "Glow"
-		4: "Solid"
-		5: "Additive"
-		7: "Additive Fractional Frame"
-		8: "Additive Alpha"
-		9: "World Space Glow"
-		10: "Don't Render"
-	]
-
 	// Inputs
 	input Toggle(void) : "Toggle the laser on and off."
 	input TurnOn(void) : "Turn the laser on."
@@ -704,4 +691,8 @@
 
 	// Outputs
 	output OnCatapulted(void) : "The object has been launched, or passes the Threshold Check and Entry Angle Tolerance."
+]
+
+@PointClass base(Targetname, Parentname, Angles) size(-4 -4 -4, 4 4 4) = laser_test
+[
 ]
