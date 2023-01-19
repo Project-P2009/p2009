@@ -722,11 +722,14 @@
 	upperthreshold(float) : "Upper Threshold" : "0.30" : "Flung object must be within this percentage value in order to activate fling. Specify a value between [0...1] (default is .30). This is only used if Use Threshold Check is set to yes."
 	entryangletolerance(float) : "Entry Angle Tolerance" : "0.0" : "Flung object's velocity must be pointing this much at the target. Specify a value between [-1...1] 1 means exactly, 0 means within 180 degrees -1 means any angle is accepted. This is only used if Use Threshold Check is set to yes."
 
+	physicsPropMassMultiplier(float) : "Physics Object Mass multiplier" : "1.0" : "Mass multiplier used in calculating the launch velocity"
+
 	// Inputs
 	input SetPlayerSpeed(float) : "Set the speed to launch the player at."
 	input SetPhysicsSpeed(float) : "Set the speed to launch the physics objects at."
 	input SetLaunchTarget(string) : "Set the entity to try hit when launched."
 	input SetExactVelocityChoiceType(integer) : "Set the Exact Solution Method."
+	input SetMassMultiplier(float) : "Set the mass multiplier used for calculating launch velocity for physics props."
 
 	// Outputs
 	output OnCatapulted(void) : "The object has been launched, or passes the Threshold Check and Entry Angle Tolerance."
