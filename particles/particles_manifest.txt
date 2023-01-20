@@ -62,6 +62,7 @@ particles_manifest
 	"file"		"particles/glados.pcf"
 	"file"		"particles/neurotoxins.pcf"
 	"file"		"particles/finale_fx.pcf"
+	"file"		"particles/slowfield.pcf"
 
 	// Mapbase particles - Add these to your own mod's particle manifest file (or copy this file)
 	"file"		"particles/rain_fx.pcf"
