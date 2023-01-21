@@ -1,4 +1,4 @@
-"Laser.Ambience"
+"Laser.Activate"
 {
     "wave" "world\laser_activation_01.wav"
     "volume" "0.4"
