@@ -1,0 +1,7 @@
+Unlitgeneric
+{
+    $basetexture "models/portals/dummy-blue"
+    $ignorez 1
+    $translucent 1
+    $model 1
+}

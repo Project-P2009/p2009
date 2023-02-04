@@ -42,51 +42,6 @@
 [
 ]
 
-@PointClass base(Targetname, Parentname, Angles) studio("models/props/p1_door.mdl") = prop_testchamber_door :
-"Test chamber door entity."
-[
-	lightingorigin(target_destination) : "Lighting Origin" : "" : "Select an info_lighting to specify a location to sample lighting from for all gibs spawned by this shooter, instead of their own origins."
-
-	AreaPortalWindow(target_destination) : "Area Portal Window Name" : "" : "The name of an area portal window that is controlled by the door."
-	UseAreaPortalFade(boolean) : "Fade Area Portal?" : 0 : "If the area portal should use the specified fade distances to fade out."
-	AreaPortalFadeStart(float) : "Fade Start Distance" : 0 : "The distance at which the area portal starts fading out."
-	AreaPortalFadeEnd(float) : "Fade End Distance" : 0 : "The distance at which the area portal turns completely opaque."
-
-	input Open(void) : "Open the door and cause the portal to activate."
-	input Close(void) : "Close the door and cause the portal to deactivate."
-	input Lock(void) : "Locking a door will prevent the Open or Close inputs from doing anything."
-	input Unlock(void) : "If locked, unocking a door will allow the Open or Close inputs to function."
-
-	output OnOpen(void) : "Called when the door has started its open animation."
-	output OnClose(void) : "Called when the door has started its close animation."
-	output OnFullyOpen(void) : "Called when the door has finished its open animation."
-	output OnFullyClosed(void) : "Called when the door has finished its close animation."
-]
-
-@BaseClass = LinkedPortalDoor : "An entity that can be linked to another door and create a passage between them dynamically."
-[
-	partnername(target_destination) : "Linked Partner" : : "Another 'prop_linked_portal_door' entity which will link to this one."
-
-	input SetPartner(string) : "Set a new partner door."
-	input Open(void) : "Open the door and cause the portal to activate."
-	input Close(void) : "Close the door and cause the portal to deactivate."
-
-	output OnOpen(void) : "Called when the door has started its open animation."
-	output OnClose(void) : "Called when the door has started its close animation."
-	output OnEntityTeleportFromMe(void)		: "When any entity is teleported from this portal to the linked partner."
-	output OnPlayerTeleportFromMe(void)		: "When the player is teleported from this portal to the linked partner."
-	output OnEntityTeleportToMe(void)		: "When any entity is teleported from this linked partner to the portal."
-	output OnPlayerTeleportToMe(void)		: "When the player is teleported from this linked partner to the portal."
-]
-
-@PointClass base(Targetname, Parentname, Angles, LinkedPortalDoor) studio("models/editor/axis_helper_thick.mdl") line(255 255 0, targetname, partnername) = linked_portal_door :
-"A door which is linked by a portal to another 'linked_portal_door' entity."
-[
-	width(integer) : "Width" : 128 : "Width of the desired portal."
-	height(integer) : "Height" : 128 : "Height of the desired portal."
-	startactive(boolean) : "Start Active" : 0 : "Whether to start the linkage as active from the start."
-]
-
 @PointClass base(CombineBallSpawners, Parentname, Targetname) = point_energy_ball_launcher :
 	"Launches energy balls."
 [
@@ -763,40 +718,28 @@
 	output OnCatapulted(void) : "The object has been launched, or passes the Threshold Check and Entry Angle Tolerance."
 ]
 
-@PointClass base(Targetname, Parentname, Angles) studio("models/props/indicator_panel.mdl")
- = prop_indicator_panel: "Checkmark indicator or timer panel"
- [
-	skin(choices) : "Panel type" : 0 : "Specifiy the indicator panel's type" =
-	[
-		0: "Checkmark"
-		1: "Timer"
-	]
-	startchecked(choices) : "Initial state" : 0 : "Set the initial state of the indicator panel" =
-	[
-		0: "Not checked"
-		1: "Checked"
-	]
-	playTimerSound(choices) : "Play timer sound" : 0 : "Plays ticking sound while counting down" =
-	[
-		0: "No"
-		1: "Yes"
-	]
-	duration(integer) : "Timer duration" : 4 : "Timer duration in seconds"
-	indicatorlights(target_destination) : "Indicator lights" : "" : "Indicator light overlays and brushes"
+@PointClass base(prop_portal) studio("models/editor/angle_helper.mdl")
+= linked_portal_door: "Linked resizable square portals."
+[
+	LinkageGroupID(integer) : "Portal pair ID that it belongs to" : 1
+]
 
+@PointClass base(prop_dynamic) studio("models/props/p1_door.mdl")
+= prop_testchamber_door: "Testchamber door entity."
+[
 	// Inputs
-	input Check(void) : "Set indicator status to 'checked'"
-	input Uncheck(void) : "Set indicator status to 'not checked' or if it's a timer, cancel the countdown."
-	input SetTimerDuration(integer) : "Change timer duration"
-	input StartTimer(void) : "Start timer countdown"
-	input ResetTimer(void) : "Reset current timer"
+	input Open(void) : "Open the door."
+	input Close(void) : "Close the door."
 
 	// Outputs
-	output OnTimerStarted(void) : "Timer started to count down"
-	output OnTimerFinished(void) : "Timer has finished counting down"
- ]
+	output OnClose(void) : "The door is closing."
+	output OnFullyClosed(void) : "The door finished closing."
+	output OnOpen(void) : "The door is opening."
+	output OnFullyOpen(void) : "The door finished opening."
+]
 
-@PointClass base(prop_portal) studio("models/editor/axis_helper.mdl") = linked_portal_door : "A square portal"
+@PointClass base(prop_testchamber_door) studio("models/props/p1_door.mdl")
+= prop_linked_portal_door: "Testchamber door entity with square portal attached."
 [
-	
+	LinkageGroupID(integer) : "Portal pair ID that it belongs to" : 1
 ]
