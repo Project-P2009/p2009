@@ -721,25 +721,67 @@
 @PointClass base(prop_portal) studio("models/editor/angle_helper.mdl")
 = linked_portal_door: "Linked resizable square portals."
 [
-	LinkageGroupID(integer) : "Portal pair ID that it belongs to" : 1
+	LinkageGroupID(integer) : "Portal pair ID that it belongs to" : 1 : "Don't use linkage ID 0, otherwise the portalgun will relocate the world portals."
 ]
 
-@PointClass base(prop_dynamic) studio("models/props/p1_door.mdl")
-= prop_testchamber_door: "Testchamber door entity."
+@PointClass base(prop_dynamic) 
+	sphere(fademindist)
+	sphere(fademaxdist)
+	studioprop("models/props/p1_door.mdl")
+	line(255 255 0, targetname, areaPortalWindow)
+	line(255 255 0, targetname, lightingorigin)
+	sphere(AreaPortalFadeStart)
+	sphere(AreaPortalFadeEnd)
+= prop_testchamber_door: "Portal Door."
 [
+	lightingorigin(target_destination) : "Lighting Origin" : : "Select an info_lighting to specify a location to sample lighting from for this door, instead of the origins."
+	areaportalwindow(target_destination) : "Area Portal Window Name" : : "The name of an area portal window that is controlled by the door. When closed, the window will be forced shut"
+	useareaportalfade(boolean) : "Fade Area Portal?" : 0 : "If the area portal should use the specified fade distances to fade out. Otherwise, it will be set to a distance of 10000 (effectively infinite)."
+	areaportalfadestart(float) : "Fade Start Distance" : 0 : "The distance at which the area portal starts fading out."
+	areaportalfadeend(float) : "Fade End Distance" : 0 : "The distance at which the area portal turns completely opaque."
+
+	OpeningSound(sound) : "Opening Sound" : "" : "Sound to play while the door is opening."
+	OpenStopSound(sound) : "Open Stop Sound" : "Portal.doorclose" : "Sound to play when the door stops opening."
+	ClosingSound(sound) : "Closing Sound" : "" : "Sound to play while the door is closing."
+	CloseStopSound(sound) : "Open Stop Sound" : "Portal.doorclose" : "Sound to play when the door stops opening."
+
 	// Inputs
-	input Open(void) : "Open the door."
-	input Close(void) : "Close the door."
+	input Open(void) : "Open the door and cause the areaportal to return to fading."
+	input Close(void) : "Close the door and cause the areaportal to close."
+	input LockOpen(void) : "Open the door and lock it in that state, so it will ignore further inputs."
+	input Lock(void) : "Locking a door will prevent the Open or Close inputs from doing anything."
+	input Unlock(void) : "If locked, unlocking a door will allow the Open or Close inputs to function."
 
 	// Outputs
-	output OnClose(void) : "The door is closing."
-	output OnFullyClosed(void) : "The door finished closing."
-	output OnOpen(void) : "The door is opening."
-	output OnFullyOpen(void) : "The door finished opening."
+	output OnOpen(void) : "Called when the door has started its open animation."
+	output OnClose(void) : "Called when the door has started its close animation."
+	output OnFullyOpen(void) : "Called when the door has finished its open animation."
+	output OnFullyClosed(void) : "Called when the door has finished its close animation."
 ]
 
-@PointClass base(prop_testchamber_door) studio("models/props/p1_door.mdl")
-= prop_linked_portal_door: "Testchamber door entity with square portal attached."
+@PointClass base(prop_testchamber_door) studioprop("models/props/p1_door.mdl")
+line(255 255 0, targetname, LinkedPair)
+= prop_linked_portal_door: "Linked resizable square portals."
 [
-	LinkageGroupID(integer) : "Portal pair ID that it belongs to" : 1
+	LinkedPair(target_destination) : "Linked door pair" : : "Door on the otherside to open and close with this one."
+	LinkageGroupID(integer) : "Portal pair ID that it belongs to" : 1 : "Don't use linkage ID 0, otherwise the portalgun will relocate the world portals."
+	width(float) : "Portal width" : 64 : "Width of the world portal"
+	height(float) : "Portal height" : 54 : "Height of the world portal"
+]
+
+@PointClass iconsprite("editor/func_instance_io_proxy.vmt")
+= func_instance_io_proxy: "Place one copy of this entity inside of an instance.  Sending messages to entities inside the instance from the Proxy's OnProxyRelay output will allow you to trigger these entities from outside the instance by sending messages to the func_instance.  Send the ProxyRelay message from entities inside the instance to the proxy and you will be able to use these events to send messages to other entities outside the instance from the func_instance. NOTE: The instance, the proxy, and all entities involved should be named descriptively."
+[
+	targetname(target_source) : "Name" : "proxy" : "The name that other entities refer to this entity by."
+
+	// Inputs
+	input ProxyRelay(string) : "This message will get relayed and will be available from the instance."
+	input ProxyRelay1(string) : "Added by the compiler, this is used internally to connect the outputs."
+	input ProxyRelay2(string) : "Added by the compiler, this is used internally to connect the outputs."
+	input ProxyRelay3(string) : "Added by the compiler, this is used internally to connect the outputs."
+	input ProxyRelay4(string) : "Added by the compiler, this is used internally to connect the outputs."
+	input ProxyRelay5(string) : "Added by the compiler, this is used internally to connect the outputs."
+
+	// Outputs
+	output OnProxyRelay(void) : "A message from outside can trigger this to cause something to happen in the instance."
 ]
