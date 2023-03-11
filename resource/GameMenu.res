@@ -5,71 +5,64 @@
 {
 	"0"
 	{
-		"label"	"New Game"
+		"label"	"NEW GAME"
 		"command"	"OpenNewGameDialog"
 		"ingameorder"	"0"
 	}
 	"1"
 	{
-		"label"	"Load Game"
+		"label"	"LOAD GAME"
 		"command"	"OpenLoadGameDialog"
 		"ingameorder"	"1"
 	}
 	"2"
 	{
-		"label"	"Save Game"
+		"label"	"SAVE GAME"
 		"command"	"OpenSaveGameDialog"
 		"ingameorder"	"2"
 		"onlyingame"	"1"
 	}
 	"3"
 	{
-		"label"	"[DEV] PRESS HERE FOR A SURPRISE"
-		"command"	"engine npc_create npc_antlionguard;"
+		"label"	"DEVELOPER COMMENTARY"
+		"command"	"OpenLoadSingleplayerCommentaryDialog"
 		"ingameorder"	"3"
-		"onlyingame"	"1"
 	}
 	"4"
 	{
-		"label"	"Screenshot Accurate"
-		"command"	"engine mat_setvideomode 1152 864 1;default_fov 75;fov_desired 75;mat_antialias 2;"
+		"label"	"BONUS MAPS"
+		"command"	"OpenBonusMapsDialog"
 		"ingameorder"	"4"
-		"nomulti"	"1"
 	}
 	"5"
 	{
-		"label"	"Windowed"
-		"command"	"engine mat_setvideomode 1600 900 1"
+		"label"	"4:3 VID MODE"
+		"command"	"engine mat_setvideomode 1152 864 1;default_fov 75;fov_desired 75;mat_antialias 2;"
 		"ingameorder"	"5"
+		"nomulti"	"1"
 	}
 	"6"
 	{
-		"label"	"Developer Console"
-		"command"	"engine toggleconsole"
+		"label"	"WINDOWED VID MODE"
+		"command"	"engine mat_setvideomode 1600 900 1"
 		"ingameorder"	"6"
 	}
 	"7"
 	{
-		"label"	"Bonus Maps"
-		"command"	"OpenBonusMapsDialog"
+		"label"	"CONSOLE"
+		"command"	"engine toggleconsole"
 		"ingameorder"	"7"
 	}
 	"8"
 	{
-		"label"	"Dev Commentary"
-		"command"	"OpenLoadSingleplayerCommentaryDialog"
+		"label"	"OPTIONS"
+		"command"	"OpenOptionsDialog"
 		"ingameorder"	"8"
 	}
 	"9"
 	{
-		"label"	"Options"
-		"command"	"OpenOptionsDialog"
-		"ingameorder"	"9"
-	}
-	"10"
-	{
-		"label"	"Exit"
+		"label"	"EXIT"
 		"command"	"Quit"
-		"ingameorder"	"10"
+		"ingameorder"	"9"
 	}
 }
