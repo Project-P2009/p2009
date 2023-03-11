@@ -1,0 +1,8 @@
+LightmappedGeneric
+{
+$translucent 1
+$basetexture "overlays/overlay_playtest"
+$decal 1
+"%keywords" p2009
+$selfillum 0.9
+}
