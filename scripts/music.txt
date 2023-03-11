@@ -6,6 +6,14 @@
 	"wave"	"*music/SelfEsteemBroken.wav"
 }
 
+"mus.selfesteem_radio"
+{
+	"channel"	"CHAN_VOICE"
+	"volume"	"4.0"
+	"soundlevel"	"SNDLVL_NONE"
+	"wave"	"*music/stillalive_radio.wav"
+}
+
 "mus.triplelaser_l1"
 {
 	"channel"	"CHAN_VOICE"
