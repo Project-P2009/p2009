@@ -24,7 +24,7 @@
 	}
 	"3"
 	{
-		"label"	"DEVELOPER COMMENTARY"
+		"label"	"DEV COMMENTARY"
 		"command"	"OpenLoadSingleplayerCommentaryDialog"
 		"ingameorder"	"3"
 	}
@@ -43,26 +43,20 @@
 	}
 	"6"
 	{
-		"label"	"WINDOWED VID MODE"
-		"command"	"engine mat_setvideomode 1600 900 1"
+		"label"	"CONSOLE"
+		"command"	"engine toggleconsole"
 		"ingameorder"	"6"
 	}
 	"7"
 	{
-		"label"	"CONSOLE"
-		"command"	"engine toggleconsole"
+		"label"	"OPTIONS"
+		"command"	"OpenOptionsDialog"
 		"ingameorder"	"7"
 	}
 	"8"
 	{
-		"label"	"OPTIONS"
-		"command"	"OpenOptionsDialog"
-		"ingameorder"	"8"
-	}
-	"9"
-	{
 		"label"	"EXIT"
 		"command"	"Quit"
-		"ingameorder"	"9"
+		"ingameorder"	"8"
 	}
 }
