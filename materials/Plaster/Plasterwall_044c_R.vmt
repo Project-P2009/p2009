@@ -1,8 +1,0 @@
-LightMappedGeneric
-{
-$basetexture "plaster/Plasterwall_044c_R_Albedo"
-$surfaceprop default
-$bumpmap "plaster/Plasterwall_044c_R_Normal"
-"%keywords" MRT
-"%noportal" 1
-}
