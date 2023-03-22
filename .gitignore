@@ -17,3 +17,4 @@ GameState.txt
 *.pdb
 *.prt
 maps_src/*.bsp
+content/maps/*.bsp
