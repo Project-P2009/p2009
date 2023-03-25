@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8864"
-	"mapversion" "96"
+	"mapversion" "135"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -72,7 +72,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "96"
+	"mapversion" "135"
 	"classname" "worldspawn"
 	"chaptertitlenomessage" "1"
 	"detailmaterial" "detail/detailsprites"
@@ -3740,10 +3740,10 @@ world
 	}
 	group
 	{
-		"id" "934"
+		"id" "1049"
 		editor
 		{
-			"color" "224 141 0"
+			"color" "178 203 0"
 			"visgroupshown" "1"
 			"visgroupautoshown" "1"
 		}
@@ -3758,64 +3758,22 @@ world
 			"visgroupautoshown" "1"
 		}
 	}
-}
-entity
-{
-	"id" "785"
-	"classname" "prop_linked_portal_door"
-	"angles" "0 180 0"
-	"CloseStopSound" "Portal.doorclose"
-	"fademindist" "-1"
-	"fadescale" "1"
-	"height" "54"
-	"LinkageGroupID" "2"
-	"LinkedPair" "door2"
-	"MaxAnimTime" "10"
-	"MinAnimTime" "5"
-	"model" "models/props/p1_door.mdl"
-	"modelscale" "1.0"
-	"OpenStopSound" "Portal.doorclose"
-	"renderamt" "255"
-	"rendercolor" "255 255 255"
-	"skin" "0"
-	"solid" "6"
-	"targetname" "door"
-	"width" "64"
-	"origin" "320 384 0"
-	editor
+	group
 	{
-		"color" "224 141 0"
-		"groupid" "934"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 2000]"
+		"id" "1106"
+		editor
+		{
+			"color" "178 203 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
 	}
 }
 entity
 {
-	"id" "894"
-	"classname" "logic_branch"
-	"targetname" "branch_toggle_door"
-	connections
-	{
-		"OnFalse" "door,Close,,0,-1"
-		"OnTrue" "door,Open,,0,-1"
-	}
-	"origin" "288 288 56"
-	editor
-	{
-		"color" "224 141 0"
-		"groupid" "934"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 1000]"
-	}
-}
-entity
-{
-	"id" "891"
+	"id" "1052"
 	"classname" "prop_interactable"
-	"angles" "0 180 0"
+	"angles" "0 270 0"
 	"DisableBoneFollowers" "0"
 	"disableflashlight" "0"
 	"disablereceiveshadows" "0"
@@ -3856,188 +3814,16 @@ entity
 	"viewhideflags" "0"
 	connections
 	{
-		"OnPressed" "branch_toggle_door,ToggleTest,,0,-1"
+		"OnPressed" "lportal1,SetPartner,lportal3,0,0"
 	}
-	"origin" "288 288 0"
+	"origin" "80 480 0"
 	editor
 	{
-		"color" "224 141 0"
-		"groupid" "934"
+		"color" "178 203 0"
+		"groupid" "1049"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 500]"
-	}
-}
-entity
-{
-	"id" "822"
-	"classname" "prop_linked_portal_door"
-	"angles" "0 180 0"
-	"CloseStopSound" "Portal.doorclose"
-	"fademindist" "-1"
-	"fadescale" "1"
-	"height" "54"
-	"LinkageGroupID" "2"
-	"MaxAnimTime" "10"
-	"MinAnimTime" "5"
-	"model" "models/props/p1_door.mdl"
-	"modelscale" "1.0"
-	"OpenStopSound" "Portal.doorclose"
-	"renderamt" "255"
-	"rendercolor" "255 255 255"
-	"skin" "0"
-	"solid" "6"
-	"targetname" "door2"
-	"width" "64"
-	"origin" "320 192 0"
-	editor
-	{
-		"color" "224 141 0"
-		"groupid" "934"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 2000]"
-	}
-}
-entity
-{
-	"id" "602"
-	"classname" "weapon_portalgun"
-	"angles" "0 0 0"
-	"CanFirePortal1" "1"
-	"CanFirePortal2" "1"
-	"fademindist" "-1"
-	"fadescale" "1"
-	"renderamt" "255"
-	"rendercolor" "255 255 255"
-	"origin" "136 -448 6.73491"
-	editor
-	{
-		"color" "0 0 200"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 500]"
-	}
-}
-entity
-{
-	"id" "235"
-	"classname" "prop_dynamic"
-	"angles" "90 0 0"
-	"disableshadows" "1"
-	"fademindist" "-1"
-	"fadescale" "1"
-	"MaxAnimTime" "10"
-	"MinAnimTime" "5"
-	"model" "models/props_lights/light_panel_128_001.mdl"
-	"modelscale" "1.0"
-	"renderamt" "255"
-	"rendercolor" "255 255 255"
-	"skin" "2"
-	"solid" "6"
-	"origin" "256 256 256"
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 -13268]"
-	}
-}
-entity
-{
-	"id" "228"
-	"classname" "prop_dynamic"
-	"angles" "0 90 0"
-	"fademindist" "-1"
-	"fadescale" "1"
-	"MaxAnimTime" "10"
-	"MinAnimTime" "5"
-	"model" "models/props/p1_door.mdl"
-	"modelscale" "1.0"
-	"renderamt" "255"
-	"rendercolor" "255 255 255"
-	"skin" "0"
-	"solid" "6"
-	"origin" "128 -512 0"
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 -13768]"
-	}
-}
-entity
-{
-	"id" "225"
-	"classname" "info_player_start"
-	"angles" "0 90 0"
-	"origin" "128 -448 0"
-	editor
-	{
-		"color" "0 255 0"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 -14268]"
-	}
-}
-entity
-{
-	"id" "296"
-	"classname" "light"
-	"_light" "245 222 188 500"
-	"_lightHDR" "-1 -1 -1 1"
-	"_lightscaleHDR" "1"
-	"_quadratic_attn" "1"
-	"origin" "256 256 288"
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 -6768]"
-	}
-}
-entity
-{
-	"id" "326"
-	"classname" "prop_dynamic"
-	"angles" "90 0 0"
-	"fademindist" "-1"
-	"fadescale" "1"
-	"MaxAnimTime" "10"
-	"MinAnimTime" "5"
-	"model" "models/props_lights/light_panel_64_001.mdl"
-	"modelscale" "1.0"
-	"renderamt" "255"
-	"rendercolor" "255 255 255"
-	"skin" "1"
-	"solid" "6"
-	"origin" "128 -96 256"
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 -6268]"
-	}
-}
-entity
-{
-	"id" "383"
-	"classname" "light"
-	"_light" "145 166 175 400"
-	"_lightHDR" "-1 -1 -1 1"
-	"_lightscaleHDR" "1"
-	"_quadratic_attn" "1"
-	"origin" "128 -96 288"
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 -6768]"
 	}
 }
 entity
@@ -4047,10 +3833,8 @@ entity
 	"targetname" "branch_toggle_portals"
 	connections
 	{
-		"OnFalse" "lportal1,SetActivatedState,1,0,-1"
-		"OnFalse" "lportal2,SetActivatedState,1,0,-1"
-		"OnTrue" "lportal2,SetActivatedState,0,0,-1"
-		"OnTrue" "lportal1,SetActivatedState,0,0,-1"
+		"OnFalse" "lportal1,SetActivatedState,0,0,-1"
+		"OnTrue" "lportal1,SetActivatedState,1,0,-1"
 	}
 	"origin" "32 288 56"
 	editor
@@ -4121,19 +3905,157 @@ entity
 }
 entity
 {
-	"id" "850"
-	"classname" "linked_portal_door"
-	"Activated" "1"
-	"angles" "0 0 0"
-	"height" "64"
-	"LinkageGroupID" "1"
-	"targetname" "lportal1"
-	"width" "64"
-	"origin" "0 192 56"
+	"id" "1107"
+	"classname" "logic_branch"
+	"targetname" "branch_toggle_portal_doors"
+	connections
+	{
+		"OnFalse" "door1,Close,,0,-1"
+		"OnTrue" "door1,Open,,0,-1"
+	}
+	"origin" "448 352 56.2551"
 	editor
 	{
 		"color" "178 203 0"
-		"groupid" "939"
+		"groupid" "1106"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 1000]"
+	}
+}
+entity
+{
+	"id" "1109"
+	"classname" "prop_interactable"
+	"angles" "0 180 0"
+	"DisableBoneFollowers" "0"
+	"disableflashlight" "0"
+	"disablereceiveshadows" "0"
+	"disableshadows" "0"
+	"EFlags" "0"
+	"ExplodeDamage" "0"
+	"ExplodeRadius" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"HoldAnimation" "0"
+	"InSequence" "down"
+	"Locked" "0"
+	"MaxAnimTime" "10"
+	"maxdxlevel" "0"
+	"MinAnimTime" "5"
+	"mindxlevel" "0"
+	"model" "models/props/switch001.mdl"
+	"modelscale" "1.0"
+	"OutSequence" "up"
+	"PerformanceMode" "0"
+	"PressedSound" "Portal.button_down"
+	"pressuredelay" "0"
+	"RandomAnimation" "0"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"renderfx" "0"
+	"rendermode" "0"
+	"ResetSound" "Portal.button_up"
+	"SetBodyGroup" "0"
+	"SetCooldown" "1.0"
+	"skin" "0"
+	"solid" "6"
+	"spawnflags" "512"
+	"updatechildren" "0"
+	"use_maxs" "0 0 0"
+	"use_mins" "-0 -0 -0"
+	"viewhideflags" "0"
+	connections
+	{
+		"OnPressed" "branch_toggle_portal_doors,ToggleTest,,0,-1"
+	}
+	"origin" "448 352 0.255119"
+	editor
+	{
+		"color" "178 203 0"
+		"groupid" "1106"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "235"
+	"classname" "prop_dynamic"
+	"angles" "90 0 0"
+	"disableshadows" "1"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"MaxAnimTime" "10"
+	"MinAnimTime" "5"
+	"model" "models/props_lights/light_panel_128_001.mdl"
+	"modelscale" "1.0"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"skin" "2"
+	"solid" "6"
+	"origin" "256 256 256"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -13268]"
+	}
+}
+entity
+{
+	"id" "225"
+	"classname" "info_player_start"
+	"angles" "0 90 0"
+	"origin" "128 -448 0"
+	editor
+	{
+		"color" "0 255 0"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -14268]"
+	}
+}
+entity
+{
+	"id" "228"
+	"classname" "prop_dynamic"
+	"angles" "0 90 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"MaxAnimTime" "10"
+	"MinAnimTime" "5"
+	"model" "models/props/p1_door.mdl"
+	"modelscale" "1.0"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"skin" "0"
+	"solid" "6"
+	"origin" "128 -512 0"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -13768]"
+	}
+}
+entity
+{
+	"id" "985"
+	"classname" "linked_portal_door"
+	"Activated" "0"
+	"angles" "0 0 0"
+	"height" "64"
+	"targetname" "lportal2"
+	"width" "64"
+	"origin" "0 192 64"
+	editor
+	{
+		"color" "220 30 220"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 0]"
@@ -4141,20 +4063,255 @@ entity
 }
 entity
 {
-	"id" "852"
+	"id" "1044"
 	"classname" "linked_portal_door"
-	"Activated" "1"
-	"angles" "0 0 0"
+	"Activated" "0"
+	"angles" "0 270 0"
 	"height" "64"
-	"LinkageGroupID" "1"
-	"PortalTwo" "1"
-	"targetname" "lportal2"
+	"targetname" "lportal3"
 	"width" "64"
-	"origin" "0 384 56"
+	"origin" "128 512 64"
 	editor
 	{
-		"color" "178 203 0"
-		"groupid" "939"
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1087"
+	"classname" "prop_linked_portal_door"
+	"angles" "0 180 0"
+	"CloseStopSound" "Portal.doorclose"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"height" "50"
+	"LinkedPair" "door2"
+	"MaxAnimTime" "10"
+	"MinAnimTime" "5"
+	"model" "models/props/portaldoor.mdl"
+	"modelscale" "1.0"
+	"OpenStopSound" "Portal.doorclose"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"solid" "6"
+	"targetname" "door1"
+	"width" "56"
+	"origin" "512 256 0"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "296"
+	"classname" "light"
+	"_light" "245 222 188 500"
+	"_lightHDR" "-1 -1 -1 1"
+	"_lightscaleHDR" "1"
+	"_quadratic_attn" "1"
+	"origin" "256 256 288"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -6768]"
+	}
+}
+entity
+{
+	"id" "326"
+	"classname" "prop_dynamic"
+	"angles" "90 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"MaxAnimTime" "10"
+	"MinAnimTime" "5"
+	"model" "models/props_lights/light_panel_64_001.mdl"
+	"modelscale" "1.0"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"skin" "1"
+	"solid" "6"
+	"origin" "128 -96 256"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -6268]"
+	}
+}
+entity
+{
+	"id" "383"
+	"classname" "light"
+	"_light" "145 166 175 400"
+	"_lightHDR" "-1 -1 -1 1"
+	"_lightscaleHDR" "1"
+	"_quadratic_attn" "1"
+	"origin" "128 -96 288"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -6768]"
+	}
+}
+entity
+{
+	"id" "602"
+	"classname" "weapon_portalgun"
+	"angles" "0 0 0"
+	"CanFirePortal1" "1"
+	"CanFirePortal2" "1"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"origin" "136 -448 6.73491"
+	editor
+	{
+		"color" "0 0 200"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "1134"
+	"classname" "prop_interactable"
+	"angles" "0 180 0"
+	"DisableBoneFollowers" "0"
+	"disableflashlight" "0"
+	"disablereceiveshadows" "0"
+	"disableshadows" "0"
+	"EFlags" "0"
+	"ExplodeDamage" "0"
+	"ExplodeRadius" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"HoldAnimation" "0"
+	"InSequence" "down"
+	"Locked" "0"
+	"MaxAnimTime" "10"
+	"maxdxlevel" "0"
+	"MinAnimTime" "5"
+	"mindxlevel" "0"
+	"model" "models/props/switch001.mdl"
+	"modelscale" "1.0"
+	"OutSequence" "up"
+	"PerformanceMode" "0"
+	"PressedSound" "Portal.button_down"
+	"pressuredelay" "0"
+	"RandomAnimation" "0"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"renderfx" "0"
+	"rendermode" "0"
+	"ResetSound" "Portal.button_up"
+	"SetBodyGroup" "0"
+	"SetCooldown" "1.0"
+	"skin" "0"
+	"solid" "6"
+	"spawnflags" "512"
+	"updatechildren" "0"
+	"use_maxs" "0 0 0"
+	"use_mins" "-0 -0 -0"
+	"viewhideflags" "0"
+	connections
+	{
+		"OnIn" "door1,SetPartner,door3,0,-1"
+	}
+	"origin" "448 160 0.255119"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 500]"
+	}
+}
+entity
+{
+	"id" "1093"
+	"classname" "prop_linked_portal_door"
+	"angles" "0 180 0"
+	"CloseStopSound" "Portal.doorclose"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"height" "50"
+	"MaxAnimTime" "10"
+	"MinAnimTime" "5"
+	"model" "models/props/portaldoor.mdl"
+	"modelscale" "1.0"
+	"OpenStopSound" "Portal.doorclose"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"solid" "6"
+	"targetname" "door2"
+	"width" "56"
+	"origin" "512 448 0"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "1097"
+	"classname" "prop_linked_portal_door"
+	"angles" "0 180 0"
+	"CloseStopSound" "Portal.doorclose"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"height" "50"
+	"MaxAnimTime" "10"
+	"MinAnimTime" "5"
+	"model" "models/props/portaldoor.mdl"
+	"modelscale" "1.0"
+	"OpenStopSound" "Portal.doorclose"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"solid" "6"
+	"targetname" "door3"
+	"width" "56"
+	"origin" "512 64 0"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "995"
+	"classname" "linked_portal_door"
+	"Activated" "0"
+	"angles" "0 0 0"
+	"height" "64"
+	"LinkedPair" "lportal2"
+	"targetname" "lportal1"
+	"width" "64"
+	"origin" "0 384 64"
+	editor
+	{
+		"color" "220 30 220"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 0]"
