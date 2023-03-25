@@ -718,10 +718,24 @@
 	output OnCatapulted(void) : "The object has been launched, or passes the Threshold Check and Entry Angle Tolerance."
 ]
 
-@PointClass base(prop_portal) studio("models/editor/angle_helper.mdl")
-= linked_portal_door: "Linked resizable square portals."
+@PointClass base(Targetname, Angles) studio("models/editor/angle_helper.mdl")
+line(255 255 0, targetname, LinkedPair)
+= linked_portal_door: "A door which is linked by a portal to another 'linked_portal_door' entity. Portal shots will pass through, and no effect appears at the edges."
 [
-	LinkageGroupID(integer) : "Portal pair ID that it belongs to" : 1 : "Don't use linkage ID 0, otherwise the portalgun will relocate the world portals."
+	LinkedPair(target_destination) : "Linked Partner" : : "Another 'linked_portal_door' entity which will link to this one."
+	width(integer) : "Half-Width  (G)" : 64 : "Half the width of the portal, on the Green axis."
+	height(integer) : "Half-Height (B)" : 64 : "Half the height of the portal, on the Blue axis."
+	Activated(choices) : "Start Activated" : 0 : "Whether to start the linkage as active from the start." =
+	[
+		0 : "Inactive"
+		1 : "Active"
+	]
+
+	// Inputs
+	input SetPartner(target_destination) : "Set a new partner door."
+	input Open(void) : "Open this portal and it's pair."
+	input Close(void) : "Close this portal and it's pair."
+	input SetActivatedState(bool)	: "An inactive portal will not be drawn and will not teleport entites"
 ]
 
 @PointClass base(prop_dynamic) 
@@ -761,12 +775,15 @@
 
 @PointClass base(prop_testchamber_door) studioprop("models/props/portaldoor.mdl")
 line(255 255 0, targetname, LinkedPair)
-= prop_linked_portal_door: "Linked resizable square portals."
+= prop_linked_portal_door: "A door which is linked by a portal to another 'prop_linked_portal_door' entity. This is premade at the correct size to allow portaling though the included door. It appears as a grey door."
 [
-	LinkedPair(target_destination) : "Linked door pair" : : "Door on the otherside to open and close with this one."
-	LinkageGroupID(integer) : "Portal pair ID that it belongs to" : 1 : "Don't use linkage ID 0, otherwise the portalgun will relocate the world portals."
-	width(float) : "Portal width" : 64 : "Width of the world portal"
-	height(float) : "Portal height" : 54 : "Height of the world portal"
+	model(studio) : "Model" : "models/props/portaldoor.mdl" : "Door model"
+	LinkedPair(target_destination) : "Linked Partner" : : "Pair door to open with this door."
+	width(integer) : "Half-Width  (G)" : 56 : "Half the width of the portal, on the Green axis."
+	height(integer) : "Half-Height (B)" : 50 : "Half the height of the portal, on the Blue axis."
+
+	// Inputs
+	input SetPartner(target_destination) : "Set a new partner door."
 ]
 
 // @PointClass iconsprite("editor/func_instance_io_proxy.vmt")
