@@ -1,29 +1,60 @@
-SDK_Water
+"LightmappedGeneric"
 {
-$forceexpensive 1
-$normalmap "liquids/water_river_normal_sharp"
-$flowmap "liquids/c3m2_hflowmap_a"
-$flow_normaluvscale 155.0
-$flow_worlduvscale 0.5
-$flow_timeintervalinseconds 0.2 
-$flow_uvscrolldistance 0.075 
-$flow_bumpstrength 0.4
-$flow_timescale 0.35
-$flow_noise_texture "liquids/water_noise"
-$flow_noise_scale 0.0005
-$flow_debug 0
-$refracttexture _rt_WaterRefraction
-$refractamount "0.25"
-$refracttint "{ 73 151 34 }"
-$abovewater 0
-$fogenable 1
-$fogstart 0
-$fogend 50
-$lightmapwaterfog 0
 
-$fogcolor "{ 22 26 9 }"
-$flashlighttint 200
-"%compilewater" 1
-"%tooltexture" "nature/water_frame01_normal"
-$surfaceprop slime
+	"$basetexture" "nature/toxicslime002b_color"
+
+//	"$selfillum" 1
+	"$surfaceprop" "slime"
+//	"$envmap" "env_cubemap"
+//	"$envmaptint" "[ .50 .45 .45 ]"
+//	"$envmapcontrast" "1"
+
+	"$reflecttexture" "_rt_WaterReflection"
+	"$reflectamount" 0.1
+	"$reflecttint" "{ 190 205 205 }"
+	"$reflectskyboxonly" 0
+
+	"%keywords" "portal"
+	"%compileSlime" 1
+	
+	"$fogenable" 1
+	"$fogcolor" "{ 51 58 20 }"
+	"$fogstart" 1.00
+	"$fogend" 100.00
+
+	">=DX90"
+	{
+		"$bumpmap"  "liquids/water_normal"
+		"$bumpmap2"  "liquids/water_normal"
+		"$bumpmask" "dev/flat_normal"
+	}
+
+	"<DX90"
+	{
+		"$bumpmap" "liquids/water_normal"
+	}
+	
+	"LightmappedGeneric_NoBump_DX8"
+	{
+		"$basetexture" "Nature/toxicslime002b_color"
+		"$basealphaenvmapmask" 1
+		"$envmaptint" "[ 0.1 0.08 0.08 ]"
+	}
+
+	"Proxies"
+	{
+		 
+		"TextureScroll"
+		{
+			"texturescrollvar" "$bumptransform"
+			"texturescrollrate" .05
+			"texturescrollangle" -35.00
+		}
+		"TextureScroll"
+		{
+			"texturescrollvar" "$basetexturetransform"
+			"texturescrollrate" .010
+			"texturescrollangle" -35.00
+		}
+	}
 }
