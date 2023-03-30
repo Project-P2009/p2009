@@ -6,11 +6,36 @@
 //
 // PRIORITY LEVELS
 //
+// MARINE
+// 150	dead... switch your dude
+// 145  disturbance triggered
+// 140	infested (self)
+// 135	infested (other)
+// 130	extinguish
+// 125	scanner
+// 123	dive
+// 120	boss battle
+// 115	friendly fire
+// 110	button usage
+// 105	door welding
+// 100	heal self
+// 95	heal other
+// 90	presumed combat
+// 85	clip usage
+// 80	offhand
+// 75	switch weapon
+// 70-73build sentry
+// 65	pick up item
+// 60	get weapon/ammo
+// 55	ammo bag
+// 50	melee attack
+// 45	shoot
+// 35	map/general
+// 30	movement
+// 20	reload
 //
-// NOTE: Zero priority lessons are NOT affected by , but NEVER affect priority
-// 00
-//
-//
+// NOTE: Zero (0) priority lessons are NOT affected by, but NEVER affect priority
+// 00	notice panic button, notice finale radio, explain disturbance, open/close door, failed to take pills, get money/health/power
 //
 // INSTANCE TYPES
 //
@@ -22,10 +47,20 @@
 //
 // FLAGS (use these to build an integer)
 //
-//#define LOCATOR_ICON_FX_NONE			0x00000000
-//#define LOCATOR_ICON_FX_PULSE_SLOW		0x00000001
-//#define LOCATOR_ICON_FX_PULSE_FAST		0x00000002
-//#define LOCATOR_ICON_FX_PULSE_URGENT		0x00000004
+// 0x00000000 LOCATOR_ICON_FX_NONE
+// 0x00000001 LOCATOR_ICON_FX_PULSE_SLOW
+// 0x00000002 LOCATOR_ICON_FX_PULSE_FAST
+// 0x00000004 LOCATOR_ICON_FX_PULSE_URGENT
+// 0x00000008 LOCATOR_ICON_FX_ALPHA_SLOW
+// 0x00000010 LOCATOR_ICON_FX_ALPHA_FAST
+// 0x00000020 LOCATOR_ICON_FX_ALPHA_URGENT
+// 0x00000040 LOCATOR_ICON_FX_SHAKE_NARROW
+// 0x00000080 LOCATOR_ICON_FX_SHAKE_WIDE
+// 0x00000100 LOCATOR_ICON_FX_STATIC
+// 0x00000200 LOCATOR_ICON_FX_NO_OFFSCREEN
+// 0x00000400 LOCATOR_ICON_FX_FORCE_CAPTION
+// 0x00000800 LOCATOR_ICON_FX_FADE_OUT
+// 0x00001000 LOCATOR_ICON_FX_FADE_IN
 //
 // 
 // CAPTION COLOR - supply a string in the format "rrr,ggg,bbb"  ex. "255,255,255" for white
@@ -34,6 +69,16 @@
 
 "instructor_lessons"
 {
+	"version number"
+	{
+		"priority"			"0"
+		"success_limit"		"1"	// increase this number to force a reset counts for everyone
+	}
+
+	//--------------------------------------------------------
+	// env_instructor_hint lesson
+	// This lesson listens for the event that is triggered by the map editor entity.
+	//--------------------------------------------------------
 	"Serverside Hint"
 	{
 		"priority"				"0"
@@ -49,7 +94,6 @@
 		"range"					"0"
 		"flags"					"0"
 		"binding"				""
-		"gamepad_binding"		""
 		"allow_nodraw_target"	"1"
 		"no_offscreen"			"0"
 		"force_caption"			"0"
@@ -80,7 +124,6 @@
 				"range ?set"				"float hint_range"
 				"flags ?set"				"int hint_flags"
 				"binding ?set"				"string hint_binding"
-				"gamepad_binding ?set"			"string hint_gamepad_binding"
 				"allow_nodraw_target ?set"		"bool hint_allow_nodraw_target"
 				"no_offscreen ?set"			"bool hint_nooffscreen"
 				"force_caption ?set"			"bool hint_forcecaption"
@@ -109,7 +152,6 @@
 				"range ?set"				"float hint_range"
 				"flags ?set"				"int hint_flags"
 				"binding ?set"				"string hint_binding"
-				"gamepad_binding ?set"			"string hint_gamepad_binding"
 				"allow_nodraw_target ?set"		"bool hint_allow_nodraw_target"
 				"no_offscreen ?set"			"bool hint_nooffscreen"
 				"force_caption ?set"			"bool hint_forcecaption"
@@ -121,6 +163,66 @@
 			"instructor_server_hint_stop"
 			{
 				"string1 is"				"string hint_name"
+			}
+		}
+	}
+
+	"Fire Portal1"
+	{
+		"instance_type"		"2"
+		"caption" 			"Fire blue portal"
+
+		"onscreen_icon"		"use_binding"
+		"offscreen_icon"	"icon_info"
+		"binding"			"+attack"
+
+		"timeout"			"8"
+
+		"open"
+		{
+			"instructor_fire_portal_1"
+			{
+				"local_player is"	"player userid"
+				"icon_target set"	"player local_player"
+			}
+		}
+
+		"success"
+		{
+			"portal1_fired"
+			{
+				"local_player is"	"player userid"
+				"void close"		"void"
+			}
+		}
+	}
+
+	"Fire Portal2"
+	{
+		"instance_type"		"2"
+		"caption" 			"Fire orange portal"
+
+		"onscreen_icon"		"use_binding"
+		"offscreen_icon"	"icon_info"
+		"binding"			"+attack2"
+
+		"timeout"			"8"
+
+		"open"
+		{
+			"instructor_fire_portal_2"
+			{
+				"local_player is"	"player userid"
+				"icon_target set"	"player local_player"
+			}
+		}
+
+		"success"
+		{
+			"portal2_fired"
+			{
+				"local_player is"	"player userid"
+				"void close"		"void"
 			}
 		}
 	}

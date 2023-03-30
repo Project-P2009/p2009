@@ -565,6 +565,8 @@
 	// Inputs
 	input SetInteraction(integer) : "Adds an interaction to this entity."
 	input RemoveInteraction(integer) : "Removes an interaction from this entity."
+
+	output OnFizzled(void) : "Fired when the prop has been fizzled"
 ]
 
 // Fields shared by both NPCs and players.

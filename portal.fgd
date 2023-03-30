@@ -259,6 +259,11 @@
 		0 : "No"
 		1 : "Yes"
 	]
+	ShowHint(choices)				: "Show usage hint on pickup" : 0 : "Should the usage hint show on pickup?"	=
+	[
+		0 : "No"
+		1 : "Yes"
+	]
 
 	input ChargePortal1(void)		: "Does charge up effect for mounted portalgun."
 	input ChargePortal2(void)		: "Does charge up effect for mounted portalgun."
