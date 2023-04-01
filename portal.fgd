@@ -310,7 +310,13 @@
 		0 : "Morgan"
 		1 : "Aquarium"
 		2 : "Pendleton"
-		3 : "None"
+		3 : "Quint"
+		4 : "Wheatley"
+		5 : "Wheatley/Cracked"
+		6 : "Fact"
+		7 : "Space"
+		8 : "Adventure"
+		9 : "None"
 	]
 	
 	output OnPlayerPickup(void)		: "Player picked up core."
