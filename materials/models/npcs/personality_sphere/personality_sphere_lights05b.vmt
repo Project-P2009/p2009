@@ -1,0 +1,5 @@
+SDK_VertexLitGeneric
+{
+$basetexture "models/npcs/personality_sphere\personality_sphere_lights05b"
+$selfillum 1
+}

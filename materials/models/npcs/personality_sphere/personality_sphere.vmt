@@ -1,13 +1,15 @@
 SDK_VertexLitGeneric
 {
 $baseTexture "models/npcs/personality_sphere\personality_sphere"
-$phong 1
-$phongboost 1
-$phongexponent 12
-$phongfresnelranges "[.6 1 2]"
-$basemapalphaphongmask 1
 
+$rimlight 1
 $rimlightexponent "0.2"
 $rimlightboost 3
-$phongalbedotint 1
+
+//$phong 1
+//$phongboost 1
+//$phongexponent 12
+//$phongfresnelranges "[.6 1 2]"
+//$basemapalphaphongmask 1
+//$phongalbedotint 1
 }
