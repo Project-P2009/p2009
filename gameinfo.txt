@@ -10,7 +10,7 @@ gameinfo
 	hasportals	"1"
 	type	"singleplayer_only"
 	icon	"resource/icon"
-	gamedata	"bin/portal.fgd"
+	gamedata	"portal.fgd"
 	gamelogo	"1"
 	mapbase_core	"1"
 	filesystem

@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$envmap" env_cubemap
+	"$basetexture" "models/v_gauss/handleCHROME"
+}

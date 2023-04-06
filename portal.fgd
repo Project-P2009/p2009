@@ -294,6 +294,12 @@
 		3 : "None"
 	]
 	
+	model(choices) : "Model" : "models/combine_soldier.mdl" : "Sets this Core's model." = 
+	[
+		"models/props_bts/glados_ball_reference.mdl" : "Portal 1"
+		"models/npcs/personality_sphere/personality_sphere_p1.mdl" : "Portal 2"
+	]
+	
 	DelayBetweenLines(float) : "Pause (in secs) between VO Lines." : "0.4" : "When the core is talking, this is the number of seconds delay between it's spoken lines."
 
 	input Panic(void)	: "Core is near death, panic."
@@ -795,6 +801,11 @@ line(255 255 0, targetname, LinkedPair)
 
 	// Inputs
 	input SetPartner(target_destination) : "Set a new partner door."
+]
+
+@FilterClass base(BaseFilter) iconsprite("editor/filter_name.vmt") = filter_player_held :
+	"A filter that only accepts objects held by the player."
+[
 ]
 
 // @PointClass iconsprite("editor/func_instance_io_proxy.vmt")
