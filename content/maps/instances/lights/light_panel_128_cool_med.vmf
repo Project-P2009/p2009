@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8862"
-	"mapversion" "12"
+	"mapversion" "13"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -65,7 +65,6 @@ light_plus
 	"debug" "0"
 	"cubemap" "1"
 	"hdr" "1"
-	"csm" "1"
 }
 bgimages_plus
 {
@@ -73,13 +72,15 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "12"
+	"mapversion" "13"
 	"classname" "worldspawn"
+	"chaptertitlenomessage" "1"
 	"detailmaterial" "detail/detailsprites"
 	"detailvbsp" "detail.vbsp"
 	"maxblobcount" "250"
 	"maxpropscreenwidth" "-1"
 	"skyname" "sky_day01_01"
+	"vscriptlanguage_client" "-2"
 	solid
 	{
 		"id" "23"
@@ -214,7 +215,7 @@ entity
 	"origin" "26 0 0"
 	editor
 	{
-		"color" "255 255 0"
+		"color" "220 30 220"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 0]"
@@ -239,7 +240,7 @@ entity
 	"origin" "-22 0 0"
 	editor
 	{
-		"color" "255 255 0"
+		"color" "220 30 220"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[0 0]"
@@ -742,7 +743,7 @@ entity
 	"model" "models/props_lights/light_panel_128_001.mdl"
 	"renderamt" "255"
 	"rendercolor" "255 255 255"
-	"skin" "3"
+	"skin" "1"
 	"solid" "6"
 	"origin" "3.8147e-06 4.05312e-06 0"
 	editor
@@ -758,8 +759,8 @@ cameras
 	"activecamera" "0"
 	camera
 	{
-		"position" "[1.04356 -106.458 188.104]"
-		"look" "[-1.46289 -36.6732 103.695]"
+		"position" "[92.5626 -48.8655 125.943]"
+		"look" "[23.3636 -9.00491 50.9512]"
 	}
 }
 cordons
