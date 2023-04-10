@@ -1,21 +1,26 @@
-LightmappedGeneric
+"SDK_LightmappedGeneric"
 {
-$baseTexture "Tile/white_floor_tile004a"
-$surfaceprop metal
-$bumpmap "Tile/white_floor_tile002a_normal"
-$reflectivity "[ .75 .75 .75 ]" 
+	"$baseTexture" "Tile/white_floor_tile004a"
+	"$surfaceprop" "metal"
+	"$bumpmap" "Tile/white_floor_tile002a_normal"
 
+	"$reflectivity" "[ .75 .75 .75 ]" //this is a artificial radiosity boost
 
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" .3 .3 .3
 
+	"$detail" "detail\detail_dirt02a"
+	"$detailscale" ".4" 
+	"$detailblendfactor" .45
+	"$detailblendmode" 0
 
+	"$detail" "detail\detail_concrete001a"
+	"$detailscale" "4.25" 
+	"$detailblendfactor" .25
+	"$detailblendmode" 0
 
-$detail "detail\detail_dirt02a"
-$detailscale ".4"
-$detailblendfactor .45
-$detailblendmode 0
-
-
-
-
-"%keywords" "portal2 chamber"
+	"%keywords" "portal2 chamber"
 }

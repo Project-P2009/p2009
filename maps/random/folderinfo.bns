@@ -1,9 +1,0 @@
-// Info describing the folder must be in folderinfo.txt!
-// The image shown for the folder is assumed to be foldericon.tga if none is specified!
-
-"Random Maps"
-{
-	"image"		"bonusmaps/advanced_chambers"
-	"comment"	"Maps of varying importance."
-	"lock"		"0"
-}

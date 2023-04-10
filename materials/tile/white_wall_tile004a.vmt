@@ -10,6 +10,13 @@ $envmapcontrast 1
 $envmapsaturation 1
 $envmaptint .3 .3 .3
 
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" 1
+	"$envmapcontrast" 1
+	"$envmapsaturation" 1
+	"$envmaptint" .3 .3 .3
+
+	"$detail" "detail/detail_dirt01a"
 $detailscale ".7"
 $detailblendfactor .15
 $detailblendmode 1

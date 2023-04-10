@@ -1,6 +1,0 @@
-SDK_VertexLitGeneric
-{
-$baseTexture "models\props\p2\metal_box_skin003"
-$selfillum 1
-$nodecal 1
-}

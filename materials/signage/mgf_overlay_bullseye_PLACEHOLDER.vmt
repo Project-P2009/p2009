@@ -1,6 +1,6 @@
 SDK_LightmappedGeneric
 {
-$basetexture "signage/mgf_overlay_bullseye"
+$basetexture "signage/mgf_overlay_bullseye_PLACEHOLDER"
 $decal 1
 $translucent 1
 $surfaceprop glass
