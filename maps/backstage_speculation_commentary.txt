@@ -1,0 +1,18 @@
+"Entities"
+{
+	"entity"
+	{
+		"classname" "point_commentary_node"
+		"targetname" "Light Panel"
+		"origin" "-660.8800048828 -729.0100097656 128"
+		"angles" "0 91.6399993896 0"
+		"precommands" ""
+		"postcommands" ""
+		"commentaryfile" "#commentary\com_lightpanel.wav"
+		"viewtarget" ""
+		"viewposition" ""
+		"prevent_movement" 0
+		"speakers" "litevex"
+		"synopsis" "On this wall, we had a light panel. There was left over geometry that had holes for the light panels that fit perfectly. Unfortunately, adding them we realized they look like shit, so they have to be removed. This mod is no longer beta accurate. Too bad!"
+	}
+}
