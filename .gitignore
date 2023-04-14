@@ -18,3 +18,6 @@ GameState.txt
 *.prt
 maps_src/*.bsp
 content/maps/*.bsp
+
+# Git becomes dumb when it comes to symlinks
+link/
