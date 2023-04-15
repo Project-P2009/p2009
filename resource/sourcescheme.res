@@ -6,25 +6,27 @@ Scheme
     Colors
 	{
 	
-		"G_ActiveWindow"			"40 34 30 255" // Active window bg color
-		"G_InctiveWindow"			"40 34 30 245" // Inactive window bg color
-		"G_TitleBg"					"156 53 51 255" // Title bg color
+		"G_ActiveWindow"			"26 28 31 255" // Active window bg color
+		"G_InctiveWindow"			"26 28 31 127" // Inactive window bg color
+		"G_TitleBg"					"41 44 49 255" // Title bg color
 		"G_TitleText"				"255 255 255 255" // Title text color
 		"G_Highlight"				"64 53 45 255" // Highlight color
-		"G_ConsoleBg"				"28 23 19 255" // Console bg color
+		"G_ConsoleBg"				"41 44 49 255" // Console bg color
 		"G_ListBg"					"28 23 19 255" // List bg color
 		"G_Border"					"0 0 0 50" // Border color
 		"G_Text"					"220 206 199 255" // Text color
 		"G_HighlightText"			"255 255 255 255" // Highlight text color
-		"G_SelectedText"			"255 255 255 255" // Selected text color
+		"G_SelectedText"			"209 100 54 255" // Selected text color
 		"G_DisabledText"			"220 206 199 150" // Disabled text color
-		"G_ButtonBg"				"96 83 73 255" // Button bg color
+		"G_ButtonBg"				"41 44 49 255" // Button bg color
 		"G_ButtonText"				"214 206 200 255" // Button text color
-		"G_ButtonHoverBg"			"64 53 45 255" // Button hover bg color
+		"G_ButtonHoverBg"			"53 58 65 255" // Button hover bg color
 		"G_ButtonHoverText"			"255 255 255 255" // Button hover text color
-		"G_InputBg"					"28 23 19 255" // Input bg color
+		"G_InputBg"					"41 44 49 255" // Input bg color
 		"G_Light"					"255 255 255 50"
 		"G_Dark"					"0 0 0 50"
+		"G_Accent" 					"209 100 54 255"
+		"G_Accent2"					"41 44 49 255"
 
 	    "QuickListBGDeselected"		"0 0 0 0"
 	    "QuickListBGSelected"       "156 53 51 255" // Highlight color
@@ -32,7 +34,7 @@ Scheme
 	    "Blank"				"0 0 0 0"
 	    
 	    // background colors
-		"ControlBG"			"76 88 68 255"		// background color of controls
+		"ControlBG"			"41 44 49 255"		// background color of controls
 		"ControlDarkBG"		"90 106 80 255"		// darker background color; used for background of scrollbars
 		"WindowBG"			"62 70 55 255"		// background color of text edit panes (chat, text entries, etc.)
 		"SelectionBG"		"90 84 75 255"		// background color of any selected text or menu item
@@ -76,7 +78,7 @@ Scheme
 		CheckButton.DepressedBgColor	"Blank"
 		CheckButton.Border1  			"Border.Dark" 	// the left checkbutton border
 		CheckButton.Border2  			"Border.Bright"	// the right checkbutton border
-		CheckButton.Check				"G_Highlight"	// color of the check itself
+		CheckButton.Check				"G_Accent"	// color of the check itself
 		CheckButton.DisabledBgColor	    "G_InputBg"
 
 		ToggleButton.SelectedTextColor	"G_Text"
@@ -84,7 +86,7 @@ Scheme
 		// Dropdowns
 		ComboBoxButton.ArrowColor		"G_Text"
 		ComboBoxButton.ArmedArrowColor	"G_SelectedText"
-		ComboBoxButton.BgColor			"Blank"
+		ComboBoxButton.BgColor			"41 44 49 255"
 		ComboBoxButton.DisabledBgColor	"Blank"
 		
 		// Radio buttons
@@ -164,9 +166,9 @@ Scheme
 		SectionedListPanel.OutOfFocusSelectedTextColor	"G_HighlightText"
 		SectionedListPanel.OutOfFocusSelectedBgColor	"G_Highlight"
 	}
-    CustomFontFiles
+	CustomFontFiles
 	{
-		"1" "resource/consolas.ttf"
+		"1" "resource/tomo.ttf"
 	}
     Fonts
 	{
@@ -174,13 +176,26 @@ Scheme
 		{
 			"1"	[$WIN32]
 			{
-				"name"		"Arial"
-				"tall"		"18"
-				"weight"	"500"
+				"name"		"tomo"
+				"tall"		"12"
+				"weight"	"0"
 				"additive"	"0"
-				"antialias" "1"
+				"antialias" "0"
 			}
 		}
+
+		"ConsoleText"
+        {
+            "1"
+            {
+                "name" "tomo"
+                "tall"        "12"
+                "additive"    "0"
+                "weight"    "0"
+                "antialias"    "0"
+            }
+        }
+
 		"MenuLarge"
 		{
 			"1"	[$X360]
@@ -188,18 +203,6 @@ Scheme
 				"tall_hidef"		"24"
 			}
 		}
-
-        "ConsoleText"
-        {
-            "1"
-            {
-                "name" "Consolas"
-                "tall"		"18"
-                "additive"	"0"
-                "weight"	"0"
-                "antialias"	"1"
-            }
-        }
 
 		"ServerBrowserTitle"
 		{
