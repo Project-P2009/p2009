@@ -8,11 +8,11 @@ Scheme
 	
 		"G_ActiveWindow"			"26 28 31 255" // Active window bg color
 		"G_InctiveWindow"			"26 28 31 127" // Inactive window bg color
-		"G_TitleBg"					"41 44 49 255" // Title bg color
+		"G_TitleBg"					"26 28 31 255" // Title bg color
 		"G_TitleText"				"255 255 255 255" // Title text color
 		"G_Highlight"				"64 53 45 255" // Highlight color
 		"G_ConsoleBg"				"41 44 49 255" // Console bg color
-		"G_ListBg"					"28 23 19 255" // List bg color
+		"G_ListBg"					"41 44 49 255" // List bg color
 		"G_Border"					"0 0 0 50" // Border color
 		"G_Text"					"220 206 199 255" // Text color
 		"G_HighlightText"			"255 255 255 255" // Highlight text color
