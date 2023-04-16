@@ -19,5 +19,8 @@ GameState.txt
 maps_src/*.bsp
 content/maps/*.bsp
 
+# VDBugReporter Config File
+cfg/vdbugreporter_conf.res
+
 # Git becomes dumb when it comes to symlinks
 link/

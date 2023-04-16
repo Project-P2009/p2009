@@ -1,6 +1,0 @@
-vdbugrepconf
-{
-    project ""
-    username ""
-    password ""
-}

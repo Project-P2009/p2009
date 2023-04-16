@@ -5,7 +5,6 @@ Scheme
 {
     Colors
 	{
-	
 		"G_ActiveWindow"			"26 28 31 255" // Active window bg color
 		"G_InctiveWindow"			"26 28 31 127" // Inactive window bg color
 		"G_TitleBg"					"26 28 31 255" // Title bg color
@@ -16,7 +15,7 @@ Scheme
 		"G_Border"					"0 0 0 50" // Border color
 		"G_Text"					"220 206 199 255" // Text color
 		"G_HighlightText"			"255 255 255 255" // Highlight text color
-		"G_SelectedText"			"209 100 54 255" // Selected text color
+		"G_SelectedText"			"63 186 255 255" // Selected text color
 		"G_DisabledText"			"220 206 199 150" // Disabled text color
 		"G_ButtonBg"				"41 44 49 255" // Button bg color
 		"G_ButtonText"				"214 206 200 255" // Button text color
@@ -26,7 +25,6 @@ Scheme
 		"G_Light"					"255 255 255 50"
 		"G_Dark"					"0 0 0 50"
 		"G_Accent" 					"209 100 54 255"
-		"G_Accent2"					"41 44 49 255"
 
 	    "QuickListBGDeselected"		"0 0 0 0"
 	    "QuickListBGSelected"       "156 53 51 255" // Highlight color

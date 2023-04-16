@@ -1,0 +1,18 @@
+"Refract"
+{
+
+ 	"$model" 1
+ 	"$bluramount" "2"
+	"$scale" "[1 1]"
+// 	"$dudvmap" "HUD\scope_dudv_ul"
+ 	"$normalmap" "vgui\menubackground_blue_normal"
+	"$bumpframe" "0"
+	"$translucent" "1"
+	"$ignorez" "1"
+	"$nofog" "1"
+	"$refracttinttexture" "vgui\Menubackground_blue"
+
+//	"$nocull" "1"	
+	
+	"$scaleamount" "[2 2]"
+}
