@@ -1,1 +1,1 @@
-"C:\Program Files (x86)\Steam\steamapps\common\Source SDK Base 2013 Singleplayer\hl2.exe" -game "%CD%" -windowed -w 1920 -h 1080 -CONSOLE
+"C:\Program Files (x86)\Steam\steamapps\common\Source SDK Base 2013 Singleplayer\hl2.exe" -game "%CD%" -windowed -w 1600 -h 900 -CONSOLE
