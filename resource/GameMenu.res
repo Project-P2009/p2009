@@ -46,14 +46,20 @@
 	}
 	"7"
 	{
-		"label"	"#GameUI_MainMenuOptions"
-		"command"	"OpenOptionsDialog"
+		"label"	"#GameUI_MainMenuBugReport"
+		"command"	"OpenBugReportDialog"
 		"ingameorder"	"7"
 	}
 	"8"
 	{
+		"label"	"#GameUI_MainMenuOptions"
+		"command"	"OpenOptionsDialog"
+		"ingameorder"	"8"
+	}
+	"9"
+	{
 		"label"	"#GameUI_MainMenuExit"
 		"command"	"Quit"
-		"ingameorder"	"8"
+		"ingameorder"	"9"
 	}
 }
