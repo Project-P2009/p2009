@@ -1,0 +1,5 @@
+// 1 = rt, 2 = dn, 3 = bk, 4 = ft, 5 = up, 6 = lf
+
+// pfm 1
+// pfmscale 1
+// nocompress 1
