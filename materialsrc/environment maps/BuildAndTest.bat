@@ -1,0 +1,3 @@
+SET VPROJECT=C:\Program Files (x86)\Steam\steamapps\sourcemods\p2009
+"C:\Program Files (x86)\Steam\steamapps\common\Source SDK Base 2013 Singleplayer\bin\vtex.exe" envmap_skybox.txt
+"C:\Program Files (x86)\Steam\steamapps\common\Source SDK Base 2013 Singleplayer\hl2.exe" -game "C:\Program Files (x86)\Steam\steamapps\sourcemods\p2009\" -novid -windowed -w 1600 -h 900 -console -dev +map p29_lab_paint_stick_jump
