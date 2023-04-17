@@ -13,8 +13,8 @@ $envmaplightscale 0.6
 
 $normalmapalphaenvmapmask 1
 $envmapcontrast 1.0
-$envmapsaturation 0.2
-$envmaptint 0.3 0.3 0.3
+$envmapsaturation .2
+$envmaptint .2 .2 .2
 "%noportal" 1
 $detail "detail/detail_blackfloor"
 $detailscale 4.2
