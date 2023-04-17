@@ -12,11 +12,6 @@
 	"$envmapsaturation" 1
 	"$envmaptint" .3 .3 .3
 
-	"$detail" "detail\detail_dirt02a"
-	"$detailscale" ".4" 
-	"$detailblendfactor" .45
-	"$detailblendmode" 0
-
 	"$detail" "detail\detail_concrete001a"
 	"$detailscale" "4.25" 
 	"$detailblendfactor" .25
