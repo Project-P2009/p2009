@@ -3,11 +3,14 @@ SDK_LightMappedGeneric
 $basetexture "metal/brown_wall_metal_med"
 $surfaceprop metal
 $bumpmap "metal/brown_wall_metal_med_normal"
-$envmap env_cubemap
+$envmap "environment maps/envmap_skybox"
+
+$envmapmode 1
+$envmapsphere 1
 $normalmapalphaenvmapmask 1
-$envmapcontrast 1
-$envmapsaturation 1
-$envmaptint .3 .3 .3
+$envmapcontrast 1.03
+$envmapsaturation .2
+$envmaptint 0.007 0.007 0.007
 "%noportal" 1
 
 $detail "detail/detail_fractal04c"
