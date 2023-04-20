@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8862"
-	"mapversion" "89"
+	"mapversion" "91"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -78,7 +78,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "89"
+	"mapversion" "91"
 	"classname" "worldspawn"
 	"chaptertitlenomessage" "1"
 	"detailmaterial" "detail/detailsprites"
@@ -22343,6 +22343,937 @@ world
 }
 entity
 {
+	"id" "5539"
+	"classname" "light"
+	"_light" "255 106 106 20"
+	"_lightHDR" "-1 -1 -1 1"
+	"_lightscaleHDR" "1"
+	"_quadratic_attn" "1"
+	"origin" "-352.247 476 88.9005"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[1500 2000]"
+	}
+}
+entity
+{
+	"id" "5533"
+	"classname" "trigger_once"
+	"origin" "-64 641 128"
+	"spawnflags" "1"
+	"StartDisabled" "0"
+	connections
+	{
+		"OnStartTouch" "entry_door,Close,,0,1"
+	}
+	solid
+	{
+		"id" "5530"
+		side
+		{
+			"id" "40086"
+			"plane" "(-128 674 192) (0 674 192) (0 608 192)"
+			vertices_plus
+			{
+				"v" "-128 674 192"
+				"v" "0 674 192"
+				"v" "0 608 192"
+				"v" "-128 608 192"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "40085"
+			"plane" "(-128 608 64) (0 608 64) (0 674 64)"
+			vertices_plus
+			{
+				"v" "-128 608 64"
+				"v" "0 608 64"
+				"v" "0 674 64"
+				"v" "-128 674 64"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "40084"
+			"plane" "(-128 674 192) (-128 608 192) (-128 608 64)"
+			vertices_plus
+			{
+				"v" "-128 674 192"
+				"v" "-128 608 192"
+				"v" "-128 608 64"
+				"v" "-128 674 64"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "40083"
+			"plane" "(0 674 64) (0 608 64) (0 608 192)"
+			vertices_plus
+			{
+				"v" "0 674 64"
+				"v" "0 608 64"
+				"v" "0 608 192"
+				"v" "0 674 192"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[0 1 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "40082"
+			"plane" "(0 674 192) (-128 674 192) (-128 674 64)"
+			vertices_plus
+			{
+				"v" "0 674 192"
+				"v" "-128 674 192"
+				"v" "-128 674 64"
+				"v" "0 674 64"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "40081"
+			"plane" "(0 608 64) (-128 608 64) (-128 608 192)"
+			vertices_plus
+			{
+				"v" "0 608 64"
+				"v" "-128 608 64"
+				"v" "-128 608 192"
+				"v" "0 608 192"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 0 -1 0] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "220 30 220"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 1000]"
+	}
+}
+entity
+{
+	"id" "5519"
+	"classname" "env_soundscape"
+	"radius" "100000"
+	"soundscape" "portal_testchmb.explore_space"
+	"origin" "-62.5168 450.36 72"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 5000]"
+	}
+}
+entity
+{
+	"id" "5485"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "0 1 0"
+	"BasisOrigin" "72 -253.375 87.5"
+	"BasisU" "0 -0 1"
+	"BasisV" "1 -0 -0"
+	"EndU" "0.765625"
+	"EndV" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"material" "signage/indicator_lights/indicator_lights_wall"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "1339"
+	"StartU" "0"
+	"StartV" "1"
+	"targetname" "relay_button3_texture"
+	"uv0" "-24.5 -8 0"
+	"uv1" "-24.5 8 0"
+	"uv2" "24.5 8 0"
+	"uv3" "24.5 -8 0"
+	"origin" "72 -253.375 87.5"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[4500 -8768]"
+	}
+}
+entity
+{
+	"id" "5452"
+	"classname" "light_dynamic"
+	"_cone" "70"
+	"_inner_cone" "50"
+	"_light" "255 50 50 5"
+	"angles" "90 0 0"
+	"brightness" "0.2"
+	"distance" "150"
+	"pitch" "-90"
+	"spawnflags" "0"
+	"spotlight_radius" "150"
+	"targetname" "room_8_laser_socket_1_light"
+	"origin" "-126 130 160"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[1000 -2768]"
+	}
+}
+entity
+{
+	"id" "5447"
+	"classname" "light_dynamic"
+	"_cone" "70"
+	"_inner_cone" "50"
+	"_light" "255 50 50 5"
+	"angles" "90 0 0"
+	"brightness" "0.2"
+	"distance" "150"
+	"pitch" "-90"
+	"spawnflags" "0"
+	"spotlight_radius" "150"
+	"targetname" "room_8_laser_socket_2_light"
+	"origin" "450 258 160"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[2000 5500]"
+	}
+}
+entity
+{
+	"id" "5442"
+	"classname" "light_dynamic"
+	"_cone" "170"
+	"_inner_cone" "50"
+	"_light" "255 50 50 5"
+	"angles" "90 0 0"
+	"brightness" "0.2"
+	"distance" "150"
+	"pitch" "-90"
+	"spawnflags" "0"
+	"spotlight_radius" "150"
+	"targetname" "room_8_laser_socket_3_light"
+	"origin" "450 2 160"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[1000 -14268]"
+	}
+}
+entity
+{
+	"id" "4100"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "0 0 1"
+	"BasisOrigin" "408 266.625 63"
+	"BasisU" "-1 0 0"
+	"BasisV" "-0 -1 0"
+	"EndU" "1"
+	"EndV" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"material" "signage/indicator_lights/indicator_lights_corner_floor"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "37892 38024"
+	"StartU" "0"
+	"StartV" "1"
+	"targetname" "relay_button2_texture"
+	"uv0" "-8 -8 0"
+	"uv1" "-8 8 0"
+	"uv2" "8 8 0"
+	"uv3" "8 -8 0"
+	"origin" "408 266.625 63"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[5000 4000]"
+	}
+}
+entity
+{
+	"id" "4095"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "-0 0 1"
+	"BasisOrigin" "392 266.625 63"
+	"BasisU" "1 0 0"
+	"BasisV" "0 1 -0"
+	"EndU" "0.25"
+	"EndV" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"material" "signage/indicator_lights/indicator_lights_floor"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "37892 38024"
+	"StartU" "0"
+	"StartV" "1"
+	"targetname" "relay_button2_texture"
+	"uv0" "-8 -8 0"
+	"uv1" "-8 8 0"
+	"uv2" "8 8 0"
+	"uv3" "8 -8 0"
+	"origin" "392 266.625 63"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[5000 1000]"
+	}
+}
+entity
+{
+	"id" "4090"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "-0 0 1"
+	"BasisOrigin" "376 266.625 63"
+	"BasisU" "1 0 0"
+	"BasisV" "0 1 -0"
+	"EndU" "1"
+	"EndV" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"material" "signage/indicator_lights/indicator_lights_corner_floor"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "37892 38024"
+	"StartU" "0"
+	"StartV" "1"
+	"targetname" "relay_button2_texture"
+	"uv0" "-8 -8 0"
+	"uv1" "-8 8 0"
+	"uv2" "8 8 0"
+	"uv3" "8 -8 0"
+	"origin" "376 266.625 63"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[5000 0]"
+	}
+}
+entity
+{
+	"id" "4085"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "0 0 1"
+	"BasisOrigin" "376 226.312 63"
+	"BasisU" "-0 -1 0"
+	"BasisV" "1 -0 0"
+	"EndU" "1.00977"
+	"EndV" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"material" "signage/indicator_lights/indicator_lights_floor"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "37994 37982"
+	"StartU" "0"
+	"StartV" "1"
+	"targetname" "relay_button2_texture"
+	"uv0" "-32.3125 -8 0"
+	"uv1" "-32.3125 8 0"
+	"uv2" "32.3125 8 0"
+	"uv3" "32.3125 -8 0"
+	"origin" "376 226.312 63"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[5000 3500]"
+	}
+}
+entity
+{
+	"id" "4080"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "-0 0 1"
+	"BasisOrigin" "376 186.625 63"
+	"BasisU" "1 0 0"
+	"BasisV" "0 1 -0"
+	"EndU" "1"
+	"EndV" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"material" "signage/indicator_lights/indicator_lights_corner_floor"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "37982"
+	"StartU" "0"
+	"StartV" "1"
+	"targetname" "relay_button2_texture"
+	"uv0" "-8 -8 0"
+	"uv1" "-8 8 0"
+	"uv2" "8 8 0"
+	"uv3" "8 -8 0"
+	"origin" "376 186.625 63"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[5000 1500]"
+	}
+}
+entity
+{
+	"id" "4075"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "0 0 1"
+	"BasisOrigin" "232 186.625 63"
+	"BasisU" "-1 0 0"
+	"BasisV" "-0 -1 0"
+	"EndU" "4.25"
+	"EndV" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"material" "signage/indicator_lights/indicator_lights_floor"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "37982"
+	"StartU" "0"
+	"StartV" "1"
+	"targetname" "relay_button2_texture"
+	"uv0" "-136 -8 0"
+	"uv1" "-136 8 0"
+	"uv2" "136 8 0"
+	"uv3" "136 -8 0"
+	"origin" "232 186.625 63"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[5000 3000]"
+	}
+}
+entity
+{
+	"id" "4070"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "-0 0 1"
+	"BasisOrigin" "88 186.625 63"
+	"BasisU" "1 0 0"
+	"BasisV" "0 1 -0"
+	"EndU" "1"
+	"EndV" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"material" "signage/indicator_lights/indicator_lights_corner_floor"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "37982"
+	"StartU" "0"
+	"StartV" "1"
+	"targetname" "relay_button2_texture"
+	"uv0" "-8 -8 0"
+	"uv1" "-8 8 0"
+	"uv2" "8 8 0"
+	"uv3" "8 -8 0"
+	"origin" "88 186.625 63"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[5000 2000]"
+	}
+}
+entity
+{
+	"id" "4065"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "-0 0 1"
+	"BasisOrigin" "72 138.625 63"
+	"BasisU" "1 0 0"
+	"BasisV" "0 1 -0"
+	"EndU" "1"
+	"EndV" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"material" "signage/indicator_lights/indicator_lights_corner_floor"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "37982"
+	"StartU" "0"
+	"StartV" "1"
+	"targetname" "relay_button3_texture"
+	"uv0" "-8 -8 0"
+	"uv1" "-8 8 0"
+	"uv2" "8 8 0"
+	"uv3" "8 -8 0"
+	"origin" "72 138.625 63"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[5000 2500]"
+	}
+}
+entity
+{
+	"id" "4060"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "0 0 1"
+	"BasisOrigin" "-8.00001 138.625 63"
+	"BasisU" "1 -0 0"
+	"BasisV" "0 1 -0"
+	"EndU" "2.25"
+	"EndV" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"material" "signage/indicator_lights/indicator_lights_floor"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "37982 37851"
+	"StartU" "0"
+	"StartV" "1"
+	"targetname" "relay_button3_texture"
+	"uv0" "-72 -8 0"
+	"uv1" "-72 8 0"
+	"uv2" "72 8 0"
+	"uv3" "72 -8 0"
+	"origin" "-8.00001 138.625 63"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[4500 -2268]"
+	}
+}
+entity
+{
+	"id" "4055"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "0 0 1"
+	"BasisOrigin" "-88 138.625 63"
+	"BasisU" "-1 0 0"
+	"BasisV" "-0 -1 0"
+	"EndU" "1"
+	"EndV" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"material" "signage/indicator_lights/indicator_lights_corner_floor"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "37851"
+	"StartU" "0"
+	"StartV" "1"
+	"targetname" "relay_button3_texture"
+	"uv0" "-8 -8 0"
+	"uv1" "-8 8 0"
+	"uv2" "8 8 0"
+	"uv3" "8 -8 0"
+	"origin" "-88 138.625 63"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"comments" "vv"
+		"logicalpos" "[4500 -6268]"
+	}
+}
+entity
+{
+	"id" "4050"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "-0 0 1"
+	"BasisOrigin" "104 74.625 63"
+	"BasisU" "1 0 0"
+	"BasisV" "0 1 -0"
+	"EndU" "1"
+	"EndV" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"material" "signage/indicator_lights/indicator_lights_corner_floor"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "37982"
+	"StartU" "0"
+	"StartV" "1"
+	"targetname" "relay_button1_texture"
+	"uv0" "-8 -8 0"
+	"uv1" "-8 8 0"
+	"uv2" "8 8 0"
+	"uv3" "8 -8 0"
+	"origin" "104 74.625 63"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[4500 -4768]"
+	}
+}
+entity
+{
+	"id" "4045"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "0 0 1"
+	"BasisOrigin" "72 -61.375 63"
+	"BasisU" "-0 -1 0"
+	"BasisV" "1 -0 0"
+	"EndU" "6"
+	"EndV" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"material" "signage/indicator_lights/indicator_lights_floor"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "37749 37862 37982"
+	"StartU" "0"
+	"StartV" "1"
+	"targetname" "relay_button3_texture"
+	"uv0" "-192 -8 0"
+	"uv1" "-192 8 0"
+	"uv2" "192 8 0"
+	"uv3" "192 -8 0"
+	"origin" "72 -61.375 63"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[4500 -2768]"
+	}
+}
+entity
+{
+	"id" "4040"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "0 0 1"
+	"BasisOrigin" "88 -37.375 63"
+	"BasisU" "-0 -1 0"
+	"BasisV" "1 -0 0"
+	"EndU" "6.75"
+	"EndV" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"material" "signage/indicator_lights/indicator_lights_floor"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "37862 37982 37749"
+	"StartU" "0"
+	"StartV" "1"
+	"targetname" "relay_button2_texture"
+	"uv0" "-216 -8 0"
+	"uv1" "-216 8 0"
+	"uv2" "216 8 0"
+	"uv3" "216 -8 0"
+	"origin" "88 -37.375 63"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[4500 -3268]"
+	}
+}
+entity
+{
+	"id" "4035"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "0 0 1"
+	"BasisOrigin" "104 -93.375 63"
+	"BasisU" "-0 -1 0"
+	"BasisV" "1 -0 0"
+	"EndU" "5"
+	"EndV" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"material" "signage/indicator_lights/indicator_lights_floor"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "37749 37862"
+	"StartU" "0"
+	"StartV" "1"
+	"targetname" "relay_button1_texture"
+	"uv0" "-160 -8 0"
+	"uv1" "-160 8 0"
+	"uv2" "160 8 0"
+	"uv3" "160 -8 0"
+	"origin" "104 -93.375 63"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[4500 -3768]"
+	}
+}
+entity
+{
+	"id" "4030"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "0 1 -0"
+	"BasisOrigin" "104 -253.375 183"
+	"BasisU" "1 0 0"
+	"BasisV" "0 -0 -1"
+	"EndU" "0"
+	"EndV" "1"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"material" "signage/indicator_lights/indicator_lights_corner_wall"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "1339"
+	"StartU" "1"
+	"StartV" "0"
+	"targetname" "relay_button1_texture"
+	"uv0" "-8 -8 0"
+	"uv1" "-8 8 0"
+	"uv2" "8 8 0"
+	"uv3" "8 -8 0"
+	"origin" "104 -253.375 183"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[4500 -8268]"
+	}
+}
+entity
+{
+	"id" "5165"
+	"classname" "prop_static"
+	"angles" "0 0 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props/elevatorshaft_wall/elevatorshaft_wall.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"skin" "0"
+	"solid" "6"
+	"origin" "1033.94 -253.95 160"
+	editor
+	{
+		"color" "213 106 0"
+		"groupid" "5164"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "4025"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "0 1 0"
+	"BasisOrigin" "104 -253.375 119"
+	"BasisU" "0 -0 1"
+	"BasisV" "1 -0 -0"
+	"EndU" "1.7364"
+	"EndV" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"material" "signage/indicator_lights/indicator_lights_wall"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "1339"
+	"StartU" "0"
+	"StartV" "1"
+	"targetname" "relay_button1_texture"
+	"uv0" "-56 -8 0"
+	"uv1" "-56 8 0"
+	"uv2" "56 8 0"
+	"uv3" "56 -8 0"
+	"origin" "104 -253.375 119"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[5000 5000]"
+	}
+}
+entity
+{
+	"id" "5133"
+	"classname" "prop_static"
+	"angles" "0 180 0"
+	"disableshadows" "1"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"model" "models/props/portal_cleanser_1.mdl"
+	"renderamt" "255"
+	"rendercolor" "255 255 255"
+	"solid" "6"
+	"origin" "1051.16 -199.867 128.319"
+	editor
+	{
+		"color" "197 146 0"
+		"groupid" "5132"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 0]"
+	}
+}
+entity
+{
+	"id" "4020"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "0 1 0"
+	"BasisOrigin" "88 -253.375 103"
+	"BasisU" "0 -0 1"
+	"BasisV" "1 -0 -0"
+	"EndU" "1.25"
+	"EndV" "0"
+	"fademaxdist" "0"
+	"fademindist" "-1"
+	"material" "signage/indicator_lights/indicator_lights_wall"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "1339"
+	"StartU" "0"
+	"StartV" "1"
+	"targetname" "relay_button2_texture"
+	"uv0" "-40 -8 0"
+	"uv1" "-40 8 0"
+	"uv2" "40 8 0"
+	"uv3" "40 -8 0"
+	"origin" "88 -253.375 103"
+	editor
+	{
+		"color" "80 150 225"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[4500 -8768]"
+	}
+}
+entity
+{
 	"id" "4105"
 	"classname" "info_overlay"
 	"angles" "0 0 0"
@@ -26513,24 +27444,38 @@ entity
 }
 entity
 {
-	"id" "5165"
-	"classname" "prop_static"
+	"id" "4015"
+	"classname" "info_overlay"
 	"angles" "0 0 0"
+	"BasisNormal" "0 1 -0"
+	"BasisOrigin" "72 -253.375 119"
+	"BasisU" "1 0 0"
+	"BasisV" "0 -0 -1"
+	"EndU" "0"
+	"EndV" "1"
+	"fademaxdist" "0"
 	"fademindist" "-1"
-	"fadescale" "1"
-	"model" "models/props/elevatorshaft_wall/elevatorshaft_wall.mdl"
-	"renderamt" "255"
-	"rendercolor" "255 255 255"
-	"skin" "0"
-	"solid" "6"
-	"origin" "1033.94 -253.95 160"
+	"material" "signage/indicator_lights/indicator_lights_corner_wall"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "1339"
+	"StartU" "1"
+	"StartV" "0"
+	"targetname" "relay_button3_texture"
+	"uv0" "-8 -8 0"
+	"uv1" "-8 8 0"
+	"uv2" "8 8 0"
+	"uv3" "8 -8 0"
+	"origin" "72 -253.375 119"
 	editor
 	{
-		"color" "213 106 0"
-		"groupid" "5164"
+		"color" "80 150 225"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
-		"logicalpos" "[0 0]"
+		"logicalpos" "[4500 -768]"
 	}
 }
 entity
@@ -26571,24 +27516,38 @@ entity
 }
 entity
 {
-	"id" "5133"
-	"classname" "prop_static"
-	"angles" "0 180 0"
-	"disableshadows" "1"
+	"id" "4010"
+	"classname" "info_overlay"
+	"angles" "0 0 0"
+	"BasisNormal" "0 1 -0"
+	"BasisOrigin" "88 -253.375 151"
+	"BasisU" "1 0 0"
+	"BasisV" "0 -0 -1"
+	"EndU" "0"
+	"EndV" "1"
+	"fademaxdist" "0"
 	"fademindist" "-1"
-	"fadescale" "1"
-	"model" "models/props/portal_cleanser_1.mdl"
-	"renderamt" "255"
-	"rendercolor" "255 255 255"
-	"solid" "6"
-	"origin" "1051.16 -199.867 128.319"
+	"material" "signage/indicator_lights/indicator_lights_corner_wall"
+	"maxcpulevel" "0"
+	"maxgpulevel" "0"
+	"mincpulevel" "0"
+	"mingpulevel" "0"
+	"RenderOrder" "0"
+	"sides" "1339"
+	"StartU" "1"
+	"StartV" "0"
+	"targetname" "relay_button2_texture"
+	"uv0" "-8 -8 0"
+	"uv1" "-8 8 0"
+	"uv2" "8 8 0"
+	"uv3" "8 -8 0"
+	"origin" "88 -253.375 151"
 	editor
 	{
-		"color" "197 146 0"
-		"groupid" "5132"
+		"color" "80 150 225"
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
-		"logicalpos" "[0 0]"
+		"logicalpos" "[4500 -1268]"
 	}
 }
 entity
@@ -26815,7 +27774,7 @@ entity
 	"id" "1896"
 	"classname" "light_spot"
 	"_cone" "45"
-	"_constant_attn" "100000"
+	"_constant_attn" "0"
 	"_distance" "0"
 	"_exponent" "1"
 	"_inner_cone" "15"
@@ -52365,965 +53324,6 @@ entity
 		"visgroupshown" "1"
 		"visgroupautoshown" "1"
 		"logicalpos" "[4500 -7268]"
-	}
-}
-entity
-{
-	"id" "4010"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "0 1 -0"
-	"BasisOrigin" "88 -253.375 151"
-	"BasisU" "1 0 0"
-	"BasisV" "0 -0 -1"
-	"EndU" "0"
-	"EndV" "1"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_corner_wall"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "1339"
-	"StartU" "1"
-	"StartV" "0"
-	"targetname" "relay_button2_texture"
-	"uv0" "-8 -8 0"
-	"uv1" "-8 8 0"
-	"uv2" "8 8 0"
-	"uv3" "8 -8 0"
-	"origin" "88 -253.375 151"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[4500 -1268]"
-	}
-}
-entity
-{
-	"id" "4015"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "0 1 -0"
-	"BasisOrigin" "72 -253.375 119"
-	"BasisU" "1 0 0"
-	"BasisV" "0 -0 -1"
-	"EndU" "0"
-	"EndV" "1"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_corner_wall"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "1339"
-	"StartU" "1"
-	"StartV" "0"
-	"targetname" "relay_button3_texture"
-	"uv0" "-8 -8 0"
-	"uv1" "-8 8 0"
-	"uv2" "8 8 0"
-	"uv3" "8 -8 0"
-	"origin" "72 -253.375 119"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[4500 -768]"
-	}
-}
-entity
-{
-	"id" "4020"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "0 1 0"
-	"BasisOrigin" "88 -253.375 103"
-	"BasisU" "0 -0 1"
-	"BasisV" "1 -0 -0"
-	"EndU" "1.25"
-	"EndV" "0"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_wall"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "1339"
-	"StartU" "0"
-	"StartV" "1"
-	"targetname" "relay_button2_texture"
-	"uv0" "-40 -8 0"
-	"uv1" "-40 8 0"
-	"uv2" "40 8 0"
-	"uv3" "40 -8 0"
-	"origin" "88 -253.375 103"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[4500 -8768]"
-	}
-}
-entity
-{
-	"id" "4025"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "0 1 0"
-	"BasisOrigin" "104 -253.375 119"
-	"BasisU" "0 -0 1"
-	"BasisV" "1 -0 -0"
-	"EndU" "1.7364"
-	"EndV" "0"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_wall"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "1339"
-	"StartU" "0"
-	"StartV" "1"
-	"targetname" "relay_button1_texture"
-	"uv0" "-56 -8 0"
-	"uv1" "-56 8 0"
-	"uv2" "56 8 0"
-	"uv3" "56 -8 0"
-	"origin" "104 -253.375 119"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[5000 5000]"
-	}
-}
-entity
-{
-	"id" "4030"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "0 1 -0"
-	"BasisOrigin" "104 -253.375 183"
-	"BasisU" "1 0 0"
-	"BasisV" "0 -0 -1"
-	"EndU" "0"
-	"EndV" "1"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_corner_wall"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "1339"
-	"StartU" "1"
-	"StartV" "0"
-	"targetname" "relay_button1_texture"
-	"uv0" "-8 -8 0"
-	"uv1" "-8 8 0"
-	"uv2" "8 8 0"
-	"uv3" "8 -8 0"
-	"origin" "104 -253.375 183"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[4500 -8268]"
-	}
-}
-entity
-{
-	"id" "4035"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "0 0 1"
-	"BasisOrigin" "104 -93.375 63"
-	"BasisU" "-0 -1 0"
-	"BasisV" "1 -0 0"
-	"EndU" "5"
-	"EndV" "0"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_floor"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "37749 37862"
-	"StartU" "0"
-	"StartV" "1"
-	"targetname" "relay_button1_texture"
-	"uv0" "-160 -8 0"
-	"uv1" "-160 8 0"
-	"uv2" "160 8 0"
-	"uv3" "160 -8 0"
-	"origin" "104 -93.375 63"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[4500 -3768]"
-	}
-}
-entity
-{
-	"id" "4040"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "0 0 1"
-	"BasisOrigin" "88 -37.375 63"
-	"BasisU" "-0 -1 0"
-	"BasisV" "1 -0 0"
-	"EndU" "6.75"
-	"EndV" "0"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_floor"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "37862 37982 37749"
-	"StartU" "0"
-	"StartV" "1"
-	"targetname" "relay_button2_texture"
-	"uv0" "-216 -8 0"
-	"uv1" "-216 8 0"
-	"uv2" "216 8 0"
-	"uv3" "216 -8 0"
-	"origin" "88 -37.375 63"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[4500 -3268]"
-	}
-}
-entity
-{
-	"id" "4045"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "0 0 1"
-	"BasisOrigin" "72 -61.375 63"
-	"BasisU" "-0 -1 0"
-	"BasisV" "1 -0 0"
-	"EndU" "6"
-	"EndV" "0"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_floor"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "37749 37862 37982"
-	"StartU" "0"
-	"StartV" "1"
-	"targetname" "relay_button3_texture"
-	"uv0" "-192 -8 0"
-	"uv1" "-192 8 0"
-	"uv2" "192 8 0"
-	"uv3" "192 -8 0"
-	"origin" "72 -61.375 63"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[4500 -2768]"
-	}
-}
-entity
-{
-	"id" "4050"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "-0 0 1"
-	"BasisOrigin" "104 74.625 63"
-	"BasisU" "1 0 0"
-	"BasisV" "0 1 -0"
-	"EndU" "1"
-	"EndV" "0"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_corner_floor"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "37982"
-	"StartU" "0"
-	"StartV" "1"
-	"targetname" "relay_button1_texture"
-	"uv0" "-8 -8 0"
-	"uv1" "-8 8 0"
-	"uv2" "8 8 0"
-	"uv3" "8 -8 0"
-	"origin" "104 74.625 63"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[4500 -4768]"
-	}
-}
-entity
-{
-	"id" "4055"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "0 0 1"
-	"BasisOrigin" "-88 138.625 63"
-	"BasisU" "-1 0 0"
-	"BasisV" "-0 -1 0"
-	"EndU" "1"
-	"EndV" "0"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_corner_floor"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "37851"
-	"StartU" "0"
-	"StartV" "1"
-	"targetname" "relay_button3_texture"
-	"uv0" "-8 -8 0"
-	"uv1" "-8 8 0"
-	"uv2" "8 8 0"
-	"uv3" "8 -8 0"
-	"origin" "-88 138.625 63"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"comments" "vv"
-		"logicalpos" "[4500 -6268]"
-	}
-}
-entity
-{
-	"id" "4060"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "0 0 1"
-	"BasisOrigin" "-8.00001 138.625 63"
-	"BasisU" "1 -0 0"
-	"BasisV" "0 1 -0"
-	"EndU" "2.25"
-	"EndV" "0"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_floor"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "37982 37851"
-	"StartU" "0"
-	"StartV" "1"
-	"targetname" "relay_button3_texture"
-	"uv0" "-72 -8 0"
-	"uv1" "-72 8 0"
-	"uv2" "72 8 0"
-	"uv3" "72 -8 0"
-	"origin" "-8.00001 138.625 63"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[4500 -2268]"
-	}
-}
-entity
-{
-	"id" "4065"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "-0 0 1"
-	"BasisOrigin" "72 138.625 63"
-	"BasisU" "1 0 0"
-	"BasisV" "0 1 -0"
-	"EndU" "1"
-	"EndV" "0"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_corner_floor"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "37982"
-	"StartU" "0"
-	"StartV" "1"
-	"targetname" "relay_button3_texture"
-	"uv0" "-8 -8 0"
-	"uv1" "-8 8 0"
-	"uv2" "8 8 0"
-	"uv3" "8 -8 0"
-	"origin" "72 138.625 63"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[5000 2500]"
-	}
-}
-entity
-{
-	"id" "4070"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "-0 0 1"
-	"BasisOrigin" "88 186.625 63"
-	"BasisU" "1 0 0"
-	"BasisV" "0 1 -0"
-	"EndU" "1"
-	"EndV" "0"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_corner_floor"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "37982"
-	"StartU" "0"
-	"StartV" "1"
-	"targetname" "relay_button2_texture"
-	"uv0" "-8 -8 0"
-	"uv1" "-8 8 0"
-	"uv2" "8 8 0"
-	"uv3" "8 -8 0"
-	"origin" "88 186.625 63"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[5000 2000]"
-	}
-}
-entity
-{
-	"id" "4075"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "0 0 1"
-	"BasisOrigin" "232 186.625 63"
-	"BasisU" "-1 0 0"
-	"BasisV" "-0 -1 0"
-	"EndU" "4.25"
-	"EndV" "0"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_floor"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "37982"
-	"StartU" "0"
-	"StartV" "1"
-	"targetname" "relay_button2_texture"
-	"uv0" "-136 -8 0"
-	"uv1" "-136 8 0"
-	"uv2" "136 8 0"
-	"uv3" "136 -8 0"
-	"origin" "232 186.625 63"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[5000 3000]"
-	}
-}
-entity
-{
-	"id" "4080"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "-0 0 1"
-	"BasisOrigin" "376 186.625 63"
-	"BasisU" "1 0 0"
-	"BasisV" "0 1 -0"
-	"EndU" "1"
-	"EndV" "0"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_corner_floor"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "37982"
-	"StartU" "0"
-	"StartV" "1"
-	"targetname" "relay_button2_texture"
-	"uv0" "-8 -8 0"
-	"uv1" "-8 8 0"
-	"uv2" "8 8 0"
-	"uv3" "8 -8 0"
-	"origin" "376 186.625 63"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[5000 1500]"
-	}
-}
-entity
-{
-	"id" "4085"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "0 0 1"
-	"BasisOrigin" "376 226.312 63"
-	"BasisU" "-0 -1 0"
-	"BasisV" "1 -0 0"
-	"EndU" "1.00977"
-	"EndV" "0"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_floor"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "37994 37982"
-	"StartU" "0"
-	"StartV" "1"
-	"targetname" "relay_button2_texture"
-	"uv0" "-32.3125 -8 0"
-	"uv1" "-32.3125 8 0"
-	"uv2" "32.3125 8 0"
-	"uv3" "32.3125 -8 0"
-	"origin" "376 226.312 63"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[5000 3500]"
-	}
-}
-entity
-{
-	"id" "4090"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "-0 0 1"
-	"BasisOrigin" "376 266.625 63"
-	"BasisU" "1 0 0"
-	"BasisV" "0 1 -0"
-	"EndU" "1"
-	"EndV" "0"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_corner_floor"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "37892 38024"
-	"StartU" "0"
-	"StartV" "1"
-	"targetname" "relay_button2_texture"
-	"uv0" "-8 -8 0"
-	"uv1" "-8 8 0"
-	"uv2" "8 8 0"
-	"uv3" "8 -8 0"
-	"origin" "376 266.625 63"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[5000 0]"
-	}
-}
-entity
-{
-	"id" "4095"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "-0 0 1"
-	"BasisOrigin" "392 266.625 63"
-	"BasisU" "1 0 0"
-	"BasisV" "0 1 -0"
-	"EndU" "0.25"
-	"EndV" "0"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_floor"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "37892 38024"
-	"StartU" "0"
-	"StartV" "1"
-	"targetname" "relay_button2_texture"
-	"uv0" "-8 -8 0"
-	"uv1" "-8 8 0"
-	"uv2" "8 8 0"
-	"uv3" "8 -8 0"
-	"origin" "392 266.625 63"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[5000 1000]"
-	}
-}
-entity
-{
-	"id" "4100"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "0 0 1"
-	"BasisOrigin" "408 266.625 63"
-	"BasisU" "-1 0 0"
-	"BasisV" "-0 -1 0"
-	"EndU" "1"
-	"EndV" "0"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_corner_floor"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "37892 38024"
-	"StartU" "0"
-	"StartV" "1"
-	"targetname" "relay_button2_texture"
-	"uv0" "-8 -8 0"
-	"uv1" "-8 8 0"
-	"uv2" "8 8 0"
-	"uv3" "8 -8 0"
-	"origin" "408 266.625 63"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[5000 4000]"
-	}
-}
-entity
-{
-	"id" "5442"
-	"classname" "light_dynamic"
-	"_cone" "170"
-	"_inner_cone" "50"
-	"_light" "255 50 50 5"
-	"angles" "90 0 0"
-	"brightness" "0.2"
-	"distance" "150"
-	"pitch" "-90"
-	"spawnflags" "0"
-	"spotlight_radius" "150"
-	"targetname" "room_8_laser_socket_3_light"
-	"origin" "450 2 160"
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[1000 -14268]"
-	}
-}
-entity
-{
-	"id" "5447"
-	"classname" "light_dynamic"
-	"_cone" "70"
-	"_inner_cone" "50"
-	"_light" "255 50 50 5"
-	"angles" "90 0 0"
-	"brightness" "0.2"
-	"distance" "150"
-	"pitch" "-90"
-	"spawnflags" "0"
-	"spotlight_radius" "150"
-	"targetname" "room_8_laser_socket_2_light"
-	"origin" "450 258 160"
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[2000 5500]"
-	}
-}
-entity
-{
-	"id" "5452"
-	"classname" "light_dynamic"
-	"_cone" "70"
-	"_inner_cone" "50"
-	"_light" "255 50 50 5"
-	"angles" "90 0 0"
-	"brightness" "0.2"
-	"distance" "150"
-	"pitch" "-90"
-	"spawnflags" "0"
-	"spotlight_radius" "150"
-	"targetname" "room_8_laser_socket_1_light"
-	"origin" "-126 130 160"
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[1000 -2768]"
-	}
-}
-entity
-{
-	"id" "5485"
-	"classname" "info_overlay"
-	"angles" "0 0 0"
-	"BasisNormal" "0 1 0"
-	"BasisOrigin" "72 -253.375 87.5"
-	"BasisU" "0 -0 1"
-	"BasisV" "1 -0 -0"
-	"EndU" "0.765625"
-	"EndV" "0"
-	"fademaxdist" "0"
-	"fademindist" "-1"
-	"material" "signage/indicator_lights/indicator_lights_wall"
-	"maxcpulevel" "0"
-	"maxgpulevel" "0"
-	"mincpulevel" "0"
-	"mingpulevel" "0"
-	"RenderOrder" "0"
-	"sides" "1339"
-	"StartU" "0"
-	"StartV" "1"
-	"targetname" "relay_button3_texture"
-	"uv0" "-24.5 -8 0"
-	"uv1" "-24.5 8 0"
-	"uv2" "24.5 8 0"
-	"uv3" "24.5 -8 0"
-	"origin" "72 -253.375 87.5"
-	editor
-	{
-		"color" "80 150 225"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[4500 -8768]"
-	}
-}
-entity
-{
-	"id" "5519"
-	"classname" "env_soundscape"
-	"radius" "100000"
-	"soundscape" "portal_testchmb.explore_space"
-	"origin" "-62.5168 450.36 72"
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 5000]"
-	}
-}
-entity
-{
-	"id" "5533"
-	"classname" "trigger_once"
-	"origin" "-64 641 128"
-	"spawnflags" "1"
-	"StartDisabled" "0"
-	connections
-	{
-		"OnStartTouch" "entry_door,Close,,0,1"
-	}
-	solid
-	{
-		"id" "5530"
-		side
-		{
-			"id" "40086"
-			"plane" "(-128 674 192) (0 674 192) (0 608 192)"
-			vertices_plus
-			{
-				"v" "-128 674 192"
-				"v" "0 674 192"
-				"v" "0 608 192"
-				"v" "-128 608 192"
-			}
-			"material" "TOOLS/TOOLSTRIGGER"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 -1 0 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "40085"
-			"plane" "(-128 608 64) (0 608 64) (0 674 64)"
-			vertices_plus
-			{
-				"v" "-128 608 64"
-				"v" "0 608 64"
-				"v" "0 674 64"
-				"v" "-128 674 64"
-			}
-			"material" "TOOLS/TOOLSTRIGGER"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 -1 0 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "40084"
-			"plane" "(-128 674 192) (-128 608 192) (-128 608 64)"
-			vertices_plus
-			{
-				"v" "-128 674 192"
-				"v" "-128 608 192"
-				"v" "-128 608 64"
-				"v" "-128 674 64"
-			}
-			"material" "TOOLS/TOOLSTRIGGER"
-			"uaxis" "[0 1 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "40083"
-			"plane" "(0 674 64) (0 608 64) (0 608 192)"
-			vertices_plus
-			{
-				"v" "0 674 64"
-				"v" "0 608 64"
-				"v" "0 608 192"
-				"v" "0 674 192"
-			}
-			"material" "TOOLS/TOOLSTRIGGER"
-			"uaxis" "[0 1 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "40082"
-			"plane" "(0 674 192) (-128 674 192) (-128 674 64)"
-			vertices_plus
-			{
-				"v" "0 674 192"
-				"v" "-128 674 192"
-				"v" "-128 674 64"
-				"v" "0 674 64"
-			}
-			"material" "TOOLS/TOOLSTRIGGER"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		side
-		{
-			"id" "40081"
-			"plane" "(0 608 64) (-128 608 64) (-128 608 192)"
-			vertices_plus
-			{
-				"v" "0 608 64"
-				"v" "-128 608 64"
-				"v" "-128 608 192"
-				"v" "0 608 192"
-			}
-			"material" "TOOLS/TOOLSTRIGGER"
-			"uaxis" "[1 0 0 0] 0.25"
-			"vaxis" "[0 0 -1 0] 0.25"
-			"rotation" "0"
-			"lightmapscale" "16"
-			"smoothing_groups" "0"
-		}
-		editor
-		{
-			"color" "220 30 220"
-			"visgroupshown" "1"
-			"visgroupautoshown" "1"
-		}
-	}
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[0 1000]"
-	}
-}
-entity
-{
-	"id" "5539"
-	"classname" "light"
-	"_light" "255 106 106 20"
-	"_lightHDR" "-1 -1 -1 1"
-	"_lightscaleHDR" "1"
-	"_quadratic_attn" "1"
-	"origin" "-352.247 476 88.9005"
-	editor
-	{
-		"color" "220 30 220"
-		"visgroupshown" "1"
-		"visgroupautoshown" "1"
-		"logicalpos" "[1500 2000]"
 	}
 }
 cameras
