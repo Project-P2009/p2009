@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8862"
-	"mapversion" "4455"
+	"mapversion" "4456"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -402,7 +402,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "4455"
+	"mapversion" "4456"
 	"classname" "worldspawn"
 	"chaptertitlenomessage" "1"
 	"detailmaterial" "detail/detailsprites"
@@ -105051,7 +105051,7 @@ world
 				"v" "8576 1664 4096"
 				"v" "9856 1664 4096"
 			}
-			"material" "TOOLS/TOOLSBLACK"
+			"material" "TOOLS/TOOLSBLACK_NOPORTAL"
 			"uaxis" "[1 0 0 0] 0.25"
 			"vaxis" "[0 0 -1 0] 0.25"
 			"rotation" "0"
@@ -105151,7 +105151,7 @@ world
 				"v" "8576 640 3856"
 				"v" "9856 640 3856"
 			}
-			"material" "TOOLS/TOOLSBLACK"
+			"material" "TOOLS/TOOLSBLACK_NOPORTAL"
 			"uaxis" "[1 0 0 0] 0.25"
 			"vaxis" "[0 0 -1 0] 0.25"
 			"rotation" "0"
@@ -105251,7 +105251,7 @@ world
 				"v" "8576 640 4096"
 				"v" "8576 1664 4096"
 			}
-			"material" "TOOLS/TOOLSBLACK"
+			"material" "TOOLS/TOOLSBLACK_NOPORTAL"
 			"uaxis" "[0 1 0 0] 0.25"
 			"vaxis" "[0 0 -1 0] 0.25"
 			"rotation" "0"
@@ -105351,7 +105351,7 @@ world
 				"v" "9856 640 3856"
 				"v" "9856 1664 3856"
 			}
-			"material" "TOOLS/TOOLSBLACK"
+			"material" "TOOLS/TOOLSBLACK_NOPORTAL"
 			"uaxis" "[0 1 0 0] 0.25"
 			"vaxis" "[0 0 -1 0] 0.25"
 			"rotation" "0"
@@ -115000,7 +115000,7 @@ world
 				"v" "9856 1664 4096"
 				"v" "8576 1664 4096"
 			}
-			"material" "TOOLS/TOOLSBLACK"
+			"material" "TOOLS/TOOLSBLACK_NOPORTAL"
 			"uaxis" "[1 0 0 0] 0.25"
 			"vaxis" "[0 -1 0 0] 0.25"
 			"rotation" "0"
@@ -591880,8 +591880,8 @@ cameras
 	"activecamera" "0"
 	camera
 	{
-		"position" "[9420.2 539.004 1163.01]"
-		"look" "[9425.94 630.317 1104.04]"
+		"position" "[8997.12 910.707 3728.52]"
+		"look" "[9085.81 886.61 3786.85]"
 	}
 }
 cordons
