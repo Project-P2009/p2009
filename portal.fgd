@@ -13,6 +13,11 @@
 //
 ///=============================================================================
 
+@PointClass base(BasePropPhysics, RenderFields, radius) studioprop() = paint_blob : "Paint Blob."
+[
+	radius(float) : "Size" : 0 : "Radius"
+]
+
 @PointClass base(Targetname, Parentname, Angles ) studio("models/props/switch001.mdl") = prop_button :
 "A button which is activated by player use or by game inputs."
 [
