@@ -164,18 +164,14 @@ Scheme
 		SectionedListPanel.OutOfFocusSelectedTextColor	"G_HighlightText"
 		SectionedListPanel.OutOfFocusSelectedBgColor	"G_Highlight"
 	}
-	CustomFontFiles
-	{
-		"1" "resource/tomo.ttf"
-	}
     Fonts
 	{
 		"MainMenuFont"
 		{
 			"1"	[$WIN32]
 			{
-				"name"		"tomo"
-				"tall"		"12"
+				"name"		"Tahoma"
+				"tall"		"16"
 				"weight"	"0"
 				"additive"	"0"
 				"antialias" "0"
@@ -186,8 +182,8 @@ Scheme
         {
             "1"
             {
-                "name" "tomo"
-                "tall"        "12"
+                "name" "Lucida Console"
+                "tall"        "10"
                 "additive"    "0"
                 "weight"    "0"
                 "antialias"    "0"
