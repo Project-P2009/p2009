@@ -2,7 +2,7 @@ versioninfo
 {
 	"editorversion" "400"
 	"editorbuild" "8862"
-	"mapversion" "57"
+	"mapversion" "58"
 	"formatversion" "100"
 	"prefab" "0"
 }
@@ -84,7 +84,7 @@ bgimages_plus
 world
 {
 	"id" "1"
-	"mapversion" "57"
+	"mapversion" "58"
 	"classname" "worldspawn"
 	"chaptertitlenomessage" "1"
 	"detailmaterial" "detail/detailsprites"
@@ -1440,7 +1440,7 @@ world
 				"v" "0 -320 256"
 				"v" "0 -384 256"
 			}
-			"material" "TILE/WHITE_FLOOR_TILE002A"
+			"material" "TILE/WHITE_CEILING_TILE002A"
 			"uaxis" "[1 0 0 0] 0.25"
 			"vaxis" "[0 -1 0 0] 0.25"
 			"rotation" "0"
@@ -4586,7 +4586,7 @@ world
 				"v" "0 -896 256"
 				"v" "0 -320 256"
 			}
-			"material" "TILE/WHITE_FLOOR_TILE002A"
+			"material" "TILE/WHITE_CEILING_TILE002A"
 			"uaxis" "[1 0 0 0] 0.25"
 			"vaxis" "[0 -1 0 0] 0.25"
 			"rotation" "0"
@@ -4704,8 +4704,8 @@ world
 				"v" "448 -384 256"
 				"v" "128 -384 256"
 			}
-			"material" "TILE/WHITE_FLOOR_TILE002A"
-			"uaxis" "[1 0 0 -128] 0.25"
+			"material" "TILE/WHITE_CEILING_TILE002A"
+			"uaxis" "[1 0 0 0] 0.25"
 			"vaxis" "[0 -1 0 0] 0.25"
 			"rotation" "0"
 			"lightmapscale" "8"
@@ -4758,7 +4758,7 @@ world
 				"v" "448 -384 288"
 				"v" "128 -384 288"
 			}
-			"material" "TILE/WHITE_FLOOR_TILE002A"
+			"material" "TILE/WHITE_CEILING_TILE002A"
 			"uaxis" "[1 0 0 0] 0.25"
 			"vaxis" "[0 0 -1 0] 0.25"
 			"rotation" "0"
@@ -4822,7 +4822,7 @@ world
 				"v" "128 -896 256"
 				"v" "128 -384 256"
 			}
-			"material" "TILE/WHITE_FLOOR_TILE002A"
+			"material" "TILE/WHITE_CEILING_TILE002A"
 			"uaxis" "[1 0 0 0] 0.25"
 			"vaxis" "[0 -1 0 0] 0.25"
 			"rotation" "0"
@@ -10742,8 +10742,8 @@ world
 				"v" "640 -448 256"
 				"v" "608 -448 256"
 			}
-			"material" "TILE/WHITE_FLOOR_TILE002A"
-			"uaxis" "[1 0 0 -128] 0.25"
+			"material" "TILE/WHITE_CEILING_TILE002A"
+			"uaxis" "[1 0 0 0] 0.25"
 			"vaxis" "[0 -1 0 0] 0.25"
 			"rotation" "0"
 			"lightmapscale" "8"
@@ -10860,8 +10860,8 @@ world
 				"v" "608 -768 256"
 				"v" "448 -768 256"
 			}
-			"material" "TILE/WHITE_FLOOR_TILE002A"
-			"uaxis" "[1 0 0 -128] 0.25"
+			"material" "TILE/WHITE_CEILING_TILE002A"
+			"uaxis" "[1 0 0 0] 0.25"
 			"vaxis" "[0 -1 0 0] 0.25"
 			"rotation" "0"
 			"lightmapscale" "8"
@@ -10978,8 +10978,8 @@ world
 				"v" "608 -384 256"
 				"v" "448 -384 256"
 			}
-			"material" "TILE/WHITE_FLOOR_TILE002A"
-			"uaxis" "[1 0 0 -128] 0.25"
+			"material" "TILE/WHITE_CEILING_TILE002A"
+			"uaxis" "[1 0 0 0] 0.25"
 			"vaxis" "[0 -1 0 0] 0.25"
 			"rotation" "0"
 			"lightmapscale" "8"
@@ -11096,9 +11096,9 @@ world
 				"v" "608 -704 256"
 				"v" "512 -704 256"
 			}
-			"material" "TILE/WHITE_FLOOR_TILE002A"
-			"uaxis" "[1 0 0 -128] 0.25"
-			"vaxis" "[0 -1 0 -384] 0.25"
+			"material" "TILE/WHITE_CEILING_TILE002A"
+			"uaxis" "[1 0 0 0] 0.25"
+			"vaxis" "[0 -1 0 0] 0.25"
 			"rotation" "0"
 			"lightmapscale" "8"
 			"smoothing_groups" "0"
