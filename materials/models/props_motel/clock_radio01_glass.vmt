@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+$baseTexture "models/props_motel/clock_radio01_glass"
+$translucent 1
+$envmap "env_cubemap"
+}
