@@ -1,0 +1,11 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "props/plasticwall002a"
+                 "$ssbump" 1
+                 "$bumpmap" "Props/plasticwall002a_normal"
+	"%noportal" 1
+
+
+                 "%keywords" "p2009 bts"
+
+}
