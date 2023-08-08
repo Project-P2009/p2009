@@ -16,9 +16,9 @@ gameinfo
 		searchpaths
 		{
 			game+mod	"|gameinfo_path|custom/*"
-			game+mod	"ep2/custom/*"
-			game+mod	"episodic/custom/*"
-			game+mod	"hl2/custom/*"
+//			game+mod	"ep2/custom/*"
+//			game+mod	"episodic/custom/*"
+//			game+mod	"hl2/custom/*"
 			game+mod+mod_write+default_write_path	"|gameinfo_path|."
 			gamebin	"|gameinfo_path|bin"
 			game+mod	"|gameinfo_path|vpks/portal_mapbase/*"
