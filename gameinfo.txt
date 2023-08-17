@@ -28,8 +28,6 @@ gameinfo
 			game_lv	"hl2/hl2_lv.vpk"
 			game	"|all_source_engine_paths|../Portal/portal/portal_sound_vo_english.vpk"
 			game	"|all_source_engine_paths|../Portal/portal/portal_pak.vpk"
-			game	"|all_source_engine_paths|../Portal/portal"
-			game 	"C:/Program Files (x86)/Steam/steamapps/common/Half-Life 2/hl2"
 			game	"|all_source_engine_paths|ep2/ep2_english.vpk"
 			game	"|all_source_engine_paths|ep2/ep2_pak.vpk"
 			game	"|all_source_engine_paths|episodic/ep1_english.vpk"
