@@ -1,65 +1,62 @@
+// Made with XBLAH's Modding tool.
+// Download it at https://github.com/jean-knapp/windows-source-modding-tool/releases
+
 "gamemenu"
 {
 	"0"
 	{
-		"label"	"#GameUI_MainMenuNewGame"
+		"label"	"NEW GAME"
 		"command"	"OpenNewGameDialog"
 		"ingameorder"	"0"
 	}
 	"1"
 	{
-		"label"	"#GameUI_MainMenuLoadGame"
+		"label"	"LOAD GAME"
 		"command"	"OpenLoadGameDialog"
 		"ingameorder"	"1"
 	}
 	"2"
 	{
-		"label"	"#GameUI_MenuSaveGame"
+		"label"	"SAVE GAME"
 		"command"	"OpenSaveGameDialog"
 		"ingameorder"	"2"
 		"onlyingame"	"1"
 	}
 	"3"
 	{
-		"label"	"#GameUI_MainMenuDevComment"
+		"label"	"DEV COMMENTARY"
 		"command"	"OpenLoadSingleplayerCommentaryDialog"
 		"ingameorder"	"3"
 	}
 	"4"
 	{
-		"label"	"#GameUI_MainMenuBonusMaps"
+		"label"	"BONUS MAPS"
 		"command"	"OpenBonusMapsDialog"
 		"ingameorder"	"4"
 	}
 	"5"
 	{
-		"label"	"#GameUI_MainMenu43Mode"
+		"label"	"4:3 VID MODE"
 		"command"	"engine mat_setvideomode 1152 864 1;default_fov 75;fov_desired 75;mat_antialias 2;"
 		"ingameorder"	"5"
 		"nomulti"	"1"
 	}
 	"6"
 	{
-		"label"	"#GameUI_MainMenuConsole"
+		"label"	"CONSOLE"
 		"command"	"engine toggleconsole"
 		"ingameorder"	"6"
 	}
 	"7"
 	{
-		"label"	"#GameUI_MainMenuBugReport"
-		"command"	"OpenBugReportDialog"
+		"label"	"OPTIONS"
+		"command"	"OpenOptionsDialog"
 		"ingameorder"	"7"
 	}
 	"8"
 	{
-		"label"	"#GameUI_MainMenuOptions"
-		"command"	"OpenOptionsDialog"
-		"ingameorder"	"8"
-	}
-	"9"
-	{
-		"label"	"#GameUI_MainMenuExit"
+		"label"	"EXIT"
 		"command"	"Quit"
-		"ingameorder"	"9"
+		"ingameorder"	"8"
 	}
 }
